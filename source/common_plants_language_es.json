@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "version": "1.10.0",
+      "version": "1.11.0",
       "totalPlants": 980,
       "sorting": {
         "method": "Por categoría y luego alfabéticamente",
@@ -132,8 +132,8 @@
   {
     "id": "dracaena-song-of-india",
     "typeName": "Canción de la India",
-    "description": "También conocida como: Canción de Jamaica. Dracaena compacta con hojas de bordes amarillos en disposición espiral; crecimiento lento y compacto.",
-    "commonExamples": "Dracaena reflexa (Canción de la India, Canción de Jamaica)",
+    "description": "Drácena de porte compacto y crecimiento lento, con hojas de bordes amarillos dispuestas en espiral.",
+    "commonExamples": "Dracaena reflexa 'Song of India' (Canción de la India)",
     "careTips": "Regar cuando el primer centímetro de suelo esté seco. Luz indirecta brillante mantiene los márgenes amarillos. Usar agua filtrada para evitar puntas marrones. Humedad media adecuada. Fertilizar mensualmente de primavera a otoño. Tóxica para mascotas. Podar hojas amarillentas o dañadas en la base. Recortar el crecimiento desgarbado para mantener la forma.",
     "origin": "Madagascar"
   },
@@ -237,7 +237,7 @@
     "id": "schefflera",
     "typeName": "Schefflera (Árbol Paraguas)",
     "description": "Arbusto tropical con hojas compuestas palmadas brillantes—los folíolos irradian desde un punto central como varillas de paraguas.",
-    "commonExamples": "Heptapleurum actinophyllum (syn. Schefflera actinophylla) (Árbol paraguas, Árbol pulpo), H. arboricola (syn. S. arboricola) (Árbol paraguas enano, Elfo hawaiano)",
+    "commonExamples": "Heptapleurum actinophyllum (syn. Schefflera actinophylla; Árbol paraguas, Árbol pulpo), H. arboricola (syn. S. arboricola; Árbol paraguas enano, Elfo hawaiano)",
     "careTips": "Regar cuando los primeros 5 cm de suelo estén secos. Mantener consistentemente húmedo pero no empapado. Luz indirecta brillante preferida. Humedad media a alta (50-60%) preferida. Fertilizar mensualmente de primavera a otoño con fertilizante balanceado a la mitad de fuerza. Podar para controlar el tamaño y fomentar la ramificación. Limpiar hojas mensualmente. Trasplantar cada 2-3 años. Puede crecer bastante grande. Tóxica para mascotas.",
     "origin": "Australia"
   },
@@ -245,7 +245,7 @@
     "id": "schefflera-dwarf",
     "typeName": "Schefflera Enana",
     "description": "También conocida como: Planta paraguas enana. Planta paraguas compacta con hojas palmeadas, más fácil de mantener en interior que la schefflera grande.",
-    "commonExamples": "Heptapleurum arboricola (syn. Schefflera arboricola) (Planta paraguas enana, Schefflera hawaiana), H. arboricola 'Variegata'",
+    "commonExamples": "Heptapleurum arboricola (syn. Schefflera arboricola; Schefflera hawaiana), H. arboricola 'Variegata'",
     "careTips": "Regar cuando la capa superior del sustrato esté seca. Luz indirecta brillante preferida. Humedad media adecuada. Fertilizar mensualmente de primavera a otoño. Podar para mantener la forma. Tóxica para mascotas.",
     "origin": "China"
   },
@@ -1236,7 +1236,7 @@
   {
     "id": "sempervivum",
     "typeName": "Sempervivum",
-    "description": "También conocida como: Siempreviva. Suculentas resistentes de la familia Crassulaceae conocidas como gallina con pollitos, forman rosetas y producen brotes. Extremadamente resistentes al frío y la sequía. Excelentes para jardines de rocas, jardines alpinos y macetas.",
+    "description": "Suculentas de la familia de las crasuláceas que forman rosetas y producen numerosos hijuelos. Son muy resistentes al frío y a la sequía, ideales para rocallas, jardines alpinos y macetas.",
     "commonExamples": "Sempervivum tectorum (Siempreviva común, Gallina y pollitos), S. arachnoideum (Siempreviva telaraña), muchos cultivares",
     "careTips": "Regar cuando el suelo esté completamente seco (cada 2-3 semanas). Muy tolerante a la sequía. Luz indirecta brillante a directa preferida. Baja humedad está bien. Fertilizar escasamente (2-3 veces al año) con fertilizante para suculentas a un cuarto de fuerza. Suelo bien drenado esencial. Produce vástagos (pollitos) alrededor de la planta padre (gallina). Trasplantar cada 2-3 años. Suculentas muy resistentes al frío. Retirar hojas muertas o secas de la base. Podar tallos largos para promover crecimiento compacto. Dejar que los cortes cicatricen antes de replantar.",
     "origin": "Montañas de Europa"
@@ -1524,10 +1524,10 @@
   {
     "id": "begonia-ferox",
     "typeName": "Begonia Ferox",
-    "description": "Dramática begonia rizomatosa con hojas oscuras texturizadas cubiertas de espinas cónicas negras (bullae). Una de las plantas de interior de aspecto más inusual. Nativa de cuevas calizas de Vietnam.",
+    "description": "Begonia rizomatosa originaria de zonas calizas de Guangxi, China. Sus hojas de color verde oscuro desarrollan prominentes protuberancias negras de forma cónica al madurar.",
     "commonExamples": "Begonia ferox (Begonia feroz)",
     "careTips": "Regar cuando la pulgada superior esté seca; evitar mojar hojas. Luz indirecta brillante. Humedad alta (60-70%) esencial. Sustrato extremadamente bien drenado. Crece naturalmente sobre caliza. Sensible a podredumbre de raíz. Tóxica para mascotas. Retirar flores marchitas para fomentar nueva floración. Podar crecimiento desgarbado después de la temporada de floración.",
-    "origin": "Vietnam"
+    "origin": "Guangxi, China"
   },
   {
     "id": "begonia-maculata",
@@ -1732,8 +1732,8 @@
   {
     "id": "paphiopedilum",
     "typeName": "Orquídea Zapatilla",
-    "description": "También conocida como: Orquídea zapatilla Maudiae. Orquídeas terrestres apreciadas por su labio distintivo en forma de bolsa que atrapa insectos polinizadores, con flores en ricos tonos tierra, verdes y dramáticos patrones moteados o rayados.",
-    "commonExamples": "Paphiopedilum maudiae (Orquídea zapatilla Maudiae), P. delenatii (Zapatilla vietnamita), P. rothschildianum (Oro de Kinabalu), P. insigne",
+    "description": "Orquídeas terrestres apreciadas por su labio distintivo en forma de bolsa que atrapa insectos polinizadores, con flores en ricos tonos tierra, verdes y dramáticos patrones moteados o rayados.",
+    "commonExamples": "Paphiopedilum Maudiae (Orquídea zapatilla Maudiae), P. delenatii (Zapatilla vietnamita), P. rothschildianum (Oro de Kinabalu), P. insigne",
     "careTips": "Mantener el sustrato uniformemente húmedo pero nunca empapado; regar cuando la capa superior se sienta ligeramente seca. Luz indirecta media—sin sol directo; tipos de hojas moteadas toleran menos luz que los de hojas lisas. Humedad alta (60%+) esencial. Usar mezcla de corteza fina para orquídeas con perlita y esfagno; son terrestres, no epífitas como la mayoría de orquídeas. Fertilizar débilmente cada 2 semanas con fertilizante para orquídeas balanceado (enjuagar mensualmente para prevenir acumulación de sales). No rociar agua en la bolsa—causa pudrición. Trasplantar cada 1-2 años cuando el medio se descomponga. No tóxica para mascotas. Retirar hojas muertas o espigas de flores marchitas. Las plantas aéreas necesitan poda mínima.",
     "origin": "Asia Tropical"
   },
@@ -2141,7 +2141,7 @@
     "id": "ficus-audrey",
     "typeName": "Ficus Audrey",
     "description": "La prima más tolerante del Ficus Lira, con hojas ovaladas aterciopeladas y tronco pálido, cada vez más popular como planta de interior destacada.",
-    "commonExamples": "Ficus benghalensis (Ficus Audrey, Higuera banyan—cultivar de interior)",
+    "commonExamples": "Ficus benghalensis 'Audrey' (Ficus Audrey, cultivar de baniano)",
     "careTips": "Regar cuando los primeros 2-5 cm de suelo estén secos; más tolerante que el Ficus Lira pero aún no le gusta el suelo encharcado. Luz indirecta brillante preferida—tolera algo de sol matutino directo. Humedad media adecuada. Sustrato bien drenado. Fertilizar mensualmente de primavera a otoño a media fuerza. Limpiar hojas aterciopeladas con paño húmedo para eliminar polvo. Menos propensa a la caída de hojas que el Ficus Lira pero aún no le gusta ser movida. Tóxica para mascotas (savia látex lechosa). Podar para dar forma en primavera. Retirar ramas cruzadas. Cortes limpios sobre un nudo; esperarse savia de látex.",
     "origin": "India"
   },
@@ -2229,7 +2229,7 @@
     "id": "coleus",
     "typeName": "Coleo",
     "description": "Plantas de follaje coloridas de la familia Lamiaceae con hojas vibrantes en varios patrones y colores, pellizcar flores para mantener el follaje.",
-    "commonExamples": "Plectranthus scutellarioides (Coleo, Ortiga pintada), varios cultivares híbridos",
+    "commonExamples": "Coleus scutellarioides (syn. Plectranthus scutellarioides, Solenostemon scutellarioides; Cóleo, Ortiga pintada), varios cultivares híbridos",
     "careTips": "Mantener el suelo uniformemente húmedo, evitar que se seque. La luz indirecta brillante mantiene colores vibrantes; el sol directo puede desvanecer los colores. Alta humedad (50-60%) preferida. Fertilizar cada 2 semanas de primavera a otoño con fertilizante balanceado a la mitad de fuerza. Pellizcar espigas de flores para redirigir la energía al crecimiento del follaje y mantener los mejores colores, aunque la floración no mata la planta. Pellizcar puntas regularmente para mantener crecimiento frondoso. Trasplantar anualmente. Fácil de propagar desde esquejes. Anual en la mayoría de los climas. Levemente tóxico para mascotas si se ingiere.",
     "origin": "Sudeste Asiático"
   },
@@ -2780,7 +2780,7 @@
   {
     "id": "linden",
     "typeName": "Tilo",
-    "description": "También conocido como: Tilo. Árbol de sombra caducifolio con hojas acorazonadas y flores color crema intensamente fragantes en verano. Importante árbol urbano y de parques en Europa.",
+    "description": "Árbol de sombra caducifolio con hojas acorazonadas y flores color crema intensamente fragantes en verano. Importante árbol urbano y de parques en Europa.",
     "commonExamples": "Tilia cordata (Tilo de hoja pequeña), T. platyphyllos (Tilo de hoja grande), T. × europaea (Tilo común), T. americana (Tilo americano)",
     "careTips": "Regar regularmente durante establecimiento. Sol a sombra parcial. Las flores fragantes atraen abejas — importante árbol melífero. El té de tilo es popular en Europa. No tóxico para mascotas.",
     "origin": "Europa y Norteamérica"
@@ -3221,7 +3221,7 @@
     "id": "limelight-hydrangea",
     "typeName": "Hortensia Limelight",
     "description": "Hortensia paniculada con grandes racimos cónicos que emergen verde lima, se vuelven blancos y luego rosa en otoño. Florece en madera nueva.",
-    "commonExamples": "Hydrangea paniculata 'Limelight', 'Little Lime' (forma enana)",
+    "commonExamples": "Hydrangea paniculata 'Limelight', H. paniculata 'Little Lime' (otro cultivar de porte enano)",
     "careTips": "Regar regularmente. Sol parcial a pleno sol. A diferencia de las hortensias de hoja grande, el color no se ve afectado por el pH del suelo. Podar a fines del invierno. Muy resistente al frío. Tóxico si se ingiere. Tóxico para mascotas.",
     "origin": "Asia Oriental (cultivar)"
   },
@@ -3308,7 +3308,7 @@
   {
     "id": "plumbago",
     "typeName": "Plumbago",
-    "description": "También conocido como: jazmín del cabo. Arbusto subtropical extendido con racimos de flores azul cielo similares a flox que florecen profusamente de primavera a otoño. Excelente para cercas, pérgolas y macetas.",
+    "description": "Arbusto subtropical extendido con racimos de flores azul cielo similares a flox que florecen profusamente de primavera a otoño. Excelente para cercas, pérgolas y macetas.",
     "commonExamples": "Plumbago auriculata (plumbago del cabo), P. auriculata 'Alba' (blanco), P. auriculata 'Royal Cape' (azul intenso)",
     "careTips": "Regar regularmente durante temporada de floración; tolerante a sequía una vez establecido. Pleno sol produce floración más abundante; tolera sombra parcial. Podar fuerte a finales de invierno para crecimiento arbustivo. Fertilizar mensualmente durante temporada de crecimiento. Crecimiento rápido; puede volverse desgarbado sin poda. Levemente tóxico — puede causar irritación cutánea. Proteger de heladas fuertes.",
     "origin": "Sudáfrica"
@@ -3357,7 +3357,7 @@
     "id": "russian-sage",
     "typeName": "Salvia rusa",
     "description": "Perenne erecta con espigas florales lavanda-azul y follaje plateado; aromática.",
-    "commonExamples": "Perovskia atriplicifolia",
+    "commonExamples": "Salvia yangii (syn. Perovskia atriplicifolia; Salvia rusa), Salvia 'Blue Spire'",
     "careTips": "Regar cuando la capa superior del sustrato esté seca. Sol pleno esencial. Suelo bien drenado; tolerante a sequía. Fertilizar con moderación. Recortar al suelo a finales de invierno. Resistente a ciervos. Atrae polinizadores. Puede reclasificarse como Salvia yangii.",
     "origin": "Asia Central"
   },
@@ -3628,8 +3628,8 @@
   {
     "id": "false-indigo",
     "typeName": "Falso índigo",
-    "description": "También conocida como: Índigo silvestre. Leguminosa nativa con flores azules y follaje azul grisáceo; fijadora de nitrógeno; tolerante a sequía.",
-    "commonExamples": "Baptisia tinctoria",
+    "description": "También conocida como: Índigo silvestre. Leguminosas de follaje verde azulado con flores azules, amarillas o blancas. Fijan nitrógeno y toleran la sequía.",
+    "commonExamples": "Baptisia australis (Índigo azul), B. tinctoria (Índigo amarillo), B. 'Twilite Prairieblues', B. alba (Índigo blanco)",
     "careTips": "Regar cuando la capa superior del suelo esté seca. Sol pleno preferido. Tolerante a sequía. Suelo bien drenado. Fertilizar en primavera. Ligeramente tóxico para mascotas—puede causar malestar gastrointestinal si se ingiere. Cortar tallos florales marchitos para fomentar refloración. Cortar al nivel del suelo en otoño tardío o primavera temprana.",
     "origin": "Este de América del Norte"
   },
@@ -4236,7 +4236,7 @@
   {
     "id": "gomphrena",
     "typeName": "Amaranto Globo",
-    "description": "También conocida como: siempreviva. Anual amante del calor que produce cabezas florales redondas similares al trébol en magenta, púrpura, blanco, rosa y rojo; mantiene su color al secarse.",
+    "description": "Anual amante del calor que produce cabezas florales redondas similares al trébol en magenta, púrpura, blanco, rosa y rojo; mantiene su color al secarse.",
     "commonExamples": "Gomphrena globosa (Amaranto globo), G. globosa 'Fireworks', G. haageana 'Strawberry Fields', G. pulchella (Amaranto globo enano)",
     "careTips": "Regar cuando el primer centímetro de suelo esté seco; tolerante a la sequía una vez establecida. Pleno sol es esencial — al menos 6 horas. Suelo promedio y bien drenado es suficiente; prospera en calor y humedad donde otras anuales sufren. Poco fertilizante necesario; demasiado nitrógeno produce follaje a costa de flores. Retirar flores marchitas para floración continua o dejar para arreglos secos. Excelente tolerancia al calor. No tóxica para mascotas.",
     "origin": "Centroamérica"
@@ -4253,7 +4253,7 @@
     "id": "larkspur",
     "typeName": "Espuela de Caballero",
     "description": "Anual de estación fresca con espigas altas de flores similares al delfinio en azul, púrpura, rosa o blanco, favorita de jardines cottage y excelente flor de corte.",
-    "commonExamples": "Delphinium ajacis (syn. Consolida ajacis) (Espuela de caballero), D. consolida (syn. Consolida regalis) (Espuela de caballero ramificada)",
+    "commonExamples": "Delphinium ajacis (syn. Consolida ajacis; Espuela de caballero), D. consolida (syn. Consolida regalis; Espuela de caballero ramificada)",
     "careTips": "Mantener el suelo uniformemente húmedo; no tolera la sequía. Sol pleno preferido en climas frescos; sombra por la tarde en áreas calurosas. Suelo rico y bien drenado. Fertilizar al plantar y de nuevo a mitad de temporada. Sembrar directamente en otoño o principios de primavera—no le gusta el trasplante. Excelente flor de corte. Prefiere clima fresco; decae con el calor. Tóxica para mascotas y humanos (alcaloides similares al delfinio). Retirar flores marchitas regularmente para prolongar la floración. Pellizcar puntas para plantas más tupidas.",
     "origin": "Mediterráneo y Asia Central"
   },
@@ -4291,9 +4291,9 @@
   },
   {
     "id": "marigolds",
-    "typeName": "Caléndulas",
-    "description": "También conocida como: Marigold. Plantas anuales resistentes con flores de la familia Asteraceae con flores amarillas, naranjas o rojas brillantes, excelentes para control de plagas.",
-    "commonExamples": "Tagetes (Marigold), T. patula (French marigold), T. erecta (African marigold), T. tenuifolia (Signet marigold), Calendula (Pot marigold)",
+    "typeName": "Tagetes",
+    "description": "Plantas de la familia de las asteráceas cultivadas como anuales, con flores amarillas, anaranjadas o rojizas.",
+    "commonExamples": "Tagetes patula (Clavel de moro), T. erecta (Cempasúchil), T. tenuifolia (Clavelillo)",
     "careTips": "Mantener el suelo uniformemente húmedo (2-3 veces por semana). Permitir que se seque ligeramente entre riegos. Sol completo esencial (6-8 horas diarias). Fertilizar mensualmente con fertilizante balanceado. Eliminar flores marchitas regularmente para fomentar floración continua. Pellizcar cuando sea joven para fomentar frondosidad. Excelentes plantas compañeras - repelen nematodos y algunas plagas. Fácil de cultivar desde semilla. Plantar después de la última helada. Investigar tipo de variedad para tamaño y características de floración. Anual; cultivada una temporada; no requiere riego invernal. Ligeramente tóxica para mascotas—puede causar malestar gastrointestinal.",
     "origin": "América (México y América Central)"
   },
@@ -4372,7 +4372,7 @@
   {
     "id": "statice",
     "typeName": "Statice",
-    "description": "También conocida como: siempreviva, lavanda de mar. Racimos de flores papiráceas y coloridas sobre tallos finos; clásica flor eterna apreciada para arreglos frescos y secos.",
+    "description": "También conocida como: Lavanda de mar. Racimos de flores papiráceas y coloridas sobre tallos finos; clásica flor eterna apreciada para arreglos frescos y secos.",
     "commonExamples": "Limonium sinuatum (Statice), L. perezii (Lavanda de mar de Pérez), L. latifolium (Statice de hoja ancha)",
     "careTips": "Regar con moderación una vez establecida; tolerante a la sequía y sensible al riego excesivo. Pleno sol es esencial para tallos fuertes y color vibrante. Suelo arenoso y bien drenado que imite su origen costero es ideal. Fertilizar ligeramente una o dos veces durante la temporada de crecimiento. Cosechar para secar cuando la mayoría de floretes en un racimo estén abiertos. Excelente tolerancia a la sal; apta para jardines costeros. No tóxica para mascotas. Retirar flores marchitas regularmente para prolongar la floración. Pellizcar puntas para plantas más tupidas.",
     "origin": "Mediterráneo y Asia Central"
@@ -4789,7 +4789,7 @@
     "id": "pennisetum",
     "typeName": "Hierba de fuentes",
     "description": "Hierba ornamental con plumas florales como cepillo; follaje arqueado en verde, burdeos o variegado.",
-    "commonExamples": "Pennisetum alopecuroides",
+    "commonExamples": "Cenchrus alopecuroides (syn. Pennisetum alopecuroides)",
     "careTips": "Regar cuando la capa superior del sustrato esté seca. Prefiere sol pleno. Suelo bien drenado. Fertilizar en primavera. Recortar a finales de invierno. Tolerante a sequía. Perenne en climas suaves; anual en zonas frías. Evitar P. setaceum invasivo.",
     "origin": "Asia Oriental y Australia"
   },
@@ -4981,7 +4981,7 @@
     "id": "mizuna",
     "typeName": "Mizuna",
     "description": "Mostaza japonesa en Brassicaceae; hojas plumosas con sabor picante suave. Popular en ensaladas y salteados.",
-    "commonExamples": "Brassica juncea var. japonica (Mostaza japonesa, Mizuna)",
+    "commonExamples": "Brassica rapa var. nipposinica (Mostaza japonesa, Mizuna)",
     "careTips": "Mantener suelo húmedo. Pleno sol a sombra parcial. Suelo fértil. Cultivo de estación fría japonés. Hojas recortadas con sabor suave a mostaza. Cosechar hojas exteriores continuamente. Tolera algo de calor. No tóxica. Cosechar hojas exteriores primero, permitiendo que el centro siga creciendo. Retirar hojas amarillentas.",
     "origin": "Japón"
   },
@@ -5308,8 +5308,8 @@
   {
     "id": "luffa",
     "typeName": "Luffa",
-    "description": "También conocida como: Lufa, Esponja Vegetal. También conocida como: Estropajo, Lufa. Calabaza trepadora de la familia Cucurbitaceae; fruto joven comestible; fruto maduro se seca como esponja natural.",
-    "commonExamples": "Luffa aegyptiaca (Estropajo, Lufa)",
+    "description": "También conocida como: Lufa, Estropajo. Trepadora de la familia de las cucurbitáceas. Los frutos tiernos se comen como hortaliza y los maduros se secan para obtener esponjas naturales.",
+    "commonExamples": "Luffa aegyptiaca (Esponja vegetal)",
     "careTips": "Sol completo esencial. Soporte fuerte para hábito trepador. Regar regularmente. Cosechar joven para alimento (menos de 15 cm). Dejar madurar y secar en la enredadera para esponja. Temporada de crecimiento larga. Popular en la cocina asiática. Cultivo estacional; el riego varía según la zona y el momento de cosecha. Podar chupones y hojas inferiores para mejor circulación de aire. Retirar follaje enfermo rápidamente.",
     "origin": "Asia tropical"
   },
@@ -6245,7 +6245,7 @@
     "id": "chamomile",
     "typeName": "Manzanilla",
     "description": "Hierba de la familia Asteraceae con flores tipo margarita para té relajante. La manzanilla alemana es anual; la romana es perenne. Ambas tienen follaje aromático a manzana.",
-    "commonExamples": "Chamaemelum nobile (Manzanilla romana), Matricaria chamomilla (German chamomile)",
+    "commonExamples": "Matricaria chamomilla (Manzanilla alemana), Chamaemelum nobile (Manzanilla romana)",
     "careTips": "Regar regular pero ligeramente, manteniendo el suelo levemente húmedo; la manzanilla tiene raíces superficiales pero no tolera suelo empapado. De sol pleno a semisombra (4-6 horas diarias). Generalmente no necesita fertilización, ya que puede reducir la producción de flores y la concentración de aceites esenciales. Sembrar semillas en la superficie del suelo (necesitan luz para germinar) en primavera u otoño. Cosechar las cabezuelas cuando los pétalos comiencen a doblarse hacia atrás desde el centro, típicamente por la mañana tras secarse el rocío. La manzanilla alemana es anual y se resiembra libremente; la romana es perenne rastrera, útil como cubresuelos aromático. Ligeramente tóxica para mascotas—puede causar malestar gastrointestinal o irritación cutánea; puede afectar a alérgicos a la ambrosía. Cosechar las flores con regularidad para estimular más floración; recortar las plantas al terminar la floración.",
     "origin": "Europa y Asia occidental"
   },
@@ -6740,8 +6740,8 @@
   {
     "id": "millet",
     "typeName": "Mijo",
-    "description": "Pasto anual de la familia Poaceae. Mijo proso (común) y otros. Grano sin gluten; tolerante a sequía. Temporada corta (60-90 días).",
-    "commonExamples": "Panicum miliaceum (Mijo)",
+    "description": "El mijo común es una gramínea anual resistente a la sequía que se cultiva por sus granos sin gluten. Madura en 60 a 90 días.",
+    "commonExamples": "Panicum miliaceum (Mijo común)",
     "careTips": "Sol pleno. Suelo bien drenado. Temporada cálida. Cosechar cuando las cabezas de semilla sequen. A las aves les encanta—cosechar oportunamente cuando esté maduro. Poda mínima necesaria. Retirar material vegetal dañado o enfermo.",
     "origin": "Asia Oriental"
   },
@@ -7371,9 +7371,9 @@
   },
   {
     "id": "lily-calla-mini",
-    "typeName": "Mini Calla Lily",
-    "description": "También conocida como: Compact calla. Zantedeschia compacta con espatas más pequeñas. Colores: rosa, amarillo, naranja. Tóxica para mascotas.",
-    "commonExamples": "Zantedeschia minor (Compact calla)",
+    "typeName": "Cala en miniatura",
+    "description": "Calas compactas con espatas pequeñas de color rosa, amarillo o naranja. Son tóxicas para las mascotas.",
+    "commonExamples": "Zantedeschia rehmannii (Cala rosa)",
     "careTips": "Regar cuando la capa superior del sustrato esté seca. Requisitos de luz varían. Fertilizar en temporada de crecimiento. Tóxico para humanos y mascotas si se ingiere; causa irritación de boca y garganta. Tóxico para mascotas. Retirar flores marchitas pero dejar follaje hasta que amarillee naturalmente para alimentar el bulbo.",
     "origin": "Sudáfrica"
   },
@@ -7636,7 +7636,7 @@
   {
     "id": "butterwort",
     "typeName": "Grasilla",
-    "description": "También conocida como: Pinguicula. Plantas carnívoras de la familia Lentibulariaceae con hojas pegajosas que atrapan insectos, incluyen especies templadas y tropicales.",
+    "description": "Estas plantas carnívoras atrapan insectos con sus hojas pegajosas. El género incluye especies de climas templados y tropicales.",
     "commonExamples": "Pinguicula (Grasilla), P. vulgaris (Grasilla común), P. moranensis (Grasilla mexicana), especies templadas y tropicales",
     "careTips": "Humedad constante con agua destilada o de lluvia SOLO - nunca agua del grifo. Mantener en bandeja de agua (2.5-5 cm de profundidad). Luz indirecta brillante preferida. Alta humedad (60-70%+) preferida. Usar solo musgo de turba esfagno o suelo especializado para plantas carnívoras. No fertilizar - obtienen nutrientes de insectos. Las especies templadas requieren latencia; las especies tropicales no. Las hojas pegajosas atrapan pequeños insectos. Investigar especie específica para requisitos exactos. Retirar trampas muertas y tallos florales (salvo para semillas). No recortar trampas activas.",
     "origin": "México, Europa y Norteamérica"
@@ -7692,7 +7692,7 @@
   {
     "id": "sundew",
     "typeName": "Rocío del Sol",
-    "description": "También conocida como: Rocío de sol. Plantas carnívoras de la familia Droseraceae con hojas pegajosas y rociadas que atrapan insectos.",
+    "description": "Plantas carnívoras de la familia de las droseráceas. Sus hojas atrapan insectos con gotas pegajosas que parecen rocío.",
     "commonExamples": "Drosera (Rocío de sol), D. capensis (Rocío de sol del Cabo), D. rotundifolia (Rocío de sol hoja redonda), especies templadas y tropicales",
     "careTips": "Humedad constante con agua destilada o de lluvia SOLO - nunca agua del grifo. Mantener en bandeja de agua (2.5-5 cm de profundidad). Luz indirecta brillante a directa dependiendo de la especie. Alta humedad (60%+) preferida. Usar solo musgo de turba esfagno o suelo especializado para plantas carnívoras. No fertilizar - obtienen nutrientes de insectos. Las especies templadas requieren latencia; las especies tropicales no. Apariencia rociada indica planta saludable. Investigar especie específica para requisitos exactos. Retirar trampas muertas y tallos florales (salvo para semillas). No recortar trampas activas.",
     "origin": "Todo el mundo"
@@ -7852,7 +7852,7 @@
   {
     "id": "gentian",
     "typeName": "Genciana",
-    "description": "También conocida como: Gentiana. Plantas alpinas y de bosque de la familia Gentianaceae con flores azules intensas, prefieren condiciones frescas y húmedas.",
+    "description": "Muchas gencianas crecen en praderas alpinas o bosques y producen flores de color azul intenso. Por lo general prefieren condiciones frescas y húmedas.",
     "commonExamples": "Gentiana (Genciana), G. acaulis (Genciana sin tallo), G. septemfida (Genciana crestada), G. sino-ornata (Genciana china)",
     "careTips": "Mantener el suelo uniformemente húmedo pero bien drenado. Prefieren condiciones frescas y húmedas. Excelente drenaje esencial. Sol completo a sombra parcial dependiendo de la especie. Fertilizar escasamente en primavera. Perfecto para jardines de rocas y jardines alpinos. Muchas especies son desafiantes de cultivar. Adaptadas a condiciones de alta altitud. Investigar especie específica para requisitos exactos. Alpina; reducir el riego cuando esté latente; evitar humedad invernal. Retirar flores marchitas después de floración. Retirar follaje muerto a principios de primavera. Evitar poda fuerte.",
     "origin": "Europa y Asia"
@@ -7860,8 +7860,8 @@
   {
     "id": "lewisia",
     "typeName": "Lewisia",
-    "description": "También conocida como: Bitterroot. Suculentas alpinas con rosetas y flores vistosas en rosa, magenta o blanco. Necesita drenaje agudo; corona debe mantenerse seca.",
-    "commonExamples": "Lewisia cotyledon (Bitterroot)",
+    "description": "Suculenta alpina con hojas en roseta y flores vistosas de color rosa, magenta o blanco. Necesita un sustrato con muy buen drenaje y la corona seca.",
+    "commonExamples": "Lewisia cotyledon",
     "careTips": "Regar cuando sustrato esté seco; evitar mojar corona - pudrición común. Drenaje excelente esencial. Pleno sol a sombra ligera. Plantar corona por encima del suelo. Desafiante en climas húmedos. Alpino; reducir riego en reposo; evitar humedad invernal. Retirar flores marchitas después de floración. Retirar follaje muerto a principios de primavera. Evitar poda fuerte.",
     "origin": "Oeste de Norteamérica"
   },

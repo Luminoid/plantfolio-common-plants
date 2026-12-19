@@ -1,7 +1,7 @@
 [
   {
     "_metadata": {
-      "version": "1.10.0",
+      "version": "1.11.0",
       "totalPlants": 980,
       "sorting": {
         "method": "分类后按拼音排序",
@@ -43,9 +43,9 @@
   },
   {
     "id": "aglaonema",
-    "typeName": "广东万年青",
+    "typeName": "广东万年青属",
     "description": "耐低光照的天南星科植物，叶片具绿色、银色、粉色或红色斑纹。",
-    "commonExamples": "Aglaonema commutatum (广东万年青), A. pictum, A. 'Silver Bay', A. 'Maria', A. 'Red Siam', A. 'Pink Star'",
+    "commonExamples": "Aglaonema commutatum (斜纹粗肋草), A. pictum, A. 'Silver Bay', A. 'Maria', A. 'Red Siam', A. 'Pink Star'",
     "careTips": "当表层2-5厘米土壤感觉干燥时浇水。保持比其他低光照植物略微湿润，但避免积水。明亮间接光保持斑叶；低光照可耐受但可能减少颜色。保持50-60%湿度。春至秋每月用平衡液体肥料（20-20-20）稀释至一半浓度施肥。每月用湿布擦拭叶片以去除灰尘并改善光合作用。当根部填满容器时，每2-3年春季换盆。修剪基部黄叶。干燥条件下注意红蜘蛛。对宠物有毒。",
     "origin": "热带亚洲"
   },
@@ -75,9 +75,9 @@
   },
   {
     "id": "aralia-ming",
-    "typeName": "孔雀木",
-    "description": "也称：南洋参。 叶片细致的热带灌木，复叶呈蕾丝状；可修剪成树形。对通风和干燥空气敏感。",
-    "commonExamples": "Polyscias fruticosa (孔雀木, 南洋参)",
+    "typeName": "南洋参",
+    "description": "热带灌木，细裂的复叶呈蕾丝状，可修剪成小树。对冷风和干燥空气敏感。",
+    "commonExamples": "Polyscias fruticosa (南洋参)",
     "careTips": "当表层2-5厘米土壤干燥时浇水。保持适度湿润但勿积水—易根腐。偏好明亮间接光；耐轻度遮阴。50-65%湿度可防落叶。避免冷风和18°C以下。每月施肥。对宠物有轻度毒性。 修剪基部变黄或受损的叶片。修剪徒长枝条以保持株型。",
     "origin": "太平洋群岛"
   },
@@ -107,9 +107,9 @@
   },
   {
     "id": "dracaena-goldieana",
-    "typeName": "金心龙血树",
+    "typeName": "虎斑龙血树",
     "description": "也称：斑马龙血树。珍稀龙血树，宽阔卵形叶上有醒目的深浅绿色水平斑马纹。热门收藏植物。",
-    "commonExamples": "Dracaena goldieana (斑马龙血树, 龙血树女王)",
+    "commonExamples": "Dracaena goldieana (虎斑龙血树)",
     "careTips": "表层2-5厘米土壤干燥时浇水；比其他龙血树更怕过浇。明亮间接光——比一般龙血树需更多光照以保持醒目条纹。高湿度(60%以上)——成功关键；叶缘变褐表明湿度不足。春至秋每月半浓度施肥。生长缓慢。比其他龙血树更娇贵。对宠物有毒。 修剪基部变黄或受损的叶片。修剪徒长枝条以保持株型。",
     "origin": "西非"
   },
@@ -132,8 +132,8 @@
   {
     "id": "dracaena-song-of-india",
     "typeName": "印度之歌",
-    "description": "也称：牙买加之歌。 黄边叶螺旋排列的紧凑龙血树；生长慢、株型紧凑。",
-    "commonExamples": "Dracaena reflexa (印度之歌, 牙买加之歌)",
+    "description": "也称：黄边百合竹。株型紧凑、生长缓慢的龙血树栽培品种，叶片沿茎螺旋排列，叶缘呈黄色。",
+    "commonExamples": "Dracaena reflexa 'Song of India' (印度之歌)",
     "careTips": "当表层土壤干燥时浇水。明亮间接光保持黄边。用过滤水防叶尖褐化。中等湿度即可。春至秋每月施肥。对宠物有毒。 修剪基部变黄或受损的叶片。修剪徒长枝条以保持株型。",
     "origin": "马达加斯加"
   },
@@ -147,9 +147,9 @@
   },
   {
     "id": "false-aralia",
-    "typeName": "假孔雀木",
-    "description": "也称：线叶鹅掌柴。 细裂复叶的柔嫩灌木；幼株新叶呈铜色。对光照和湿度变化敏感。",
-    "commonExamples": "Plerandra elegantissima (syn. Schefflera elegantissima; 假孔雀木, 线叶鹅掌柴)",
+    "typeName": "孔雀木",
+    "description": "也称：假孔雀木、线叶鹅掌柴。细裂复叶的柔嫩灌木；幼株新叶呈铜色。对光照和湿度变化敏感。",
+    "commonExamples": "Plerandra elegantissima (syn. Schefflera elegantissima; 孔雀木, 假孔雀木)",
     "careTips": "当表层土壤干燥时浇水。避免积水。偏好明亮间接光；低光易落叶。中等偏高湿度有助。避免通风和温度骤变。每月施肥。对宠物有轻度毒性。 修剪基部变黄或受损的叶片。修剪徒长枝条以保持株型。",
     "origin": "新喀里多尼亚"
   },
@@ -196,8 +196,8 @@
   {
     "id": "pothos-cebu-blue",
     "typeName": "宿务蓝绿萝",
-    "description": "银蓝长叶绿萝品种；成熟后可出现开裂。养护与黄金葛同样简便。",
-    "commonExamples": "Epipremnum pinnatum 'Cebu Blue' (宿务蓝绿萝)",
+    "description": "麒麟叶的栽培品种，长叶带有银蓝色光泽，成熟后叶缘可开裂。像绿萝一样容易养护。",
+    "commonExamples": "Epipremnum pinnatum 'Cebu Blue' (麒麟叶品种，宿务蓝绿萝)",
     "careTips": "当表层土壤干燥时浇水。明亮间接光增强蓝光泽。中等湿度即可。春至秋每月施肥。成熟后可裂叶。对宠物轻微有毒，可能引起肠胃不适。 修剪基部变黄或受损的叶片。修剪徒长枝条以保持株型。",
     "origin": "菲律宾（宿务）"
   },
@@ -237,15 +237,15 @@
     "id": "schefflera",
     "typeName": "鹅掌柴（伞树）",
     "description": "具光泽掌状复叶的热带灌木；小叶从中心点辐射如伞骨。",
-    "commonExamples": "Heptapleurum actinophyllum (syn. Schefflera actinophylla) (伞树, 章鱼树), H. arboricola (syn. S. arboricola) (鹅掌柴, 夏威夷精灵)",
+    "commonExamples": "Heptapleurum actinophyllum (syn. Schefflera actinophylla; 澳洲鹅掌柴, 伞树, 章鱼树), H. arboricola (syn. S. arboricola; 鹅掌藤, 小叶伞, 夏威夷精灵)",
     "careTips": "当表层5厘米土壤干燥时浇水。保持持续湿润但不积水。偏好明亮间接光。偏好中等至高湿度（50-60%）。春至秋每月用平衡肥料以一半浓度施肥。修剪以控制大小并促进丛生。每月擦拭叶片。每2-3年换盆。从中心点辐射的掌状复叶。可长到相当大。对宠物有毒。",
     "origin": "澳大利亚"
   },
   {
     "id": "schefflera-dwarf",
-    "typeName": "鹅掌柴",
-    "description": "也称：鸭脚木, 小叶伞。 紧凑型伞状植物，掌状叶，比大型鹅掌柴更易室内养护。",
-    "commonExamples": "Heptapleurum arboricola (syn. Schefflera arboricola) (鹅掌柴, 鸭脚木, 小叶伞), H. arboricola 'Variegata'",
+    "typeName": "鹅掌藤",
+    "description": "也称：鸭脚木、小叶伞。紧凑型伞状植物，掌状叶，比大型鹅掌柴更易室内养护。",
+    "commonExamples": "Heptapleurum arboricola (syn. Schefflera arboricola; 鹅掌藤), H. arboricola 'Variegata' (斑叶鹅掌藤)",
     "careTips": "当表层2-3厘米土壤干燥时浇水。偏好明亮间接光。中等湿度即可。春至秋每月施肥。修剪保持造型。比大型鹅掌柴更紧凑。对宠物有毒。",
     "origin": "中国"
   },
@@ -260,7 +260,7 @@
   {
     "id": "snake-plants",
     "typeName": "虎尾兰",
-    "description": "天门冬科极低维护多肉植物，直立剑状叶。含多种叶形与斑纹的栽培品种。",
+    "description": "也称：虎皮兰。天门冬科极低维护多肉植物，直立剑状叶。含多种叶形与斑纹的栽培品种。",
     "commonExamples": "Dracaena trifasciata (syn. Sansevieria trifasciata; 虎尾兰), D. trifasciata 'Laurentii', D. trifasciata 'Moonshine', D. trifasciata 'Black Gold', Dracaena angolensis (syn. Sansevieria cylindrica; 圆柱虎尾兰)",
     "careTips": "仅在土壤完全干燥时浇水（根据条件每2-8周）。由于叶片储水，非常耐旱。偏好明亮间接光至直射光；可耐受低光但生长缓慢。低湿度即可。生长季节每年2-3次用多肉肥料以四分之一浓度施肥。仅在花盆破裂或植物变得头重时换盆（每5-10年）。轻轻拉除基部死叶。换盆时分割侧芽。过度浇水为最常见死因—拿不准时宁少勿多。对宠物有毒。 修剪基部变黄或受损的叶片。修剪徒长枝条以保持株型。",
     "origin": "西非"
@@ -276,8 +276,8 @@
   {
     "id": "spider-plants",
     "typeName": "吊兰",
-    "description": "也称：飞机草, 丝带草。 天门冬科中易养护的垂吊植物，在匍匐茎上产生小植株，优秀的空气净化器。包括具有不同斑叶图案的各种栽培品种。",
-    "commonExamples": "Chlorophytum comosum (吊兰, 飞机草, 丝带草), C. comosum 'Vittatum', C. comosum 'Variegatum', C. comosum 'Bonnie'",
+    "description": "也称：丝带草。天门冬科垂吊植物，细长的匍匐茎上会长出小植株。常见品种的叶片有白色或淡黄色条纹。",
+    "commonExamples": "Chlorophytum comosum (吊兰), C. comosum 'Vittatum', C. comosum 'Variegatum', C. comosum 'Bonnie'",
     "careTips": "当表层2-3厘米土壤干燥时浇水。保持略微湿润但避免过度浇水导致棕色叶尖。明亮间接光保持斑叶。偏好中等湿度（40-50%）。春至秋每月用平衡液体肥料以一半浓度施肥。当小植株长出5-8厘米长的根时移除以繁殖或减少拥挤。用干净剪刀修剪棕色叶尖。每1-2年换盆。优秀的空气净化器。干燥条件下注意红蜘蛛。. 对宠物无毒。",
     "origin": "非洲南部"
   },
@@ -292,7 +292,7 @@
   {
     "id": "zz-plant",
     "typeName": "金钱树",
-    "description": "也称：桑给巴尔宝石, 永恒植物。 天南星科极低维护植物，光泽叶、储水根茎，几乎坚不可摧。",
+    "description": "也称：雪铁芋、桑给巴尔宝石、永恒植物。天南星科极低维护植物，光泽叶、储水根茎，几乎坚不可摧。",
     "commonExamples": "Zamioculcas zamiifolia (金钱树, 桑给巴尔宝石, 永恒植物), Z. zamiifolia 'Raven' (黑金ZZ)",
     "careTips": "当土壤完全干燥时浇水（每2-4周）。根茎储水使其极其耐旱。过度浇水易致根腐—拿不准时宁少勿多。可耐受低光至明亮间接光；较亮光下生长更快。低湿度即可。生长季节每年2-3次用平衡肥料以四分之一浓度施肥。每2-3年换盆。每月擦拭光泽叶片。几乎坚不可摧 - 非常适合初学者。对宠物有毒。 修剪基部变黄或受损的叶片。修剪徒长枝条以保持株型。",
     "origin": "东非"
@@ -396,8 +396,8 @@
   {
     "id": "alocasias",
     "typeName": "海芋",
-    "description": "也称：巨型芋。 大型箭形叶（象耳）热带天南星科植物，多数需高湿度与持续湿润。",
-    "commonExamples": "Alocasia × amazonica 'Polly' (杂交), A. macrorrhizos (巨型芋), A. zebrina (斑马植物), A. longiloba",
+    "description": "大型箭形叶（象耳）热带天南星科植物，多数需高湿度与持续湿润。",
+    "commonExamples": "Alocasia × amazonica 'Polly' (杂交种), A. macrorrhizos (海芋, 滴水观音, 巨型芋), A. zebrina (斑马海芋), A. longiloba",
     "careTips": "保持土壤均匀湿润，切勿完全干燥。高湿度（60-80%）必不可少 - 使用水盘或加湿器。偏好明亮间接光；直射阳光会灼伤叶片。保持温暖温度（18-27°C）。春至秋每月用平衡肥料以一半浓度施肥。每天喷雾叶片或使用加湿器。每年春季用排水良好的土壤换盆。每月擦拭大叶片。注意红蜘蛛。某些品种在冬季休眠 - 此时减少浇水。 对宠物有毒。 从基部去除黄叶。修剪徒长茎干以促进分枝。在节点上方剪切效果最佳。",
     "origin": "热带亚洲"
   },
@@ -461,7 +461,7 @@
     "id": "anthuriums",
     "typeName": "红掌",
     "description": "热带天南星科，色彩鲜艳的佛焰苞和光泽叶片，花期持久。",
-    "commonExamples": "Anthurium andraeanum (火鹤花), A. crystallinum (水晶红掌), A. scherzerianum",
+    "commonExamples": "Anthurium andraeanum (花烛, 安祖花, 火鹤花), A. crystallinum (水晶花烛, 水晶红掌), A. scherzerianum (猪尾红掌)",
     "careTips": "当表层2-3厘米土壤干燥时浇水。保持持续湿润但不积水。明亮间接光促进开花。偏好高湿度（60-70%）。春至秋每2-3周用兰花或高磷肥料施肥以促进开花。去除凋谢花朵。每2年春季换盆。每月擦拭光泽叶片。花期持续2-3个月。避免冷风。 对宠物有毒。 从基部去除黄叶。修剪徒长茎干以促进分枝。在节点上方剪切效果最佳。",
     "origin": "热带美洲"
   },
@@ -476,8 +476,8 @@
   {
     "id": "arrowhead-plant",
     "typeName": "合果芋",
-    "description": "也称：鹅掌草。 箭形叶天南星科植物，成熟叶型会变，可垂吊或攀爬。",
-    "commonExamples": "Syngonium podophyllum (合果芋, 鹅掌草, 合果芋)",
+    "description": "天南星科攀缘植物，幼叶呈箭形，成熟后叶片逐渐分裂。可垂吊栽培，也可提供支架让它攀爬。",
+    "commonExamples": "Syngonium podophyllum (合果芋)",
     "careTips": "当表层5厘米土壤干燥时浇水。保持持续湿润但不积水。偏好明亮间接光。理想湿度中等至高（50-60%）。春至秋每月用平衡肥料以一半浓度施肥。叶片成熟时从箭头形变为裂片状。可在支撑下垂吊或攀爬。修剪以保持形状。每1-2年换盆。每月擦拭叶片。对宠物有毒。",
     "origin": "热带美洲"
   },
@@ -523,9 +523,9 @@
   },
   {
     "id": "epipremnum-pinnatum-albo",
-    "typeName": "白锦高锦绿萝",
-    "description": "白绿斑叶高锦绿萝；成熟时出现穿孔。养护同锡布蓝。",
-    "commonExamples": "Epipremnum pinnatum 'Albo Variegatum'",
+    "typeName": "白锦麒麟尾",
+    "description": "麒麟叶的白斑栽培品种，叶片呈绿白相间的斑纹。攀爬生长时，成熟叶片会逐渐出现深裂或孔洞。",
+    "commonExamples": "Epipremnum pinnatum 'Albo Variegatum' (白锦麒麟尾)",
     "careTips": "当表层土壤干燥时浇水。明亮间接光保持斑叶。中等湿度即可。春至秋每月施肥。对宠物轻微有毒，可能引起肠胃不适。 从基部去除黄叶。修剪徒长茎干以促进分枝。在节点上方剪切效果最佳。",
     "origin": "东南亚"
   },
@@ -643,10 +643,10 @@
   },
   {
     "id": "philodendron-florida-ghost",
-    "typeName": "佛罗里达鬼魂蛔",
+    "typeName": "佛罗里达幽灵蔓绿绒",
     "description": "极受追捧的杂交蔓绿绒，新叶呈幽灵般的白色，逐渐成熟为淡绿色再转为深绿，叶片多裂。",
-    "commonExamples": "Philodendron 'Florida Ghost' (佛罗里达鬼魂蛔)",
-    "careTips": "当表层2-3厘米土壤干燥时浇水；切勿浸泡在水中。明亮间接光对获得最佳白色至关重要—光照不足新叶会直接变绿。偏好高湿度（60%+）。含珠光岩和树皮的粗粒排水良好天南星科培养土。春至秋每月半浓度施肥。提供苔藓柱供其攀缘。对宠物轻微有毒，可能引起肠胃不适。 从基部去除黄叶。修剪徒长茎干以促进分枝。在节点上方剪切效果最佳。",
+    "commonExamples": "Philodendron 'Florida Ghost' (佛罗里达幽灵)",
+    "careTips": "当表层2-3厘米土壤干燥时浇水；切勿浸泡在水中。明亮间接光对获得最佳白色至关重要，光照不足新叶会直接变绿。偏好高湿度（60%+）。含珠光岩和树皮的粗粒排水良好天南星科培养土。春至秋每月半浓度施肥。提供苔藓柱供其攀缘。对宠物轻微有毒，可能引起肠胃不适。 从基部去除黄叶。修剪徒长茎干以促进分枝。在节点上方剪切效果最佳。",
     "origin": "热带美洲（杂交种）"
   },
   {
@@ -739,9 +739,9 @@
   },
   {
     "id": "philodendron-selloum",
-    "typeName": "树状喜林芋",
-    "description": "也称：裂叶喜林芋。 大型深裂喜林芋；可长成小树。现归为Thaumatophyllum bipinnatifidum。",
-    "commonExamples": "Thaumatophyllum bipinnatifidum (syn. Philodendron bipinnatifidum; 裂叶喜林芋)",
+    "typeName": "春羽",
+    "description": "也称：树状喜林芋、裂叶喜林芋。大型观叶植物，叶片深裂，成熟植株可形成小树状的株型。",
+    "commonExamples": "Thaumatophyllum bipinnatifidum (syn. Philodendron bipinnatifidum; 春羽)",
     "careTips": "当表层土壤干燥时浇水。明亮间接光。中等湿度。可长成大株—需充足空间。春至秋每月施肥。对宠物轻微有毒，可能引起肠胃不适。 从基部去除黄叶。修剪徒长茎干以促进分枝。在节点上方剪切效果最佳。",
     "origin": "南美洲"
   },
@@ -779,9 +779,9 @@
   },
   {
     "id": "philodendron-xanadu",
-    "typeName": "琴叶喜林芋",
-    "description": "深裂紧凑喜林芋；自生型不攀爬。枝叶茂密。",
-    "commonExamples": "Thaumatophyllum xanadu (syn. Philodendron xanadu)",
+    "typeName": "小天使鹅掌芋",
+    "description": "也称：仙羽、小天使喜林芋、仙羽蔓绿绒。株型紧凑，叶片深裂，枝叶茂密，直立生长，不攀爬。",
+    "commonExamples": "Thaumatophyllum xanadu (syn. Philodendron xanadu; 小天使鹅掌芋, 仙羽蔓绿绒)",
     "careTips": "当表层土壤干燥时浇水。低光至明亮间接光均可。中等湿度即可。紧凑生长—适合小空间。春至秋每月施肥。对宠物轻微有毒，可能引起肠胃不适。 从基部去除黄叶。修剪徒长茎干以促进分枝。在节点上方剪切效果最佳。",
     "origin": "巴西"
   },
@@ -829,7 +829,7 @@
     "id": "trailing-aroids",
     "typeName": "垂吊天南星科",
     "description": "可垂吊或攀爬的藤本天南星科植物，易养护的室内植物，具有优秀的空气净化品质。",
-    "commonExamples": "Epipremnum aureum (绿萝, 魔鬼常春藤), Scindapsus pictus (银斑绿萝, 银斑绿萝), Philodendron hederaceum (心叶喜林芋)",
+    "commonExamples": "Epipremnum aureum (绿萝, 魔鬼常春藤), Scindapsus pictus (银斑绿萝), Philodendron hederaceum (心叶喜林芋)",
     "careTips": "当表层2-3厘米土壤略微干燥时浇水。对不规律护理非常宽容。偏好明亮间接光至中等光。中等湿度（40-50%）即可。春至秋每月用平衡肥料以一半浓度施肥。修剪以控制长度并促进丛生。每1-2年换盆。优秀的空气净化器。非常适合初学者的易养护室内植物。对宠物轻微有毒，可能引起肠胃不适。",
     "origin": "热带亚洲及太平洋地区"
   },
@@ -1011,15 +1011,15 @@
   },
   {
     "id": "majesty-palm",
-    "typeName": "大王棕榈",
-    "description": "也称：雄伟棕榈。 具有羽毛状叶片、快速生长的棕榈，需要高湿度和持续湿润。",
-    "commonExamples": "Ravenea rivularis (大王棕榈, 雄伟棕榈)",
+    "typeName": "国王椰子",
+    "description": "也称：雄伟棕榈。具有羽毛状叶片、快速生长的棕榈，需要高湿度和持续湿润。",
+    "commonExamples": "Ravenea rivularis (国王椰子)",
     "careTips": "保持土壤持续湿润（当表层2-3厘米干燥时浇水）。永远不要让其完全干燥。高湿度（60%+）必不可少 - 使用加湿器或石砾水盘。偏好明亮间接光。春至秋每月用棕榈肥料施肥。每月擦拭叶片。每年春季换盆。快速生长但需要一致的护理。棕色叶尖表示低湿度或不规律浇水。 仅去除完全变褐的叶片。不要剪切绿色或变黄的叶片，植物会从中回收养分。",
     "origin": "马达加斯加"
   },
   {
     "id": "palms",
-    "typeName": "棕榈",
+    "typeName": "棕榈类",
     "description": "棕榈科的热带和亚热带植物，叶片造型优美，常用于室内外增添热带风情。",
     "commonExamples": "Chamaedorea elegans (袖珍椰子), Dypsis lutescens (散尾葵), Howea forsteriana (肯氏蒲葵), Rhapis excelsa (棕竹)",
     "careTips": "表层土壤干燥时浇水。切勿过量浇水——根腐病是棕榈死亡最常见的原因。偏好明亮散射光；大多数耐低光。中高湿度（40-60%）为佳——定期喷雾或使用加湿器。春至秋季每月施用棕榈专用肥。不要剪掉棕色叶尖——仅在棕色线以上修剪。只移除完全变棕的叶片。少换盆——棕榈不喜欢根部被扰动。注意防治红蜘蛛和介壳虫。",
@@ -1036,7 +1036,7 @@
   {
     "id": "phoenix-roebelenii",
     "typeName": "袖珍枣椰",
-    "description": "也称：矮枣椰。 紧凑枣椰棕榈，具拱形叶片；生长缓慢。对宠物无毒。",
+    "description": "也称：软叶刺葵、江边刺葵、矮枣椰。紧凑枣椰棕榈，具拱形叶片；生长缓慢。对宠物无毒。",
     "commonExamples": "Phoenix roebelenii (矮枣椰, 袖珍枣椰)",
     "careTips": "当表层土壤干燥时浇水。偏好明亮间接光。中等湿度即可。春至秋每月施肥。每1-2年换盆。对宠物无毒—果实和叶片。 仅去除完全变褐的叶片。不要剪切绿色或变黄的叶片，植物会从中回收养分。",
     "origin": "东南亚"
@@ -1076,7 +1076,7 @@
   {
     "id": "aloe-vera",
     "typeName": "芦荟",
-    "description": "也称：药用芦荟。 具有凝胶填充叶片的药用多肉植物，常用于护肤。",
+    "description": "也称：库拉索芦荟、药用芦荟。具有凝胶填充叶片的药用多肉植物，常用于护肤。",
     "commonExamples": "Aloe vera (芦荟, 药用芦荟)",
     "careTips": "当土壤完全干燥时浇水（每2-3周）。深度浇水但频率要低。偏好明亮间接光至直射光。低湿度即可。生长季节每年2-3次用平衡肥料以四分之一浓度施肥。当侧芽（子株）达到母株大小的1/3时移除以繁殖。每2-3年换盆。叶片中的凝胶具有护肤的药用价值。过度浇水导致腐烂。宠物摄入有毒。人类摄入有轻微毒性；凝胶外用于皮肤安全。 去除基部干枯叶片。修剪徒长茎干以促进紧凑生长。切口需风干结痂后再扦插。",
     "origin": "阿拉伯半岛"
@@ -1131,17 +1131,17 @@
   },
   {
     "id": "euphorbia-tirucalli",
-    "typeName": "铅笔仙人掌",
-    "description": "也称：火棍植物、光棍树。引人注目的多肉植物，细长的铅笔状枝条在强光下变为鲜艳的红橙色，实际上是大戟科而非真正的仙人掌。",
-    "commonExamples": "Euphorbia tirucalli (铅笔仙人掌, 火棍植物, 光棍树), E. tirucalli 'Sticks on Fire'",
+    "typeName": "绿玉树",
+    "description": "也称：光棍树、绿珊瑚、铅笔仙人掌。大戟科多肉植物，细长的绿色枝条形似铅笔。部分品种在强光下枝梢呈橙红色。",
+    "commonExamples": "Euphorbia tirucalli (绿玉树, 绿珊瑚), E. tirucalli 'Sticks on Fire' (火棍)",
     "careTips": "少量浇水；两次浇水间让土壤完全干透。强直射光可获得最佳色彩—全日照使枝尖呈鲜艳红色。偏好低湿度。排水良好的砂质或粗粒多肉培养土。春季轻微施肥一次。处理时要极其小心—白色乳状汁液对皮肤和眼睛刺激性强；修剪时戴手套。室内可长得很大（达2米）。对宠物和人类有毒（腐蚀性乳胶汁液）。",
     "origin": "非洲"
   },
   {
     "id": "euphorbia-trigona",
-    "typeName": "非洲乳树",
-    "description": "也称：大教堂仙人掌。 烛台形多肉，绿色茎叶；乳白色汁液有毒—小心处理。",
-    "commonExamples": "Euphorbia trigona (非洲乳树, 大教堂仙人掌)",
+    "typeName": "彩云阁",
+    "description": "也称：埃尔曼大戟、非洲乳树。多肉植物，绿色的茎有三条棱，分枝形似烛台。乳白色汁液有毒，处理时须小心。",
+    "commonExamples": "Euphorbia trigona (彩云阁, 非洲乳树, 大教堂仙人掌)",
     "careTips": "当土壤干燥时浇水（每1-2周）。明亮间接光。低湿度即可。每年施肥2-3次。汁液有毒—戴手套、洗手。对宠物有毒。 去除基部干枯叶片。修剪徒长茎干以促进紧凑生长。切口需风干结痂后再扦插。",
     "origin": "中非"
   },
@@ -1155,7 +1155,7 @@
   },
   {
     "id": "gasteria",
-    "typeName": "沙鱼掌属",
+    "typeName": "鲨鱼掌属",
     "description": "与十二卷属相关的舌状多肉植物，耐阴且易于护理。",
     "commonExamples": "Gasteria bicolor, G. verrucosa, G. 'Little Warty'",
     "careTips": "当土壤干燥时浇水（每1-2周）。比沙漠多肉植物更频繁。偏好明亮间接光至中等光；比大多数多肉植物更耐低光照。偏好中等湿度。春至秋每月用平衡肥料以一半浓度施肥。每2-3年换盆。耐阴且易于护理。与十二卷属相关。 去除基部干枯叶片。修剪徒长茎干以促进紧凑生长。切口需风干结痂后再扦插。",
@@ -1163,10 +1163,10 @@
   },
   {
     "id": "graptopetalum",
-    "typeName": "拟石莲属",
-    "description": "也称：幽灵植物, 珍珠母植物。 景天科中具有莲座丛形成叶片的多肉植物，通常称为幽灵植物。",
-    "commonExamples": "Graptopetalum paraguayense (幽灵植物, 珍珠母植物), G. 'Copper Rose', G. 'Purple Delight'",
-    "careTips": "当土壤完全干燥时浇水（每2-3周）。非常耐旱。偏好明亮间接光至直射光 - 更多光线增强颜色。低湿度即可。生长季节每年2-3次用多肉肥料以四分之一浓度施肥。排水良好的土壤必不可少。每2-3年换盆。莲座丛形成，具有美丽的颜色。通常称为幽灵植物。 去除基部干枯叶片。修剪徒长茎干以促进紧凑生长。切口需风干结痂后再扦插。",
+    "typeName": "风车莲属",
+    "description": "也称：胧月属、风车草属。景天科多肉植物，肉质叶片紧密排列成莲座状，星形小花开在细长的花梗上。",
+    "commonExamples": "Graptopetalum paraguayense (胧月, 幽灵植物, 珍珠母植物), G. 'Copper Rose', G. 'Purple Delight'",
+    "careTips": "当土壤完全干燥时浇水（每2-3周）。非常耐旱。偏好明亮间接光至直射光 - 更多光线增强颜色。低湿度即可。生长季节每年2-3次用多肉肥料以四分之一浓度施肥。排水良好的土壤必不可少。每2-3年换盆。莲座丛形成，具有美丽的颜色。 去除基部干枯叶片。修剪徒长茎干以促进紧凑生长。切口需风干结痂后再扦插。",
     "origin": "墨西哥"
   },
   {
@@ -1195,9 +1195,9 @@
   },
   {
     "id": "kalanchoe-luciae",
-    "typeName": "宽叶落地生根",
-    "description": "也称：桨叶。 具扁平桨形叶的多肉，明亮光下叶缘变红；一次性开花（开花后死亡）。",
-    "commonExamples": "Kalanchoe luciae (宽叶落地生根, 桨叶)",
+    "typeName": "唐印",
+    "description": "也称：桨叶。具扁平桨形叶的多肉，明亮光下叶缘变红；一次性开花（开花后死亡）。",
+    "commonExamples": "Kalanchoe luciae (唐印)",
     "careTips": "当土壤干燥时浇水（每1-2周）。明亮光增强红边。低湿度即可。少量施肥。对宠物有毒。 去除基部干枯叶片。修剪徒长茎干以促进紧凑生长。切口需风干结痂后再扦插。",
     "origin": "南非"
   },
@@ -1219,9 +1219,9 @@
   },
   {
     "id": "portulacaria-afra",
-    "typeName": "象脚树",
-    "description": "也称：矮玉树。 小叶多肉，常与玉树混淆；耐旱，可做盆景。原产南非。",
-    "commonExamples": "Portulacaria afra (矮玉树, 象脚树)",
+    "typeName": "马齿苋树",
+    "description": "也称：金枝玉叶、银杏木、矮玉树。小叶多肉，常与玉树混淆；耐旱，可做盆景。原产南非。",
+    "commonExamples": "Portulacaria afra (马齿苋树, 金枝玉叶, 银杏木)",
     "careTips": "当土壤干燥时浇水（每1-2周）。明亮间接光至直射光。低湿度即可。每年施肥2-3次。对宠物无毒。 去除基部干枯叶片。修剪徒长茎干以促进紧凑生长。切口需风干结痂后再扦插。",
     "origin": "南非"
   },
@@ -1236,7 +1236,7 @@
   {
     "id": "sempervivum",
     "typeName": "长生草",
-    "description": "又名：长生草。景天科耐寒多肉植物，形成莲座状并产生侧芽。极耐寒耐旱，适合岩石花园、高山花园和容器种植。",
+    "description": "景天科耐寒多肉植物，形成莲座状并产生侧芽。极耐寒耐旱，适合岩石花园、高山花园和容器种植。",
     "commonExamples": "Sempervivum tectorum (普通长生草, 母鸡和小鸡), S. arachnoideum (蛛网长生草), 许多栽培品种",
     "careTips": "当土壤完全干燥时浇水（每2-3周）。非常耐旱。偏好明亮间接光至直射光。低湿度即可。少量施肥（每年2-3次）用多肉肥料以四分之一浓度施肥。排水良好的土壤必不可少。在母株（母鸡）周围产生侧芽（小鸡）。每2-3年换盆。非常耐寒的多肉植物。 去除基部干枯叶片。修剪徒长茎干以促进紧凑生长。切口需风干结痂后再扦插。",
     "origin": "欧洲山区"
@@ -1251,9 +1251,9 @@
   },
   {
     "id": "split-rock",
-    "typeName": "碧光环裂岩",
-    "description": "也称：开裂石。 模拟石头的多肉植物，像一块裂开的石头，与生石花近亲但稍大。原产于南非。",
-    "commonExamples": "Pleiospilos nelii (碧光环裂岩, 开裂石, 拟态植物), P. nelii 'Royal Flush' (紫色品种)",
+    "typeName": "帝玉",
+    "description": "也称：开裂石。原产于南非的多肉植物，成对的肥厚叶片形似裂开的卵石。外形与生石花相似，植株通常更大。",
+    "commonExamples": "Pleiospilos nelii (帝玉), P. nelii 'Royal Flush' (紫色品种)",
     "careTips": "仅在旧叶完全干枯并被新叶对吸收后才浇水 - 通常每年只需2-4次。浇水过多会导致叠叶（多余叶片对）和腐烂。明亮直射光必不可少 - 每天至少5小时。偏好很低湿度。不需施肥。良好排水必不可少 - 主要使用矿质基质（浮石、珍珠岩）。偏好底部浇水。每3-5年换盆。浇水要求非常特定，类似生石花。 去除基部干枯叶片。修剪徒长茎干以促进紧凑生长。切口需风干结痂后再扦插。",
     "origin": "南非"
   },
@@ -1293,7 +1293,7 @@
     "id": "string-of-pearls",
     "typeName": "珍珠吊兰",
     "description": "具有珠状叶片的垂吊多肉植物，非常适合吊篮。",
-    "commonExamples": "Curio rowleyanus (珍珠吊兰, syn. Senecio rowleyanus), C. herreanus (串珠吊兰)",
+    "commonExamples": "Curio rowleyanus (syn. Senecio rowleyanus; 翡翠珠, 珍珠吊兰), C. herreanus (串珠吊兰)",
     "careTips": "当珍珠（叶片）出现轻微皱缩时浇水 - 这表示需要水分。避免过度浇水导致腐烂。偏好明亮间接光。偏好中等湿度。春至秋每月用多肉肥料以一半浓度施肥。非常适合吊篮。每2-3年换盆。珠状叶片很脆弱 - 小心处理。非常受欢迎的垂吊多肉植物。对宠物有毒。 去除基部干枯叶片。修剪徒长茎干以促进紧凑生长。切口需风干结痂后再扦插。",
     "origin": "南非"
   },
@@ -1387,9 +1387,9 @@
   },
   {
     "id": "echinopsis",
-    "typeName": "海胆仙人掌",
-    "description": "也称：复活节百合仙人掌。 球形或柱状仙人掌，可产生大型漏斗状白色、粉色或红色花朵， 常于夜间开放。",
-    "commonExamples": "Echinopsis spp. (复活节百合仙人掌)",
+    "typeName": "仙人球属",
+    "description": "也称：海胆球属。球形或柱状仙人掌，许多种类在夜间开出大型漏斗状花，花色有白、粉、红等。",
+    "commonExamples": "Echinopsis spp. (仙人球属，园艺上也称复活节百合仙人掌)",
     "careTips": "当表层土壤干燥时浇水。偏好明亮间接光；适量晨光也可以。中等湿度（40-50%）。春至秋每月用仙人掌肥料施肥。大型花朵在春季至夏季开花。每1-2年根满盆时换盆。 用干净锋利的工具去除死亡或受损的部分。仅需少量修剪。",
     "origin": "南美洲"
   },
@@ -1419,24 +1419,24 @@
   },
   {
     "id": "mammillaria",
-    "typeName": "疣仙人掌",
-    "description": "也称：仙人球。 紧凑球形仙人掌，具有螺旋状疣突，春季于冠部形成一圈小花。",
-    "commonExamples": "Mammillaria spp. (仙人球)",
+    "typeName": "乳突球属",
+    "description": "紧凑球形仙人掌，具有螺旋状疣突，春季于冠部形成一圈小花。",
+    "commonExamples": "Mammillaria spp. (乳突球属)",
     "careTips": "当表层土壤干燥时浇水。偏好明亮间接光或直射光。中等湿度（40-50%）。春至秋每月用仙人掌肥料施肥。春季花朵在冠部形成环状。排水良好的土壤必不可少。每1-2年根满盆时换盆。 用干净锋利的工具去除死亡或受损的部分。仅需少量修剪。",
     "origin": "墨西哥"
   },
   {
     "id": "old-lady-cactus",
     "typeName": "老妇仙人掌",
-    "description": "覆盖白色毛发的圆形、毛茸茸仙人掌，产生粉色花朵。",
-    "commonExamples": "Mammillaria hahniana (老妇仙人掌), M. bocasana (粉扑仙人掌)",
+    "description": "球状仙人掌，表面密生白色绒毛，春季开粉色小花。",
+    "commonExamples": "Mammillaria hahniana (玉翁, 老妇仙人掌), M. bocasana (粉扑仙人掌)",
     "careTips": "当土壤完全干燥时浇水（夏季每3-4周，冬季更少）。非常耐旱。偏好明亮间接光至直射光。低湿度即可。生长季节每年2-3次用仙人掌肥料施肥。排水良好的土壤必不可少。覆盖白色毛发，呈现毛茸茸外观。春季产生粉色花朵。每3-5年换盆。紧凑、圆形生长习性。 用干净锋利的工具去除死亡或受损的部分。仅需少量修剪。",
     "origin": "墨西哥"
   },
   {
     "id": "opuntia-microdasys",
     "typeName": "兔耳仙人掌",
-    "description": "也称：斑点仙人掌。 扁平垫状仙人掌，具刺毛（微小倒刺刺）而非大刺；处理时需小心。",
+    "description": "也称：黄毛掌、斑点仙人掌。扁平的茎片形似兔耳，表面长着成簇的细小倒钩刺，接触时需格外小心。",
     "commonExamples": "Opuntia microdasys (兔耳仙人掌, 斑点仙人掌)",
     "careTips": "当表层土壤干燥时浇水。偏好明亮间接光至直射光。中等湿度（40-50%）。春至秋每月用仙人掌肥料施肥。 极其小心处理—刺毛易脱落且刺激性强。每1-2年根满盆时换盆。 用干净锋利的工具去除死亡或受损的部分。仅需少量修剪。",
     "origin": "墨西哥"
@@ -1484,8 +1484,8 @@
   {
     "id": "star-cactus",
     "typeName": "星形仙人掌",
-    "description": "也称：沙美元仙人掌。 具有星形图案的小型、圆形仙人掌，生长非常缓慢且稀有。",
-    "commonExamples": "Astrophytum asterias (星形仙人掌, 沙美元仙人掌, 海胆仙人掌)",
+    "description": "具有星形图案的小型、圆形仙人掌，生长非常缓慢且稀有。",
+    "commonExamples": "Astrophytum asterias (星冠, 星球, 星形仙人掌, 沙美元仙人掌)",
     "careTips": "当土壤完全干燥时浇水（夏季每3-4周，冬季很少）。非常耐旱。偏好明亮间接光至直射光。低湿度即可。少量施肥（每年2-3次）用仙人掌肥料以四分之一浓度施肥。排水良好的土壤必不可少。生长非常缓慢。顶部星形图案。产生黄色花朵。每3-5年换盆。稀有且在野外受保护。 用干净锋利的工具去除死亡或受损的部分。仅需少量修剪。",
     "origin": "德克萨斯州及墨西哥北部"
   },
@@ -1500,7 +1500,7 @@
   {
     "id": "african-violets",
     "typeName": "非洲紫罗兰",
-    "description": "苦苣苔科中具有毛茸茸叶片和多彩花朵的紧凑开花植物，避免叶片沾水。包括各种不同花色的栽培品种，单瓣、重瓣或皱边花。",
+    "description": "也称：非洲堇。苦苣苔科中具有毛茸茸叶片和多彩花朵的紧凑开花植物，避免叶片沾水。包括各种不同花色的栽培品种，单瓣、重瓣或皱边花。",
     "commonExamples": "Streptocarpus ionanthus (syn. Saintpaulia ionantha) (非洲紫罗兰), 各种不同花色的栽培品种，单瓣、重瓣或皱边花",
     "careTips": "保持土壤轻微湿润。始终从底部浇水或避免弄湿叶片 - 叶片上的水会导致永久性斑点。使用室温水。偏好明亮间接光；直射阳光会灼伤叶片。偏好高湿度（50-60%）。每2-3周用非洲紫罗兰肥料施肥以促进持续开花。每年春季换盆。去除凋谢花朵。冠腐病很常见 - 避免过度浇水。 及时摘除残花以促进再次开花。花期后修剪徒长枝条。",
     "origin": "东非"
@@ -1508,8 +1508,8 @@
   {
     "id": "anthurium-flamingo",
     "typeName": "火烈鸟花",
-    "description": "经典热带室内植物，心形佛焰苞光泽亮丽，色彩有红、粉、白或珊瑚色，养护得当可全年开花。",
-    "commonExamples": "Anthurium andraeanum (红掌, 火鹤花), A. scherzerianum (猪尾红掌)",
+    "description": "以观花为主的花烛属植物。鲜艳的佛焰苞环绕肉穗花序，常见红、粉、白和珊瑚色。养护得当时可全年开花。",
+    "commonExamples": "Anthurium andraeanum (花烛, 安祖花, 火鹤花), A. scherzerianum (猪尾红掌)",
     "careTips": "当表层2-3厘米土壤干燥时浇水；保持微湿但勿积水。明亮间接光—直射光会使佛焰苞褪色。偏好高湿度（60%+）；定期喷雾或使用卵石托盘。排水良好的粗粒天南星科培养土。春至秋每月用四分之一浓度高磷肥施肥促花。擦拭叶片除尘。对宠物有毒（草酸钙结晶）。 及时摘除残花以促进再次开花。花期后修剪徒长枝条。",
     "origin": "哥伦比亚及厄瓜多尔"
   },
@@ -1523,11 +1523,11 @@
   },
   {
     "id": "begonia-ferox",
-    "typeName": "棘刺秋海棠",
-    "description": "戏剧性的根茎秋海棠，深色叶片上覆盖锥形黑色尖刺(泡状突起)。最奇特的室内植物之一。原产越南石灰岩洞穴。",
-    "commonExamples": "Begonia ferox (棘刺秋海棠)",
+    "typeName": "黑峰秋海棠",
+    "description": "也称：刺秋海棠。原产于中国广西石灰岩地区的根茎型秋海棠。深绿色叶片上布满黑色的圆锥状突起。",
+    "commonExamples": "Begonia ferox (黑峰秋海棠)",
     "careTips": "表层2厘米土壤干燥时浇水；避免叶片沾水。明亮间接光。高湿度(60-70%)对尖刺发育至关重要。排水极好的基质(珍珠岩、树皮、浮石)。春至秋每月施稀薄平衡肥。自然生长在石灰岩上——偏微碱性水或土中加碎牡蛎壳。不耐27°C以上高温。易根腐。对宠物有毒。 及时摘除残花以促进再次开花。花期后修剪徒长枝条。",
-    "origin": "越南"
+    "origin": "中国广西"
   },
   {
     "id": "begonia-maculata",
@@ -1548,8 +1548,8 @@
   {
     "id": "bromeliad-aechmea",
     "typeName": "光萼荷凤梨",
-    "description": "也称：银花瓶植物, 瓮植物。 具有粉红色花穗和银色带状叶片的凤梨科植物。",
-    "commonExamples": "Aechmea fasciata (银花瓶植物, 瓮植物), A. 'Blue Rain'",
+    "description": "具有粉红色花穗和银色带状叶片的凤梨科植物。",
+    "commonExamples": "Aechmea fasciata (蜻蜓凤梨, 银花瓶植物, 瓮植物), A. 'Blue Rain'",
     "careTips": "始终保持中央杯状结构（储水器）充满水。土壤干燥时浇水。每月更换杯水以防积水和蚊虫滋生。偏好明亮间接光。偏好高湿度（50-60%）。春至秋每月通过向杯水中添加稀释肥料施肥。花穗持续数月。开花后，植物产生侧芽（子株） - 母株死亡但子株可以分离并换盆。 及时摘除残花以促进再次开花。花期后修剪徒长枝条。",
     "origin": "巴西"
   },
@@ -1596,7 +1596,7 @@
   {
     "id": "crown-of-thorns",
     "typeName": "虎刺梅",
-    "description": "也称：基督刺。 多刺多肉灌木，具彩色苞片，明亮光线下可全年开花。",
+    "description": "也称：铁海棠、麒麟刺、基督刺。多刺多肉灌木，具彩色苞片，明亮光线下可全年开花。",
     "commonExamples": "Euphorbia milii (虎刺梅, 基督刺)",
     "careTips": "当表层土壤干燥时浇水。偏好明亮间接光至直射光。中等湿度（40-50%）。春至秋每月用平衡肥料施肥。乳汁具刺激性—处理时需小心。对宠物有毒。每1-2年根满盆时换盆。 及时摘除残花以促进再次开花。花期后修剪徒长枝条。",
     "origin": "马达加斯加"
@@ -1660,7 +1660,7 @@
   {
     "id": "hoya-carnosa",
     "typeName": "球兰",
-    "description": "也称：瓷花。 具有厚实蜡质叶片和芳香星形花朵的经典球兰。",
+    "description": "也称：毬兰、樱兰、瓷花。具有厚实蜡质叶片和芳香星形花朵的经典球兰。",
     "commonExamples": "Hoya carnosa (球兰, 瓷花), H. carnosa 'Krimson Princess', H. carnosa 'Compacta'",
     "careTips": "当大部分盆土干燥时浇水（每1-2周）。比许多室内植物更耐旱。偏好明亮间接光；一些直射晨光促进开花。中等湿度（40-50%）即可。春至秋每月用平衡肥料以一半浓度施肥。不要去除凋谢的花梗（花梗） - 它们会重新开花。每2-3年换盆。芳香星形花朵。可垂吊或攀爬。 及时摘除残花以促进再次开花。花期后修剪徒长枝条。",
     "origin": "东亚至澳大利亚"
@@ -1699,9 +1699,9 @@
   },
   {
     "id": "kalanchoe",
-    "typeName": "长寿花属",
+    "typeName": "伽蓝菜属",
     "description": "景天科中具有鲜艳持久花朵和肉质叶片的开花多肉植物。",
-    "commonExamples": "Kalanchoe blossfeldiana (长寿花, 花店长寿花), K. tomentosa (熊童子, 巧克力士兵), Bryophyllum daigremontianum (落地生根, syn. K. daigremontiana)",
+    "commonExamples": "Kalanchoe blossfeldiana (长寿花), K. tomentosa (月兔耳), K. daigremontiana (syn. Bryophyllum daigremontianum; 大叶落地生根), K. pinnata (落地生根)",
     "careTips": "当土壤干燥时浇水（每1-2周）。从基部浇水避免弄湿叶片，这会导致腐烂。偏好明亮间接光至直射光。低湿度即可。春至秋每月用平衡肥料以一半浓度施肥。要重新开花，每天提供12-14小时黑暗，持续6周。去除凋谢花朵。每1-2年换盆。鲜艳持久的花朵。",
     "origin": "马达加斯加"
   },
@@ -1731,17 +1731,17 @@
   },
   {
     "id": "paphiopedilum",
-    "typeName": "兆兰",
-    "description": "也称：拖鞋兰、维纳斯拖鞋。地生兰花，因其独特的囊袋状唇瓣而备受珍视，可捕获传粉昆虫，花色丰富，有大地色、绿色以及引人注目的斑点或条纹图案。",
-    "commonExamples": "Paphiopedilum maudiae (莫迪拖鞋兰), P. delenatii (越南拖鞋兰), P. rothschildianum (罗斯柴尔德拖鞋兰), P. insigne",
-    "careTips": "保持培养土均匀湿润但勿积水；表层微干时浇水。中等间接光—禁直射光；斑叶品种比绿叶品种更耐弱光。需要高湿度（60%+）。使用细粒兰花树皮加珠光岩和水苔；为地生兰，非大多数兰花的附生型。每2周用淡薄平衡兰花肥施肥（每月冲洗一次防盐分积累）。勿向囊袋中喷水—会导致腐烂。培养土分解时每1-2年换盆。对宠物无毒。 去除枯叶或花后花茎。空气植物仅需少量修剪。",
+    "typeName": "兜兰",
+    "description": "也称：拖鞋兰、维纳斯拖鞋。唇瓣呈独特的兜状，花朵常带有醒目的斑点或条纹。",
+    "commonExamples": "Paphiopedilum Maudiae (莫迪拖鞋兰), P. delenatii (越南兜兰), P. rothschildianum (罗斯柴尔德兜兰), P. insigne",
+    "careTips": "保持培养土均匀湿润但勿积水；表层微干时浇水。中等间接光，禁直射光；斑叶品种比绿叶品种更耐弱光。需要高湿度（60%+）。使用细粒兰花树皮加珍珠岩和水苔；为地生兰，非大多数兰花的附生型。每2周用淡薄平衡兰花肥施肥（每月冲洗一次防盐分积累）。勿向囊袋中喷水，会导致腐烂。培养土分解时每1-2年换盆。对宠物无毒。去除枯叶或花后花茎。",
     "origin": "热带亚洲"
   },
   {
     "id": "peace-lilies",
     "typeName": "白掌",
-    "description": "具有白色佛焰苞和深绿色叶片的天南星科植物，优秀的空气净化器，缺水时明显下垂作为浇水指示。包括从紧凑到大型的各种栽培品种。",
-    "commonExamples": "Spathiphyllum wallisii (白掌), S. wallisii 'Domino', S. 'Sensation', S. floribundum, S. 'Mauna Loa'",
+    "description": "白鹤芋属的观赏植物，园艺上常称一帆风顺。白色佛焰苞衬着深绿色叶片，缺水时叶片明显下垂。品种从小型盆栽到大型观叶植物都有。",
+    "commonExamples": "Spathiphyllum wallisii, S. wallisii 'Domino', S. 'Sensation', S. floribundum 'Clevelandii' (白掌, 白鹤芋), S. 'Mauna Loa'",
     "careTips": "保持土壤持续湿润但不积水，当叶片略微下垂时浇水。偏好明亮间接光；可耐受低光但可能不开花。偏好高湿度（50-60%）。生长季节每6-8周用平衡肥料施肥。去除凋谢花朵以促进新开花。当根部填满容器时换盆，通常每1-2年。优秀的空气净化器。人类和宠物摄入后有毒；引起口腔刺激。 对宠物有毒。 及时摘除残花以促进再次开花。花期后修剪徒长枝条。",
     "origin": "热带美洲"
   },
@@ -1749,7 +1749,7 @@
     "id": "phalaenopsis-orchids",
     "typeName": "蝴蝶兰",
     "description": "兰科中最常见且对初学者友好的蝴蝶兰属，具有持久的花朵。有各种颜色可选。",
-    "commonExamples": "Phalaenopsis (蝴蝶兰, 蝴蝶兰), 各种颜色的杂交栽培品种",
+    "commonExamples": "Phalaenopsis (蝴蝶兰), 各种颜色的杂交栽培品种",
     "careTips": "每周浸泡根部15-20分钟，然后让其在浇水之间干燥。切勿让其坐在水中。避免冠部（中心）进水，这会导致致命的冠腐病。使用排水良好的兰花树皮混合土，绝不使用普通盆栽土。偏好明亮间接光；直射阳光会灼伤叶片。偏好高湿度（50-70%）。春至秋每周用兰花肥料以四分之一浓度施肥。当树皮分解时，每1-2年换盆。花期持续2-3个月。最友好的初学者兰花。 及时摘除残花以促进再次开花。花期后修剪徒长枝条。",
     "origin": "东南亚"
   },
@@ -1763,17 +1763,17 @@
   },
   {
     "id": "stephanotis",
-    "typeName": "非洲茉莉",
-    "description": "也称：马达加斯加茉莉、新娘花。缠绕藤本，开出蜡质管状白色花朵，香气精致，传统上用于婚礼花束。",
-    "commonExamples": "Stephanotis floribunda (非洲茉莉, 新娘花, 蜡花)",
+    "typeName": "马达加斯加茉莉",
+    "description": "也称：多花耳药藤、新娘花。缠绕藤本，开出蜡质管状白色花朵，香气精致，传统上用于婚礼花束。",
+    "commonExamples": "Stephanotis floribunda (马达加斯加茉莉)",
     "careTips": "春至秋保持土壤均匀湿润；冬季减少但勿完全干透。明亮间接光—一些早晨阳光有益。偏好高湿度（50-60%+）。排水良好的培养土。春夏季每2周用半浓度平衡肥施肥。提供棚架或环形支架供其攀缘。花苞形成后避免移动—位置或光照改变常导致落苞。凉爽的冬季休息（13-16°C）促进开花。对宠物有轻度毒性。 及时摘除残花以促进再次开花。花期后修剪徒长枝条。",
     "origin": "马达加斯加"
   },
   {
     "id": "streptocarpus",
-    "typeName": "海角樱草",
-    "description": "苦苣苔，具带状叶和蓝、紫、粉或白色喇叭形花朵。",
-    "commonExamples": "Streptocarpus spp. (海角樱草)",
+    "typeName": "堇兰",
+    "description": "也称：海角樱草、旋果花、扭果花。苦苣苔科观花植物，叶片呈带状，花朵呈喇叭形，有蓝、紫、粉、白等多种花色。",
+    "commonExamples": "Streptocarpus spp. (海角樱草), Streptocarpus hybrids (堇兰)",
     "careTips": "当表层土壤干燥时浇水。偏好明亮间接光；避免直射阳光。中等湿度（40-50%）。春至秋每月用平衡肥料以一半浓度施肥。花期长。对宠物无毒。每1-2年根满盆时换盆。 及时摘除残花以促进再次开花。花期后修剪徒长枝条。",
     "origin": "南非"
   },
@@ -1829,7 +1829,7 @@
     "id": "calathea-orbifolia",
     "typeName": "圆叶竹芋",
     "description": "具有银色条纹圆形叶片的大型竹芋，需要高湿度，叶片在夜间折叠（感夜性）。",
-    "commonExamples": "Goeppertia orbifolia (圆叶竹芋, 圆叶竹芋), 较大的竹芋品种之一",
+    "commonExamples": "Goeppertia orbifolia (圆叶竹芋), 较大的竹芋品种之一",
     "careTips": "保持土壤均匀湿润，切勿干燥。高湿度（60-70%）必不可少 - 使用加湿器。仅使用蒸馏水或过滤水以防止叶片褐变。偏好明亮间接光；直射阳光会褪色银色条纹。春至秋每月用平衡肥料以一半浓度施肥。叶片在夜间折叠（感夜性）。每1-2年换盆。较大的竹芋品种之一。每月擦拭大叶片。. 对宠物无毒。 用干净剪刀修剪叶缘褐色部分。去除茎部黄叶。修剪徒长茎干以促进丰满。",
     "origin": "玻利维亚"
   },
@@ -1899,9 +1899,9 @@
   },
   {
     "id": "maranta-prayer-plant",
-    "typeName": "斑叶祈祷竹芋",
-    "description": "也称：孔雀竹芋。具有红色叶脉叶片在夜间折叠的经典竹芋。",
-    "commonExamples": "Maranta leuconeura (竹芋), M. leuconeura var. erythroneura (红脉豹纹竹芋), M. leuconeura var. kerchoveana (兔足竹芋)",
+    "typeName": "豹斑竹芋",
+    "description": "叶面有成对的深色斑纹，有些品种的叶脉呈红色。入夜后叶片向上合拢。",
+    "commonExamples": "Maranta leuconeura (豹斑竹芋), M. leuconeura var. erythroneura (红脉豹纹竹芋), M. leuconeura var. kerchoveana (兔足竹芋)",
     "careTips": "保持土壤均匀湿润，切勿干燥。偏好高湿度（60-70%） - 使用加湿器或石砾水盘。使用蒸馏水或过滤水以防止叶片褐变。偏好明亮间接光；直射阳光会灼伤叶片。春至秋每月用平衡肥料以一半浓度施肥。红色叶脉叶片在夜间折叠（感夜性）。每1-2年换盆。每月擦拭叶片。 用干净剪刀修剪叶缘褐色部分。去除茎部黄叶。修剪徒长茎干以促进丰满。",
     "origin": "巴西"
   },
@@ -1948,8 +1948,8 @@
   {
     "id": "english-ivy",
     "typeName": "常春藤",
-    "description": "具有裂叶的经典垂吊藤本，可在室内或室外种植。",
-    "commonExamples": "Hedera helix (常春藤, 常春藤), H. helix 'Glacier', H. helix 'Needlepoint'",
+    "description": "也称：洋常春藤。具有裂叶的经典垂吊藤本，可在室内或室外种植。",
+    "commonExamples": "Hedera helix (常春藤), H. helix 'Glacier', H. helix 'Needlepoint'",
     "careTips": "保持土壤略微湿润。偏好较凉爽温度（15-21°C）。偏好明亮间接光。偏好中等湿度（40-50%）。春至秋每月用平衡肥料以一半浓度施肥。容易患红蜘蛛 - 定期喷雾并检查叶片。修剪以控制长度。每1-2年换盆。可在室内或室外种植。对宠物有毒。",
     "origin": "欧洲及西亚"
   },
@@ -2099,8 +2099,8 @@
   },
   {
     "id": "tradescantia",
-    "typeName": "吊竹梅属",
-    "description": "也称：紫露草。 鸭跖草科中具有彩色条纹或纯色叶片的快速生长垂吊植物。",
+    "typeName": "紫露草属",
+    "description": "鸭跖草科中具有彩色条纹或纯色叶片的快速生长垂吊植物。",
     "commonExamples": "Tradescantia zebrina (吊竹梅), T. pallida (紫鸭跖草), T. fluminensis (白花紫露草), T. spathacea (紫背万年青)",
     "careTips": "保持土壤轻微湿润，浇水之间略微干燥。生长非常快速 - 可能需要频繁修剪。明亮间接光保持鲜艳颜色；低光导致细长生长。中等湿度（40-50%）即可。春至秋每月用平衡肥料以一半浓度施肥。摘心以促进丛生。每1-2年换盆。非常适合吊篮。易于从插条繁殖。对宠物轻度有毒——可能引起口腔和皮肤刺激。",
     "origin": "美洲"
@@ -2140,9 +2140,9 @@
   {
     "id": "ficus-audrey",
     "typeName": "奥黛丽橡皮树",
-    "description": "比琴叶榨更容易养护的近亲，叶片天鹅绒卵圆形，树干浅色，作为大型室内观叶植物越来越受欢迎。",
-    "commonExamples": "Ficus benghalensis (奥黛丽橡皮树, 室内榨树品种)",
-    "careTips": "当表层2-5厘米土壤干燥时浇水；比琴叶榨更容易但仍不喜浇水过多。偏好明亮间接光—耐一些早晨直射光。中等湿度即可。排水良好的培养土。春至秋每月半浓度施肥。用湿布擦拭天鹅绒叶面除尘。比琴叶榨更少落叶但仍不喜被移动。对宠物有毒（乳白色乳汁液）。 春季修剪塑形。去除交叉或内向生长的枝条。在节点上方干净利落地剪切；会有乳胶汁液流出。",
+    "description": "孟加拉榕的室内观叶品种。卵形叶片带有天鹅绒般的质感，树干颜色较浅，通常比琴叶榕更容易养护。",
+    "commonExamples": "Ficus benghalensis 'Audrey' (奥黛丽橡皮树)",
+    "careTips": "当表层2-5厘米土壤干燥时浇水；比琴叶榕更容易但仍不喜浇水过多。偏好明亮间接光，耐一些早晨直射光。中等湿度即可。排水良好的培养土。春至秋每月半浓度施肥。用湿布擦拭天鹅绒叶面除尘。比琴叶榕更少落叶但仍不喜被移动。对宠物有毒（乳白色汁液）。 春季修剪塑形。去除交叉或内向生长的枝条。在节点上方干净利落地剪切；会有乳胶汁液流出。",
     "origin": "印度"
   },
   {
@@ -2172,16 +2172,16 @@
   {
     "id": "fiddle-leaf-fig",
     "typeName": "琴叶榕",
-    "description": "具有大提琴形叶片但挑剔的流行榕树，需要一致的护理和稳定的环境。",
-    "commonExamples": "Ficus lyrata (琴叶榕, 琴叶榕), F. lyrata 'Bambino' (紧凑品种), F. lyrata variegated (稀有)",
+    "description": "也称：大琴叶榕。榕属观叶植物，叶片宽大，形似提琴，对光照和浇水的变化较敏感。",
+    "commonExamples": "Ficus lyrata (琴叶榕), F. lyrata 'Bambino' (紧凑品种), F. lyrata (斑叶品种)",
     "careTips": "当表层5-8厘米土壤干燥时浇水。对过度浇水和位置变化非常敏感 - 可能掉叶。避免通风和突然温度变化。明亮间接光必不可少 - 定期旋转以均匀生长。偏好高湿度（60%+）。春至秋每月用平衡肥料以一半浓度施肥。每月擦拭大叶片。每2-3年换盆。受欢迎但挑剔 - 需要一致的护理和稳定的环境。对宠物有毒。 春季修剪塑形。去除交叉或内向生长的枝条。在节点上方干净利落地剪切；会有乳胶汁液流出。",
     "origin": "西非"
   },
   {
     "id": "rubber-plant",
     "typeName": "橡皮树",
-    "description": "也称：橡胶树。 具有大而光泽的深绿色或酒红色叶片的流行榕树，可长成树木。",
-    "commonExamples": "Ficus elastica (橡皮树, 橡胶树), F. elastica 'Burgundy'",
+    "description": "也称：印度榕。具有大而光泽的深绿色或酒红色叶片的流行榕树，可长成树木。",
+    "commonExamples": "Ficus elastica (橡皮树), F. elastica 'Burgundy'",
     "careTips": "当表层5-8厘米土壤干燥时浇水。避免过度浇水易致根腐。对位置变化敏感 - 移动时可能掉叶。偏好明亮间接光；一些直射晨光也可以。偏好中等至高湿度（50-60%）。春至秋每月用平衡肥料以一半浓度施肥。每月擦拭大而光泽的叶片。修剪以控制高度。每2-3年换盆。可长成树木。对宠物有毒。",
     "origin": "南亚及东南亚"
   },
@@ -2204,15 +2204,15 @@
   {
     "id": "bird-of-paradise",
     "typeName": "鹤望兰",
-    "description": "也称：鹤花。 旅人蕉科中具有独特鸟形花朵和香蕉状叶片的大型热带植物。",
-    "commonExamples": "Strelitzia reginae (鹤望兰, 鹤花), S. nicolai (大鹤望兰, 野香蕉)",
+    "description": "旅人蕉科大型热带植物，叶片宽大似芭蕉，花朵形似飞鸟。",
+    "commonExamples": "Strelitzia reginae (鹤望兰, 天堂鸟, 鹤花), S. nicolai (大鹤望兰, 野香蕉)",
     "careTips": "当表层5厘米土壤干燥时浇水。生长季节保持持续湿润，冬季减少。偏好明亮间接光至直射光 - 需要大量光照才能开花。偏好高湿度（50-60%）。春至秋每月用平衡肥料以一半浓度施肥。每月擦拭大叶片。每2-3年换盆。独特的鸟形花朵。可长到相当大 - 提供充足空间。对宠物有毒。 去除枯死或变黄的叶片。修剪以保持理想株型。",
     "origin": "南非"
   },
   {
     "id": "bird-of-paradise-white",
     "typeName": "白花天堂鸟",
-    "description": "也称：大天堂鸟。大型热带植物，具芭蕉般的叶片和醒目的白蓝色鹤形花朵。室外可长至6米；流行的室内大型观叶植物。",
+    "description": "也称：大鹤望兰、大天堂鸟。大型热带植物，具芭蕉般的叶片和醒目的白蓝色鹤形花朵。室外可长至6米；流行的室内大型观叶植物。",
     "commonExamples": "Strelitzia nicolai (白花天堂鸟、大天堂鸟)",
     "careTips": "表层5厘米土壤干燥时浇水，冬季减少。明亮散射光至直射光——光照充足促进开花。中等湿度即可但喜更高。大型植物需要空间，每2-3年换盆。春至秋每月施平衡肥。叶片随年龄自然开裂属正常现象。修剪基部枯叶。对宠物有轻度毒性。",
     "origin": "南非"
@@ -2229,7 +2229,7 @@
     "id": "coleus",
     "typeName": "彩叶草",
     "description": "唇形科中具有各种图案和颜色鲜艳叶片的彩色观叶植物，摘除花朵以保持叶片。",
-    "commonExamples": "Plectranthus scutellarioides (彩叶草, 彩叶草), 各种杂交栽培品种",
+    "commonExamples": "Coleus scutellarioides (syn. Plectranthus scutellarioides, Solenostemon scutellarioides; 彩叶草), 各种杂交栽培品种",
     "careTips": "保持土壤均匀湿润，避免干燥。明亮间接光保持鲜艳颜色；直射阳光可能褪色。偏好高湿度（50-60%）。春至秋每2周用平衡肥料以一半浓度施肥。摘除花穗以将能量重新导向叶片生长并保持最佳叶色，但开花并不会导致植株死亡。定期摘心以保持丛生生长。每年换盆。易于从插条繁殖。在大多数气候下为一年生。摄入后对宠物轻度有毒。",
     "origin": "东南亚"
   },
@@ -2244,7 +2244,7 @@
   {
     "id": "corpse-flower",
     "typeName": "泰坦魔芋",
-    "description": "也称：尸花。世界上最大的不分枝花序结构，开花时巨大佛焰苞释放腐肉般的恶臭。开花极为罕见，每7-10年一次。",
+    "description": "也称：巨魔芋、尸花。世界上最大的不分枝花序结构，开花时巨大佛焰苞释放腐肉般的恶臭。开花极为罕见，每7-10年一次。",
     "commonExamples": "Amorphophallus titanum (泰坦魔芋、尸花)",
     "careTips": "生长期保持土壤湿润但排水良好。明亮散射光。需要极高湿度（70-80%）。花后完全休眠——大幅减少浇水。成熟球茎需大盆（60厘米以上）。生长季每月施平衡肥。从巨大地下球茎生长。偏好酸性土壤。对宠物无毒。 去除枯死或变黄的叶片。修剪以保持理想株型。",
     "origin": "苏门答腊"
@@ -2325,31 +2325,31 @@
     "id": "nerve-plant",
     "typeName": "网纹草",
     "description": "爵床科中具有独特叶脉的彩色观叶植物，缺水时会明显萎蔫。",
-    "commonExamples": "Fittonia albivenis, F. verschaffeltii (网纹草, 网纹草), F. 'Pink Angel', F. 'Red Anne'",
+    "commonExamples": "Fittonia albivenis, F. verschaffeltii (网纹草), F. 'Pink Angel', F. 'Red Anne'",
     "careTips": "保持土壤均匀湿润，切勿干燥。高湿度（70%+）必不可少 - 使用加湿器或玻璃容器。缺水时会明显萎蔫但浇水后快速恢复。偏好明亮间接光；直射阳光会灼伤叶片。春至秋每月用平衡肥料以一半浓度施肥。摘心以促进丛生。每1-2年换盆。非常适合玻璃容器。各种颜色的独特叶脉。",
     "origin": "南美洲（秘鲁）"
   },
   {
     "id": "norfolk-island-pine",
-    "typeName": "诺福克岛松",
-    "description": "也称：星松。 原生于诺福克岛的室内针叶树，作为节日植物很受欢迎，不是真正的松树但类似，对干燥空气敏感。需要持续湿润。",
-    "commonExamples": "Araucaria heterophylla (诺福克岛松, 星松)",
-    "careTips": "保持土壤均匀湿润，避免完全干燥。偏好高湿度（50-60%） - 在干燥条件下定期喷雾或使用加湿器。偏好明亮间接光；一些直射晨光也可以。偏好春至秋每月用平衡肥料以一半浓度施肥。对干燥空气敏感 - 棕色针叶表示低湿度。每2-3年换盆。作为节日植物很受欢迎。尽管名称如此，但不是真正的松树。 去除枯死或变黄的叶片。修剪以保持理想株型。",
+    "typeName": "异叶南洋杉",
+    "description": "也称：诺福克岛松、星松。原产于诺福克岛的常绿针叶树，枝条轮生，幼株常用作节日盆栽。对干燥空气敏感，喜湿润。",
+    "commonExamples": "Araucaria heterophylla (异叶南洋杉, 诺福克岛松)",
+    "careTips": "保持土壤均匀湿润，避免完全干燥。偏好高湿度（50-60%） - 在干燥条件下定期喷雾或使用加湿器。偏好明亮间接光；一些直射晨光也可以。偏好春至秋每月用平衡肥料以一半浓度施肥。对干燥空气敏感 - 棕色针叶表示低湿度。每2-3年换盆。作为节日植物很受欢迎。 去除枯死或变黄的叶片。修剪以保持理想株型。",
     "origin": "诺福克岛"
   },
   {
     "id": "oxalis",
     "typeName": "酢浆草（三叶草）",
-    "description": "也称：紫叶酢浆草, 假三叶草。 酢浆草科中具有夜间折叠的三叶草状叶片的植物，某些品种会季节性休眠。",
+    "description": "酢浆草科中具有夜间折叠的三叶草状叶片的植物，某些品种会季节性休眠。",
     "commonExamples": "Oxalis triangularis (紫叶酢浆草, 假三叶草), O. regnellii (绿酢浆草, 幸运三叶草)",
     "careTips": "活跃生长期保持土壤湿润。当叶片在休眠期枯萎时显著减少或停止浇水 - 这是正常的。偏好明亮间接光至直射光。中等湿度（40-50%）即可。活跃生长期每月用平衡肥料以一半浓度施肥。三叶草状叶片在夜间折叠。某些品种会季节性休眠 - 不要丢弃，它会重新生长。每2-3年换盆。如果被宠物摄入则有毒。 去除枯死或变黄的叶片。修剪以保持理想株型。",
     "origin": "南美洲"
   },
   {
     "id": "oxalis-triangularis",
-    "typeName": "紫酢浆草",
-    "description": "也称：假酢浆草。 三叶草状植物，紫色三角叶夜间闭合；开粉红或白色小花。",
-    "commonExamples": "Oxalis triangularis (紫酢浆草, 假酢浆草)",
+    "typeName": "紫叶酢浆草",
+    "description": "也称：紫酢浆草、三角紫叶酢浆草、假酢浆草。三叶草状植物，紫色三角叶夜间闭合；开粉红或白色小花。",
+    "commonExamples": "Oxalis triangularis (紫叶酢浆草, 紫酢浆草)",
     "careTips": "当表层土壤干燥时浇水。偏好明亮间接光。春至秋每月施肥。每1-2年换盆。 去除枯死或变黄的叶片。修剪以保持理想株型。",
     "origin": "南美洲"
   },
@@ -2371,9 +2371,9 @@
   },
   {
     "id": "peperomia-obtusifolia",
-    "typeName": "婴儿橡皮树",
-    "description": "厚革质椭圆叶的椒草；直立或垂吊，非真正的橡皮树。",
-    "commonExamples": "Peperomia obtusifolia (婴儿橡皮树)",
+    "typeName": "圆叶椒草",
+    "description": "也称：钝叶椒草、卵叶豆瓣绿。叶片厚实，椭圆形，表面有光泽。茎可直立生长，也可自然下垂。",
+    "commonExamples": "Peperomia obtusifolia (圆叶椒草, 钝叶椒草)",
     "careTips": "当表层土壤干燥时浇水。偏好明亮间接光。春至秋每月施肥。对宠物无毒。每1-2年换盆。 去除枯死或变黄的叶片。修剪以保持理想株型。",
     "origin": "热带美洲"
   },
@@ -2397,15 +2397,15 @@
     "id": "pilea",
     "typeName": "冷水花属",
     "description": "荨麻科中具有圆形或有纹理叶片的紧凑热带观叶植物。",
-    "commonExamples": "Pilea peperomioides (镜面草, 圆叶椒草, UFO植物), P. cadierei (花叶冷水花), P. involucrata (友谊植物)",
+    "commonExamples": "Pilea peperomioides (镜面草, UFO植物), P. cadierei (花叶冷水花), P. involucrata (友谊植物)",
     "careTips": "当表层5厘米土壤干燥时浇水。让其在浇水之间干燥。避免过度浇水。偏好明亮间接光。中等湿度（40-50%）即可。春至秋每月用平衡肥料以一半浓度施肥。紧凑的生长习性。圆形或有纹理的叶片。每1-2年换盆。易于从侧芽或插条繁殖。 去除枯死或变黄的叶片。修剪以保持理想株型。",
     "origin": "全球热带地区"
   },
   {
     "id": "pilea-chinese-money-plant",
     "typeName": "镜面草",
-    "description": "也称：圆叶椒草, UFO植物。 具有直立茎上圆形硬币状叶片的流行冷水花。",
-    "commonExamples": "Pilea peperomioides (镜面草, 圆叶椒草, UFO植物)",
+    "description": "也称：翠屏草、UFO植物。具有直立茎上圆形硬币状叶片的流行冷水花。",
+    "commonExamples": "Pilea peperomioides (镜面草、翠屏草)",
     "careTips": "当表层5厘米土壤干燥时浇水。让其在浇水之间干燥。偏好明亮间接光；定期旋转以均匀生长。中等湿度（40-50%）即可。春至秋每月用平衡肥料以一半浓度施肥。产生侧芽（子株），可以分离并换盆。每1-2年换盆。直立茎上的圆形硬币状叶片。受欢迎且易于护理。 去除枯死或变黄的叶片。修剪以保持理想株型。",
     "origin": "中国（云南）"
   },
@@ -2475,10 +2475,10 @@
   },
   {
     "id": "banyan",
-    "typeName": "榨树",
-    "description": "具戏剧性气生根系统的绞杀榕，气根形成支撑根，使单棵树可覆盖数英亩。印度国树。",
-    "commonExamples": "Ficus benghalensis (印度榨), F. macrophylla (摩顿湾无花果), F. citrifolia",
-    "careTips": "定期浇水保持土壤持续湿润，幼树期尤其重要。室外种植偏好全日照。富含有机质的排水良好土壤。生长季每月施肥。气生根需要湿度才能发育—在干燥气候中定期喷雾。室外需要巨大空间；也可作为室内盆景栽培。对宠物有轻度毒性（乳汁液引起刺激）。 修剪枯死、病变或交叉枝条。最好在休眠期进行。保持中央主干或自然树形。",
+    "typeName": "榕树类",
+    "description": "这类榕树的枝条可长出气生根，触地后形成支柱根，支撑向外伸展的树冠。孟加拉榕是印度的国树。",
+    "commonExamples": "Ficus benghalensis (孟加拉榕), F. macrophylla (摩顿湾无花果), F. citrifolia",
+    "careTips": "定期浇水保持土壤持续湿润，幼树期尤其重要。室外种植偏好全日照。富含有机质的排水良好土壤。生长季每月施肥。气生根需要湿度才能发育，在干燥气候中定期喷雾。室外需要巨大空间；也可作为室内盆景栽培。对宠物有轻度毒性（乳汁液引起刺激）。 修剪枯死、病变或交叉枝条。最好在休眠期进行。保持中央主干或自然树形。",
     "origin": "印度"
   },
   {
@@ -2563,9 +2563,9 @@
   },
   {
     "id": "chinese-elm",
-    "typeName": "榆树",
-    "description": "又名：榔榆。优雅的落叶或半常绿乔木，叶小枝细，树皮斑驳剥落露出橙色、灰色和奶油色。最受欢迎的盆景树种。",
-    "commonExamples": "Ulmus parvifolia（榔榆，中国榆树）",
+    "typeName": "榔榆",
+    "description": "优雅的落叶或半常绿乔木，叶小枝细，树皮斑驳剥落露出橙色、灰色和奶油色。最受欢迎的盆景树种。",
+    "commonExamples": "Ulmus parvifolia (榔榆, 中国榆树)",
     "careTips": "定期浇水——保持土壤湿润但不积水。全日照到半荫。适应大多数土壤。高度抗荷兰榆树病。非常适合盆景——耐修剪和造型。无毒。",
     "origin": "东亚"
   },
@@ -2669,7 +2669,7 @@
     "id": "evergreen-trees",
     "typeName": "常绿树",
     "description": "全年保持叶片的阔叶乔木，提供常年骨架、遮挡和荫蔽；针叶常绿树请参见针叶树。",
-    "commonExamples": "Magnolia grandiflora（荷花玉兰）, Quercus virginiana（弗吉尼亚栎）, Ilex opaca（美国冬青）, Olea europaea（油橄榄）, Cinnamomum camphora（樟树）, Eucalyptus（桉树）",
+    "commonExamples": "Magnolia grandiflora（广玉兰）, Quercus virginiana（弗吉尼亚栎）, Ilex opaca（美国冬青）, Olea europaea（油橄榄）, Cinnamomum camphora（樟树）, Eucalyptus（桉树）",
     "careTips": "定期深度浸泡（生长季节每周）。冬季地面结冰前充分浇水以防止冬季干燥。在基部周围覆盖物以保持水分并保护根部。根据品种，全日照至部分遮阴。早春用常绿肥料施肥。晚冬/早春修剪。提供全年结构和隐私屏障。研究具体品种以获取确切要求。 常绿；冬季生长放缓时减少浇水。",
     "origin": "全球各地"
   },
@@ -2748,7 +2748,7 @@
   {
     "id": "japanese-maple",
     "typeName": "日本枫",
-    "description": "优雅枫树，细裂掌状叶；红、绿或斑叶；秋色绚丽。",
+    "description": "也称：鸡爪槭。优雅枫树，细裂掌状叶；红、绿或斑叶；秋色绚丽。",
     "commonExamples": "Acer palmatum (日本枫)",
     "careTips": "保持土壤均匀湿润；避免干旱胁迫。偏好半阴—全日照易灼叶。排水良好微酸性土壤。春季轻肥。休眠期冬季修剪。防风。红叶品种需适量光照显色。",
     "origin": "东亚"
@@ -2763,9 +2763,9 @@
   },
   {
     "id": "kapok-tree",
-    "typeName": "木棉树",
-    "description": "巨大的热带乔木，可高达60-70米，有板根和宽阔树冠。果实产生丝状纤维（木棉），用于填充和隔热材料。",
-    "commonExamples": "Ceiba pentandra（木棉，吉贝，爪哇木棉）",
+    "typeName": "吉贝",
+    "description": "也称：爪哇木棉。大型热带乔木，树冠宽阔，树干基部常有板根。果实中的丝状纤维可用作填充物和隔热材料。",
+    "commonExamples": "Ceiba pentandra (吉贝)",
     "careTips": "幼树定期浇水；成熟后耐旱。全日照。不耐霜冻。在许多文化中被视为神圣之树——玛雅世界树。无毒。 修剪枯死、病变或交叉枝条。最好在休眠期进行。保持中央主干或自然树形。",
     "origin": "热带美洲"
   },
@@ -2812,7 +2812,7 @@
   {
     "id": "maple",
     "typeName": "枫树",
-    "description": "也称：糖枫。 无患子科中的落叶乔木，以绚丽的秋叶而闻名，许多物种是受欢迎的景观树。",
+    "description": "无患子科槭树属植物，许多种类是落叶乔木，秋叶色彩绚丽，常作景观树。",
     "commonExamples": "Acer saccharum (糖枫), A. rubrum (红枫), A. palmatum (日本枫), A. platanoides (挪威枫), A. saccharinum (银枫)",
     "careTips": "在建立期间定期深浇（前2-3年）。保持持续湿润但排水良好。成熟树木更耐旱。全日照至部分遮荫取决于物种。在建立期间早春用树木肥料施肥。在休眠期晚冬修剪。在基部覆盖。绚丽的秋叶。研究特定物种以获得确切要求。",
     "origin": "北半球"
@@ -2836,8 +2836,8 @@
   {
     "id": "neem",
     "typeName": "印楝",
-    "description": "又名：印度丁香。原产于印度次大陆的常绿乔木，因其药用和杀虫特性被广泛种植。几乎树的每个部分都被用于传统医学。",
-    "commonExamples": "Azadirachta indica（印楝，苦楝树）",
+    "description": "也称：印度丁香。原产于印度次大陆的常绿乔木，因其药用和杀虫特性被广泛种植。几乎树的每个部分都被用于传统医学。",
+    "commonExamples": "Azadirachta indica (印楝)",
     "careTips": "幼树定期浇水；成熟后非常耐旱。全日照。适应贫瘠土壤。不耐霜冻。印楝油是流行的有机杀虫剂。大量食用轻微有毒。 修剪枯死、病变或交叉枝条。最好在休眠期进行。保持中央主干或自然树形。",
     "origin": "印度次大陆"
   },
@@ -2883,16 +2883,16 @@
   },
   {
     "id": "redbud",
-    "typeName": "紫荆",
-    "description": "小型树，早春光枝开洋红小花；心形叶。",
-    "commonExamples": "Cercis canadensis (东部紫荆)",
+    "typeName": "加拿大紫荆",
+    "description": "也称：东部紫荆。小乔木，早春枝上先开出成簇的紫红色小花，随后长出心形叶片。",
+    "commonExamples": "Cercis canadensis (加拿大紫荆)",
     "careTips": "幼树保持土壤均匀湿润。全日照或半阴。排水良好土壤。春季施肥。花后如需可修剪。固氮。易罹溃疡—避免创伤。花可食。秋色黄。",
     "origin": "北美洲东部"
   },
   {
     "id": "redbud-chinese",
-    "typeName": "中国紫荆",
-    "description": "大灌木或小乔木，叶前枝上开粉花；比东部紫荆更耐热。",
+    "typeName": "紫荆",
+    "description": "也称：中国紫荆。大灌木或小乔木，春季叶片萌发前，枝干上开出成簇的粉紫色花朵。",
     "commonExamples": "Cercis chinensis (紫荆)",
     "careTips": "幼树保持土壤均匀湿润。全日照或半阴。排水良好土壤。春季施肥。花后修剪。比 C. canadensis 更耐热。常多干。秋色黄。",
     "origin": "中国"
@@ -2908,7 +2908,7 @@
   {
     "id": "royal-poinciana",
     "typeName": "凤凰木",
-    "description": "也称：火焰树, 红花楹, 凤凰花。 豆科开展型热带乔木，伞状平顶树冠，羽状叶似蕨，初夏数周内满树猩红橙色花朵；世界上最壮观的开花乔木之一，热带地区的经典行道树。",
+    "description": "也称：火树、红花楹、凤凰花。豆科开展型热带乔木，伞状平顶树冠，羽状叶似蕨，初夏数周内满树猩红橙色花朵；世界上最壮观的开花乔木之一，热带地区的经典行道树。",
     "commonExamples": "Delonix regia (凤凰木, 红花楹), D. regia var. flavida (黄花型)",
     "careTips": "定植期间每一到两周深浇一次；成树耐旱，经历旱季后开花最盛。全日照。需要15-38°C的无霜环境；凉爽或干旱时落叶，低于约-2°C会死亡。中等湿度。幼树每年施两三次平衡肥；成树很少需要施肥。任何排水良好的土壤；耐盐碱和贫瘠。浅而广的根系会顶起路面，树冠可扩展10-15米，应距建筑和道路至少6米种植。实生苗5-10年开花；长木质荚果全年挂树。对宠物无毒；避免其啃咬坚硬的荚果。冬末或花后修剪以提高树冠并去除弱枝、交叉枝；枝条较脆，宜早期进行结构性修剪。",
     "origin": "马达加斯加"
@@ -2916,7 +2916,7 @@
   {
     "id": "serviceberry",
     "typeName": "唐棣",
-    "description": "也称：唐棣、六月莓。 小乔木或大灌木，春季白花、可食浆果和亮丽秋色。",
+    "description": "小乔木或大灌木，春季白花、可食浆果和亮丽秋色。",
     "commonExamples": "Amelanchier spp. (唐棣, 六月莓)",
     "careTips": "幼树保持土壤均匀湿润。全日照或半阴。适应多种土壤。春季施肥。晚冬修剪。可食浆果吸引鸟类。秋色出色。北美原生。多季观赏。",
     "origin": "北美洲"
@@ -2947,9 +2947,9 @@
   },
   {
     "id": "sweetgum",
-    "typeName": "枫香",
-    "description": "高大落叶树，星形叶和带刺果球；秋色艳丽。",
-    "commonExamples": "Liquidambar styraciflua (美国枫香)",
+    "typeName": "北美枫香",
+    "description": "也称：美国枫香。高大落叶树，星形叶和带刺果球；秋色艳丽。",
+    "commonExamples": "Liquidambar styraciflua (北美枫香)",
     "careTips": "幼树保持土壤湿润。偏好全日照。耐湿或耐旱土壤。定植时春季施肥。晚冬修剪。秋色红、橙、黄。果球可能掉落—可考虑无果品种。主根深。",
     "origin": "北美洲东部"
   },
@@ -2963,9 +2963,9 @@
   },
   {
     "id": "tulip-tree",
-    "typeName": "鹅掌楸",
-    "description": "也称：北美鹅掌楸、郁金香树。北美东部最高的阔叶硬木，叶片独特四裂，晚春开郁金香形黄绿色花。",
-    "commonExamples": "Liriodendron tulipifera (鹅掌楸, 北美鹅掌楸, 郁金香树)",
+    "typeName": "北美鹅掌楸",
+    "description": "也称：郁金香树。北美东部最高的阔叶硬木，叶片独特四裂，晚春开郁金香形黄绿色花。",
+    "commonExamples": "Liriodendron tulipifera (北美鹅掌楸)",
     "careTips": "建立期和干旱期深浇且定期浇水；对干旱较敏感。偏好全日照。喜深层、湿润、排水良好、微酸至中性土壤。春季对幼树施肥。速生遮荫树。冬季休眠期修剪。叶片上的蚜虫可能产生粘性蜜露。秋季呈现金黄色彩。对宠物无毒。",
     "origin": "北美洲东部"
   },
@@ -2987,9 +2987,9 @@
   },
   {
     "id": "windmill-palm",
-    "typeName": "蒲葵棕榈",
-    "description": "世界上最耐寒的棕榈树，可耐受-15°C低温。扇形叶着生于覆盖深色纤维的树干上。",
-    "commonExamples": "Trachycarpus fortunei (棕榈, 蒲葵)",
+    "typeName": "棕榈",
+    "description": "耐寒的棕榈科乔木，成熟植株可耐受约零下15°C的低温。扇形叶片着生于覆盖深色纤维的树干顶端。",
+    "commonExamples": "Trachycarpus fortunei (棕榈)",
     "careTips": "生长季定期浇水；冬季减少但勿完全干燥。全日照至半阴——耐较深遮阴。适应大多数排水良好的土壤。生长季施棕榈肥2-3次。成年植株极度耐寒(可达-15°C)。生长缓慢(每年15-30厘米)。为温带花园增添热带风情的绝佳选择。对宠物无毒。 仅去除完全变褐的叶片。不要剪切绿色或变黄的叶片，植物会从中回收养分。",
     "origin": "中国"
   },
@@ -3011,9 +3011,9 @@
   },
   {
     "id": "arborvitae",
-    "typeName": "崖柏",
-    "description": "别名：东方白柏、北方白柏。密集的常绿针叶树，广泛用于树篱、隐私屏障和防风林。",
-    "commonExamples": "Thuja occidentalis (东方崖柏), T. occidentalis 'Emerald Green' (翡翠绿), T. occidentalis 'Degroot's Spire', T. plicata (西部红柏)",
+    "typeName": "北美香柏",
+    "description": "也称：东方白柏、北方白柏。密集的常绿针叶树，广泛用于树篱、隐私屏障和防风林。",
+    "commonExamples": "Thuja occidentalis (北美香柏), T. occidentalis 'Emerald Green' (翡翠绿), T. occidentalis 'Degroot's Spire', T. plicata (西部红柏)",
     "careTips": "全日照至半阴—至少6小时日照以保持茂密叶片。幼树每周深浇一次；成熟树可耐中度干旱。排水良好的土壤必不可少—不耐积水。耐受广泛pH值（6.0-8.0）。春季轻度修剪整形。防止大雪和冰冻造成的损害。含侧柏酮—大量摄入有轻微毒性。",
     "origin": "北美洲东部"
   },
@@ -3060,7 +3060,7 @@
   {
     "id": "burning-bush",
     "typeName": "卫矛",
-    "description": "具软木翼枝灌木；秋色鲜红；多地入侵。",
+    "description": "也称：鬼箭羽。具软木翼枝灌木；秋色鲜红；多地入侵。",
     "commonExamples": "Euonymus alatus (卫矛)",
     "careTips": "表层土壤干燥时浇水。全日照利于秋色。适应多种土壤。春季施肥。晚冬修剪。北美东部入侵—避免或选不育品种。浆果有毒。茎上软木“翼”明显。 对宠物有毒。",
     "origin": "东亚"
@@ -3187,10 +3187,10 @@
   },
   {
     "id": "knockout-rose",
-    "typeName": "击倒玫瑰",
-    "description": "抗病、持续开花的景观玫瑰，彻底改变了家庭种植玫瑰。与传统杂交茶香玫瑰相比维护需求极低。",
-    "commonExamples": "Rosa 'Radrazz'（击倒玫瑰），'Double Knock Out'，'Pink Knock Out'",
-    "careTips": "每周深浇一到两次。全日照（6+小时）。微酸性排水良好的土壤。早春修剪。自净——无需摘除残花。高度抗黑斑病。无毒。",
+    "typeName": "Knock Out 月季",
+    "description": "抗病性强、能反复开花的园林灌木月季系列，日常养护相对简单。",
+    "commonExamples": "Rosa 'Radrazz' (Knock Out), 'Double Knock Out', 'Pink Knock Out', 'Sunny Knock Out'",
+    "careTips": "每周深浇一到两次。全日照（6+小时）。微酸性排水良好的土壤。早春修剪。自净，无需摘除残花。高度抗黑斑病。无毒。",
     "origin": "美国（栽培品种）"
   },
   {
@@ -3219,9 +3219,9 @@
   },
   {
     "id": "limelight-hydrangea",
-    "typeName": "石灰光绣球",
-    "description": "圆锥绣球，大型锥形花序初为石灰绿色，转为白色，秋季变粉色。在新枝上开花，严冬后也能可靠开花。",
-    "commonExamples": "Hydrangea paniculata 'Limelight'（石灰光绣球），'Little Lime'（矮生型）",
+    "typeName": "圆锥绣球 ‘Limelight’",
+    "description": "大型圆锥状花序初开时呈浅绿色，随后逐渐转白，入秋后带有粉色。在当年新枝上开花，耐寒性强。",
+    "commonExamples": "Hydrangea paniculata 'Limelight', H. paniculata 'Little Lime' (另一矮生品种)",
     "careTips": "定期浇水。半日照到全日照。与大叶绣球不同，花色不受土壤pH影响。冬末或早春修剪。非常耐寒。食用有毒。 对宠物有毒。",
     "origin": "东亚（栽培品种）"
   },
@@ -3324,8 +3324,8 @@
   {
     "id": "pyracantha",
     "typeName": "火棘",
-    "description": "也称：红果仔。多刺常绿灌木，春季大量白色小花，秋冬结壮观的橙、红或黄色浆果簇。",
-    "commonExamples": "Pyracantha coccinea (火棘), P. angustifolia (窄叶火棘), P. 'Orange Glow'",
+    "description": "多刺的常绿灌木，春季开成簇的小白花，秋冬结出一串串橙色、红色或黄色的果实。",
+    "commonExamples": "Pyracantha coccinea (欧洲火棘), P. angustifolia (窄叶火棘), P. 'Orange Glow'",
     "careTips": "建立期定期浇水；成年后耐旱。全日照结果最佳。适应大多数排水良好的土壤。春季施肥一次。花后修剪——戴厚手套(刺极锋利)。优秀的墙面灌木或非正式绿篱，自带安全防护(刺阻止入侵者)。浆果冬季持续为鸟类提供食物。可贴墙整形。对宠物有轻度毒性。",
     "origin": "南欧及亚洲"
   },
@@ -3348,7 +3348,7 @@
   {
     "id": "roses",
     "typeName": "玫瑰",
-    "description": "也称：Rosa。 蔷薇科中具有芳香花朵的经典开花灌木，需要良好的空气流通。",
+    "description": "蔷薇科中具有芳香花朵的经典开花灌木，需要良好的空气流通。",
     "commonExamples": "Rosa (玫瑰), 各种类型：杂交茶, 丰花, 大花, 攀爬玫瑰",
     "careTips": "从基部定期深度浇水（生长季节每周2-3次）。避免弄湿叶片以防止疾病（黑斑病、白粉病）。在基部周围覆盖物以保持水分。全日照必不可少（每天6-8小时）。春至秋每月用玫瑰肥料施肥。晚冬/早春修剪。去除凋谢花朵以促进重新开花。良好的空气流通对防止疾病至关重要。研究具体类型以获取确切要求。 常绿；冬季生长放缓时减少浇水。",
     "origin": "北半球"
@@ -3356,9 +3356,9 @@
   {
     "id": "russian-sage",
     "typeName": "俄罗斯鼠尾草",
-    "description": "直立多年生，薰衣草蓝花穗和银叶；芳香。",
-    "commonExamples": "Perovskia atriplicifolia",
-    "careTips": "表层土壤干燥时浇水。全日照必需。排水良好土壤；耐旱。少施肥。晚冬齐地剪。抗鹿。吸引传粉昆虫。或归为 Salvia yangii。",
+    "description": "直立生长的多年生植物，银灰色叶片带有香气，花穗呈淡蓝紫色。",
+    "commonExamples": "Salvia yangii (syn. Perovskia atriplicifolia; 俄罗斯鼠尾草), Salvia 'Blue Spire'",
+    "careTips": "表层土壤干燥时浇水。全日照必需。排水良好土壤；耐旱。少施肥。晚冬齐地剪。抗鹿。吸引传粉昆虫。",
     "origin": "中亚"
   },
   {
@@ -3459,8 +3459,8 @@
   },
   {
     "id": "bee-balm",
-    "typeName": "香蜂草",
-    "description": "也称：美国薄荷。 原生多年生植物，花形蓬松，红色、粉色或紫色；叶片芳香。",
+    "typeName": "美国薄荷",
+    "description": "也称：蜂香薄荷。北美多年生草本植物，叶片芳香，红色、粉色或紫色的管状花密集成簇。",
     "commonExamples": "Monarda didyma (美国薄荷)",
     "careTips": "当表层土壤干燥时浇水。全日照或半阴视品种而定。春季施肥。覆盖护根保湿。根据需要修剪。",
     "origin": "北美洲东部"
@@ -3491,9 +3491,9 @@
   },
   {
     "id": "butterfly-weed",
-    "typeName": "蝴蝶草",
-    "description": "也称：块茎马利筋。 原生马利筋，橙色花，帝王蝶必需植物。",
-    "commonExamples": "Asclepias tuberosa (块茎马利筋)",
+    "typeName": "柳叶马利筋",
+    "description": "也称：块茎马利筋。原产北美的多年生草本，夏季开成簇的橙色花。叶片是帝王蝶幼虫的食物。",
+    "commonExamples": "Asclepias tuberosa (柳叶马利筋)",
     "careTips": "当表层土壤干燥时浇水。全日照必需。排水良好土壤。耐旱。对宠物有毒。 剪除残花花茎以促进再次开花。晚秋或早春从地面剪除。",
     "origin": "北美洲"
   },
@@ -3507,9 +3507,9 @@
   },
   {
     "id": "catmint",
-    "typeName": "荆芥",
-    "description": "丛生型多年生植物，开紫蓝色花穗；芳香叶片，吸引猫咪。",
-    "commonExamples": "Nepeta × faassenii (荆芥)",
+    "typeName": "紫花荆芥",
+    "description": "丛生的多年生杂交草本，叶片芳香，花穗呈蓝紫色。",
+    "commonExamples": "Nepeta × faassenii (紫花荆芥)",
     "careTips": "当表层土壤干燥时浇水。全日照或半阴视品种而定。春季施肥。覆盖护根保湿。根据需要修剪。 对宠物轻微有毒，可能引起肠胃不适。 剪除残花花茎以促进再次开花。晚秋或早春从地面剪除。",
     "origin": "欧洲及亚洲（杂交种）"
   },
@@ -3563,9 +3563,9 @@
   },
   {
     "id": "culvers-root",
-    "typeName": "佛沃根",
-    "description": "原生多年生，白色烛台状花穗；吸引蝴蝶；偏好湿润土壤。",
-    "commonExamples": "Veronicastrum virginicum",
+    "typeName": "弗吉尼亚腹水草",
+    "description": "原产于北美的多年生草本植物，白色小花聚成烛台状花序，能吸引蝴蝶，喜欢湿润的土壤。",
+    "commonExamples": "Veronicastrum virginicum (弗吉尼亚腹水草)",
     "careTips": "当表层土壤干燥时浇水。光照和养护因品种而异。生长季施肥。对宠物轻微有毒；请远离宠物。 剪除残花花茎以促进再次开花。晚秋或早春从地面剪除。",
     "origin": "北美洲东部"
   },
@@ -3595,9 +3595,9 @@
   },
   {
     "id": "delphinium",
-    "typeName": "飞燕草",
-    "description": "也称：翠雀。 蓝色、紫色或白色的高大花穗；可能需要支撑。有毒。",
-    "commonExamples": "Delphinium elatum (翠雀)",
+    "typeName": "翠雀类",
+    "description": "多年生翠雀属观花植物，花序高挑，花色有蓝、紫、白等。高秆品种常需支撑。植株有毒。",
+    "commonExamples": "Delphinium elatum (高翠雀花)",
     "careTips": "当表层土壤干燥时浇水。全日照或半阴视品种而定。春季施肥。覆盖护根保湿。根据需要修剪。 对宠物有毒。",
     "origin": "欧洲及亚洲"
   },
@@ -3612,7 +3612,7 @@
   {
     "id": "dianthus-carnation",
     "typeName": "康乃馨",
-    "description": "世界上最古老的栽培花卉之一，种植历史超过2000年。以几乎所有颜色的荷叶边芳香花朵而闻名。切花产业的主力品种。",
+    "description": "也称：香石竹。世界上最古老的栽培花卉之一，种植历史超过2000年。以几乎所有颜色的荷叶边芳香花朵而闻名。切花产业的主力品种。",
     "commonExamples": "Dianthus caryophyllus（康乃馨），'Chabaud'，'Grenadin'，多头康乃馨",
     "careTips": "土壤表面干燥时浇水；避免弄湿叶片。全日照（6+小时）。排水良好、中性到微碱性土壤。定期摘除残花。每月施肥。对宠物轻微毒性。",
     "origin": "地中海地区"
@@ -3628,9 +3628,9 @@
   {
     "id": "false-indigo",
     "typeName": "假靛蓝",
-    "description": "也称：野靛蓝。原生豆科，蓝花灰蓝叶；固氮；耐旱。",
-    "commonExamples": "Baptisia tinctoria",
-    "careTips": "当表层土壤干燥时浇水。光照和养护因品种而异。生长季施肥。对宠物轻微有毒—误食可能引起脾胃不适。 剪除残花花茎以促进再次开花。晚秋或早春从地面剪除。",
+    "description": "也称：野靛蓝。原产于北美的多年生豆科植物，叶片呈蓝绿色，花色因种类而异，有蓝、黄、白等。能固氮，定植后耐旱。",
+    "commonExamples": "Baptisia australis (蓝花), B. tinctoria (黄花), B. 'Twilite Prairieblues', B. alba (白花)",
+    "careTips": "当表层土壤干燥时浇水。光照和养护因品种而异。生长季施肥。对宠物轻微有毒，误食可能引起脾胃不适。 剪除残花花茎以促进再次开花。晚秋或早春从地面剪除。",
     "origin": "北美东部"
   },
   {
@@ -3683,9 +3683,9 @@
   },
   {
     "id": "hardy-geranium",
-    "typeName": "耐寒天竺葵",
-    "description": "也称：老鹳草。 真正的多年生老鹳草，杯状花朵和圆形叶片，低维护地被植物。",
-    "commonExamples": "Geranium spp. (老鹳草)",
+    "typeName": "老鹳草属",
+    "description": "常见的耐寒园艺种为多年生草本，叶片掌状分裂，花朵呈杯状，适合作地被植物。",
+    "commonExamples": "Geranium spp. (老鹳草属)",
     "careTips": "当表层土壤干燥时浇水。全日照或半阴视品种而定。春季施肥。覆盖护根保湿。根据需要修剪。 剪除残花花茎以促进再次开花。晚秋或早春从地面剪除。 第一轮花后修剪以促进再次开花。秋季修剪枯叶。",
     "origin": "北半球"
   },
@@ -3707,10 +3707,10 @@
   },
   {
     "id": "hellebore",
-    "typeName": "铁筹子",
+    "typeName": "铁筷子",
     "description": "也称：冬季玫瑰、四旬期玫瑰。喜阴多年生植物，冬末至早春开花，花色有白、粉、紫、绿或酒红色。",
-    "commonExamples": "Helleborus orientalis (四旬期玫瑰), H. niger (圣诞玫瑰), H. × hybridus (杂交铁筗子), H. foetidus (臭铁筗子)",
-    "careTips": "保持土壤均匀湿润但排水良好；定植后减少浇水。偏好半阴至全阴—避免午后烈日。富含腐殖质的中性至微碱性土壤。冬末或早春施平衡肥料。冬末花前清除老叶。易自播。对宠物和人类有毒（原白头翁素）。 剪除残花花茎以促进再次开花。晚秋或早春从地面剪除。",
+    "commonExamples": "Helleborus orientalis (四旬期玫瑰), H. niger (圣诞玫瑰), H. × hybridus (杂交铁筷子), H. foetidus (臭铁筷子)",
+    "careTips": "保持土壤均匀湿润但排水良好；定植后减少浇水。偏好半阴至全阴，避免午后烈日。富含腐殖质的中性至微碱性土壤。冬末或早春施平衡肥料。冬末花前清除老叶。易自播。对宠物和人类有毒（原白头翁素）。 剪除残花花茎以促进再次开花。晚秋或早春从地面剪除。",
     "origin": "欧洲及西亚"
   },
   {
@@ -3732,7 +3732,7 @@
   {
     "id": "hollyhock",
     "typeName": "蜀葵",
-    "description": "高大的二年生至短寿多年生植物，产生高耸的大型碟状花穗，夏至秋季开花，颜色极为丰富。",
+    "description": "也称：一丈红。高大的二年生至短寿多年生植物，产生高耸的大型碟状花穗，夏至秋季开花，颜色极为丰富。",
     "commonExamples": "Alcea rosea (蜀葵), A. rosea 'Nigra' (黑色蜀葵), A. rosea 'Chater's Double' (重瓣蜀葵)",
     "careTips": "表层约2厘米土壤干燥时在基部浇水；避免从上方浇水以减少锈病。充足阳光且避风的位置最理想，因为茎可达2-3米高。排水良好、富含堆肥的肥沃土壤效果最佳。高大品种需要支撑以防倒伏。注意蜀葵锈病——及时摘除并销毁受感染的叶片。夏季播种，次年开花。对宠物和人类无毒。 剪除残花花茎以促进再次开花。晚秋或早春从地面剪除。",
     "origin": "西南亚"
@@ -3740,7 +3740,7 @@
   {
     "id": "hostas",
     "typeName": "玉簪",
-    "description": "也称：Hosta。 天门冬科中喜阴的多年生观叶植物，因其各种颜色和大小的吸引人叶片而种植。",
+    "description": "天门冬科中喜阴的多年生观叶植物，因其各种颜色和大小的吸引人叶片而种植。",
     "commonExamples": "Hosta (玉簪, 紫萼), H. 'Francee', H. 'Patriot', H. 'Blue Angel', H. 'Sum and Substance', 迷你和大品种",
     "careTips": "保持土壤持续湿润（每周2-3次）。覆盖以保持水分并保持根部凉爽。偏好部分至全遮阴 - 晨光可以但避免炎热下午阳光。早春用平衡肥料施肥。每3-5年春季或秋季分株。开花后去除花茎以集中能量于叶片（除非您喜欢花朵）。注意蛞蝓和蜗牛，它们喜欢玉簪。非常适合阴凉花园。 多年生草本枯萎；休眠时减少浇水。 对宠物有毒。 剪除残花花茎以促进再次开花。晚秋或早春从地面剪除。",
     "origin": "东亚（中国、日本、韩国）"
@@ -3764,9 +3764,9 @@
   {
     "id": "japanese-anemone",
     "typeName": "秋牡丹",
-    "description": "优雅的秋季开花多年生植物，粉色或白色花朵在高耸细茂上开放，在少有植物开花的秋季半阴处茁壮生长。",
-    "commonExamples": "Eriocapitella hupehensis (syn. Anemone hupehensis) (秋牡丹), E. × hybrida 'Honorine Jobert', E. × hybrida 'September Charm', E. tomentosa 'Robustissima'",
-    "careTips": "生长季保持土壤均匀湿润；定植后更耐旱。偏好半阴—耐早晨日照但避免午后烈日。富含有机质的湿润排水良好土壤。春季施平衡肥料。可通过地下茁扩散—可能需要控制。霜冻后剪去枯叶。对宠物有轻度毒性（原白头翁素）。",
+    "description": "秋季开花的多年生植物，细长的花茎高出叶丛，顶端开粉色或白色的花。适合半阴花境。",
+    "commonExamples": "Eriocapitella hupehensis (syn. Anemone hupehensis) (打破碗花花, 秋牡丹), E. × hybrida 'Honorine Jobert', E. × hybrida 'September Charm', E. tomentosa 'Robustissima'",
+    "careTips": "生长季保持土壤均匀湿润；定植后更耐旱。偏好半阴，耐早晨日照但避免午后烈日。富含有机质的湿润排水良好土壤。春季施平衡肥料。可通过地下茎扩散，可能需要控制。霜冻后剪去枯叶。对宠物有轻度毒性（原白头翁素）。",
     "origin": "中国"
   },
   {
@@ -3796,7 +3796,7 @@
   {
     "id": "lantana",
     "typeName": "马缨丹",
-    "description": "橙、粉、黄、红花果，引蝶；耐热。",
+    "description": "也称：五色梅。耐热灌木，成簇的小花有黄、橙、粉、红等颜色，常吸引蝴蝶来访。",
     "commonExamples": "Lantana camara (马缨丹)",
     "careTips": "当表层土壤干燥时浇水。偏好全日照。春季施肥。对宠物有毒。",
     "origin": "热带美洲"
@@ -3859,17 +3859,17 @@
   },
   {
     "id": "oxeye-daisy",
-    "typeName": "牛眼菊",
-    "description": "欧洲野花，白瓣黄心；易归化；耐旱。",
-    "commonExamples": "Leucanthemum vulgare",
+    "typeName": "滨菊",
+    "description": "也称：牛眼菊。原产于欧洲等地的多年生野花，白色舌状花环绕黄色花心，耐旱，容易在栽培地以外归化。",
+    "commonExamples": "Leucanthemum vulgare (滨菊)",
     "careTips": "当表层土壤干燥时浇水。光照和养护因品种而异。生长季施肥。对宠物轻微有毒—误食可能引起脾胃不适。 剪除残花花茎以促进再次开花。晚秋或早春从地面剪除。 摘除残花以防止自播。秋季从地面剪除。",
     "origin": "欧洲"
   },
   {
     "id": "painted-daisy",
-    "typeName": "孔雀菊",
-    "description": "也称：除虫菊。 粉、红或白色的雏菊状花朵，蕨状叶片；天然除虫菊酯的来源。",
-    "commonExamples": "Tanacetum coccineum (除虫菊)",
+    "typeName": "红花除虫菊",
+    "description": "粉、红或白色的雏菊状花朵，蕨状叶片；天然除虫菊酯的来源。",
+    "commonExamples": "Tanacetum coccineum (红花除虫菊)",
     "careTips": "当表层土壤干燥时浇水。全日照或半阴视品种而定。春季施肥。覆盖护根保湿。根据需要修剪。对宠物有毒—含除虫菊素；请远离宠物。",
     "origin": "高加索地区"
   },
@@ -3971,9 +3971,9 @@
   },
   {
     "id": "shasta-daisy",
-    "typeName": "滨菊",
-    "description": "经典白色雏菊状花朵，金黄色花心；可靠的长花期花园多年生植物。",
-    "commonExamples": "Leucanthemum × superbum",
+    "typeName": "大滨菊",
+    "description": "园艺杂交种，花朵形似大型雏菊，白色舌状花环绕金黄色花心。花期长，适合多年生花境。",
+    "commonExamples": "Leucanthemum × superbum (大滨菊)",
     "careTips": "当表层土壤干燥时浇水。全日照或半阴视品种而定。春季施肥。覆盖护根保湿。根据需要修剪。对宠物轻微有毒—误食可能引起脾胃不适或皮肤刺激。",
     "origin": "加利福尼亚州（杂交种）"
   },
@@ -3996,7 +3996,7 @@
   {
     "id": "sweet-william",
     "typeName": "须苞石竹",
-    "description": "石竹科的二年生至短寿多年生植物，产生密集平顶花簇，花朵芬芳，颜色有红、粉、白及双色。",
+    "description": "也称：五彩石竹、美国石竹。石竹科的二年生至短寿多年生植物，产生密集平顶花簇，花朵芬芳，颜色有红、粉、白及双色。",
     "commonExamples": "Dianthus barbatus (须苞石竹), D. barbatus 'Holborn Glory', D. barbatus 'Nigrescens'",
     "careTips": "表层约2厘米土壤干燥时在基部浇水；避免淋湿叶片以防真菌。充足阳光(6小时以上)产生最佳花朵。排水良好、微碱性土壤最理想。去除残花延长花期并防止不需要的自播。夏季播种，次年春季开花。春季施用平衡缓释肥。大量误食有轻微毒性。",
     "origin": "南欧"
@@ -4035,9 +4035,9 @@
   },
   {
     "id": "wild-bergamot",
-    "typeName": "野香蜂草",
-    "description": "原生蜂香薄荷，薰衣草花；芳香叶；耐旱；吸引传粉昆虫。",
-    "commonExamples": "Monarda fistulosa",
+    "typeName": "拟美国薄荷",
+    "description": "北美原生的多年生草本，叶片芳香，淡紫色管状小花聚成球状花序。耐旱，能吸引传粉昆虫。",
+    "commonExamples": "Monarda fistulosa (拟美国薄荷)",
     "careTips": "成活后耐旱。全日照至半阴。排水良好的土壤。薰衣草色管状花朵吸引蜂鸟和蝴蝶。叶片可泡茶。花后修剪整形。对宠物无毒。 剪除残花花茎以促进再次开花。晚秋或早春从地面剪除。",
     "origin": "北美洲"
   },
@@ -4084,8 +4084,8 @@
   {
     "id": "angelonia",
     "typeName": "天使花",
-    "description": "也称：夏堇。 直立的金鱼草状花穗，紫色、粉色或白色；耐热、易养护。",
-    "commonExamples": "Angelonia angustifolia (夏堇)",
+    "description": "也称：香彩雀。直立的金鱼草状花穗，紫色、粉色或白色；耐热、易养护。",
+    "commonExamples": "Angelonia angustifolia (天使花)",
     "careTips": "当表层土壤干燥时浇水。全日照或半阴视品种而定。春季施肥。覆盖护根保湿。根据需要修剪。",
     "origin": "热带美洲"
   },
@@ -4116,7 +4116,7 @@
   {
     "id": "calendula",
     "typeName": "金盏花",
-    "description": "别名：金盏菊、长春花、万寿菊。凉季一年生植物，鲜艳橙黄色可食用花朵，用于烹饪和草本护肤。",
+    "description": "也称：金盏菊。喜凉的一年生花卉，花色从黄色到橙色，花瓣可用于烹饪和制作草本护肤品。",
     "commonExamples": "Calendula officinalis (金盏花), C. officinalis 'Pacific Beauty', C. officinalis 'Indian Prince', C. officinalis 'Resina' (高树脂含量)",
     "careTips": "全日照至午后轻度遮阴。建立期定期浇水；成熟植株可耐一定干旱。偏好凉爽天气（15-24°C）—夏季高温时花朵衰退。微酸性至中性土壤（pH 6.0-7.0）。频繁摘除残花以持续开花。允许时可大量自播。优秀的伴生植物—驱避蚜虫并吸引益虫。对宠物无毒；花朵可食用。",
     "origin": "南欧"
@@ -4139,10 +4139,10 @@
   },
   {
     "id": "cleome",
-    "typeName": "采雀花",
-    "description": "也称：蟹爪花。高大引人注目的一年生植物，粉、紫或白色蟹爪状花簇在长茂顶端开放，能自由自播。",
-    "commonExamples": "Cleome houtteana (syn. C. hassleriana) (采雀花), C. houtteana 'Violet Queen', C. houtteana 'White Queen', C. 'Senorita Rosalita'",
-    "careTips": "定期浇水但两次之间让土壤略微干燥；定植后中度耐旱。偏好全日照；耐轻度遮阴。普通排水良好土壤。每月施平衡肥。摘除残花延长花期或留部分自播。耐热耐湿。茂有刺—戴手套操作。一年生；无需冬季浇水。对宠物无毒。",
+    "typeName": "醉蝶花",
+    "description": "高大的一年生草本，粉色、紫色或白色花朵在茎顶成簇开放，细长的雄蕊伸出花瓣。容易自播繁殖。",
+    "commonExamples": "Cleome houtteana (syn. C. hassleriana, Tarenaya hassleriana; 醉蝶花), C. houtteana 'Violet Queen', C. houtteana 'White Queen', C. 'Senorita Rosalita'",
+    "careTips": "定期浇水但两次之间让土壤略微干燥；定植后中度耐旱。偏好全日照；耐轻度遮阴。普通排水良好土壤。每月施平衡肥。摘除残花延长花期或留部分自播。耐热耐湿。茎有刺，戴手套操作。一年生；无需冬季浇水。对宠物无毒。",
     "origin": "南美洲"
   },
   {
@@ -4156,8 +4156,8 @@
   {
     "id": "cosmos",
     "typeName": "波斯菊",
-    "description": "也称：墨西哥菊。 菊科中的一年生花卉，具有精致的类似雏菊的花朵，粉色、白色和紫色色调，易于种植。",
-    "commonExamples": "Cosmos bipinnatus (花园波斯菊, 墨西哥菊), C. sulphureus (黄波斯菊, 橙波斯菊), C. atrosanguineus (巧克力波斯菊)",
+    "description": "菊科观赏花卉，花色丰富，常见的一年生种类容易播种栽培。",
+    "commonExamples": "Cosmos bipinnatus (秋英, 大波斯菊, 墨西哥菊), C. sulphureus (黄波斯菊, 橙波斯菊), C. atrosanguineus (巧克力波斯菊)",
     "careTips": "定期浇水但允许在浇水之间干燥（每周2-3次）。建立后耐旱。偏好排水良好的土壤。全日照至关重要。少量施肥 - 过多肥料减少开花。去除残花以促进持续开花。容易自播。精致的类似雏菊的花朵。吸引蝴蝶和蜜蜂。 一年生；单季种植；冬季无需浇水。",
     "origin": "墨西哥"
   },
@@ -4251,10 +4251,10 @@
   },
   {
     "id": "larkspur",
-    "typeName": "翼足花",
-    "description": "凉季一年生植物，高耸花穗上开出类似飞燕草的蓝、紫、粉或白色花朵，是乡村花园的宠儿和优质切花。",
-    "commonExamples": "Delphinium ajacis (syn. Consolida ajacis) (翼足花, 火箭翼足花), D. consolida (syn. Consolida regalis) (分枝翼足花)",
-    "careTips": "保持土壤均匀湿润；不耐干旱。凉爽气候中偏好全日照；炎热地区午后遮阴。肥沃、排水良好的土壤。种植时和季中各施肥一次。秋季或早春直播—不喜移植。优质切花。喜凉爽天气；热天衰退。对宠物和人类有毒（含类似飞燕草的生物碱）。 定期摘除残花以延长花期。早期掐尖使植株更茂密。",
+    "typeName": "飞燕草",
+    "description": "喜凉爽的一年生草本，高耸的花穗上开出蓝、紫、粉或白色的花，适合庭园种植和制作切花。",
+    "commonExamples": "Delphinium ajacis (syn. Consolida ajacis; 飞燕草), D. consolida (syn. Consolida regalis; 田野飞燕草)",
+    "careTips": "保持土壤均匀湿润；不耐干旱。凉爽气候中偏好全日照；炎热地区午后遮阴。肥沃、排水良好的土壤。种植时和季中各施肥一次。秋季或早春直播，不喜移植。优质切花。喜凉爽天气；热天衰退。对宠物和人类有毒（含有毒生物碱）。 定期摘除残花以延长花期。早期掐尖使植株更茂密。",
     "origin": "地中海和中亚"
   },
   {
@@ -4267,9 +4267,9 @@
   },
   {
     "id": "lobelia",
-    "typeName": "半边莲",
-    "description": "丛生或匍匐植物，开大量蓝色、白色或粉色小花；酷暑时生长减缓，秋季恢复。",
-    "commonExamples": "Lobelia erinus (半边莲)",
+    "typeName": "六倍利",
+    "description": "也称：南非山梗菜、翠蝶花。植株丛生或匍匐生长，开蓝色、白色或粉色小花。酷暑时生长减缓，入秋后恢复。",
+    "commonExamples": "Lobelia erinus (六倍利)",
     "careTips": "保持土壤持续湿润；避免干燥。炎热气候半阴；凉爽地区全日照。每两周施肥。盛夏徒长可修剪促秋花。对宠物有毒。 定期摘除残花以延长花期。早期掐尖使植株更茂密。",
     "origin": "南非"
   },
@@ -4292,8 +4292,8 @@
   {
     "id": "marigolds",
     "typeName": "万寿菊",
-    "description": "也称：Tagetes。 菊科中耐寒的一年生开花植物，具有明亮的黄色、橙色或红色花朵，优秀的害虫控制。",
-    "commonExamples": "Tagetes (万寿菊), T. patula (法国万寿菊), T. erecta (非洲万寿菊), T. tenuifolia (细叶万寿菊), Calendula (金盏花)",
+    "description": "菊科万寿菊属花卉，常作一年生草花栽培，花色有明黄、橙色和红褐色。",
+    "commonExamples": "Tagetes patula (孔雀草, 法国万寿菊), T. erecta (万寿菊, 非洲万寿菊), T. tenuifolia (细叶万寿菊)",
     "careTips": "保持土壤均匀湿润（每周2-3次）。浇水间隔之间允许略微干燥。全日照必不可少（每天6-8小时）。每月用平衡肥料施肥。定期去除残花以促进持续开花。年轻时掐回以促进茂盛。优秀的伴生植物 - 驱除线虫和一些害虫。易于从种子种植。最后霜冻后种植。研究品种类型以获取大小和开花特征。 一年生；单季种植；冬季无需浇水。对宠物轻微有毒，可能引起肠胃不适。",
     "origin": "美洲（墨西哥和中美洲）"
   },
@@ -4356,8 +4356,8 @@
   {
     "id": "portulaca",
     "typeName": "松叶牡丹",
-    "description": "肉质叶，鲜艳花朵花色丰富；喜热、干旱、贫瘠土壤。",
-    "commonExamples": "Portulaca grandiflora",
+    "description": "也称：大花马齿苋。肉质叶，鲜艳花朵花色丰富；喜热、干旱、贫瘠土壤。",
+    "commonExamples": "Portulaca grandiflora (松叶牡丹，园艺上也叫太阳花)",
     "careTips": "当表层土壤干燥时浇水。全日照或半阴视品种而定。春季施肥。覆盖护根保湿。根据需要修剪。 定期摘除残花以延长花期。早期掐尖使植株更茂密。对宠物轻微有毒，可能引起肠胃不适。",
     "origin": "南美洲"
   },
@@ -4419,9 +4419,9 @@
   },
   {
     "id": "verbena-hybrid",
-    "typeName": "花园马鞭草",
-    "description": "紫、粉、红或白色小花簇；耐热、招蝴蝶。",
-    "commonExamples": "Verbena × hybrida",
+    "typeName": "美女樱",
+    "description": "也称：花园马鞭草。紫、粉、红或白色小花簇；耐热、招蝴蝶。",
+    "commonExamples": "Verbena × hybrida (美女樱)",
     "careTips": "当表层土壤干燥时浇水。全日照或半阴视品种而定。春季施肥。覆盖护根保湿。根据需要修剪。对宠物轻微有毒，可能引起肠胃不适。",
     "origin": "美洲（杂交栽培品种）"
   },
@@ -4444,8 +4444,8 @@
   {
     "id": "zinnia",
     "typeName": "百日菊",
-    "description": "也称：老少菊。 菊科中的一年生花卉，具有明亮的类似雏菊的花朵，多种颜色，易于从种子种植。",
-    "commonExamples": "Zinnia elegans (普通百日菊, 老少菊), Z. angustifolia (窄叶百日菊), Z. haageana (墨西哥百日菊), Z. peruviana (秘鲁百日菊)",
+    "description": "菊科中的一年生花卉，具有明亮的类似雏菊的花朵，多种颜色，易于从种子种植。",
+    "commonExamples": "Zinnia elegans (百日草, 普通百日菊, 老少菊), Z. angustifolia (窄叶百日菊), Z. haageana (墨西哥百日菊), Z. peruviana (秘鲁百日菊)",
     "careTips": "定期在基部浇水（每周2-3次）。避免弄湿叶片以防止白粉病。偏好排水良好的土壤。全日照至关重要。每2-3周用平衡肥料施肥。去除残花以促进持续开花。易于从种子种植。明亮的类似雏菊的花朵，多种颜色。吸引蝴蝶。 一年生；单季种植；冬季无需浇水。",
     "origin": "墨西哥"
   },
@@ -4460,7 +4460,7 @@
   {
     "id": "boston-ivy",
     "typeName": "爬山虎",
-    "description": "落叶藤本，三裂叶秋变红；攀附墙壁生长。",
+    "description": "也称：地锦。落叶藤本，三裂叶秋变红；攀附墙壁生长。",
     "commonExamples": "Parthenocissus tricuspidata",
     "careTips": "当表层土壤干燥时浇水。全日照或半阴视品种而定。春季施肥。覆盖护根保湿。根据需要修剪。",
     "origin": "东亚"
@@ -4468,8 +4468,8 @@
   {
     "id": "bougainvillea",
     "typeName": "三角梅",
-    "description": "旺盛的热带藤本植物，花色亮丽的纸质苞片有洋红、紫、红、橙、白或粉色，围绕微小的真正花朵，在炎热干燥的气候中茁壮生长。",
-    "commonExamples": "Bougainvillea glabra (小三角梅), B. spectabilis (大三角梅), B. 'Barbara Karst', B. 'San Diego Red'",
+    "description": "也称：九重葛。生长旺盛的热带藤本植物。洋红、紫、红、橙、白或粉色的纸质苞片围着细小的花，喜欢炎热干燥的气候。",
+    "commonExamples": "Bougainvillea glabra (光叶子花, 小三角梅), B. spectabilis (叶子花, 大三角梅), B. 'Barbara Karst', B. 'San Diego Red'",
     "careTips": "两次浇水之间让土壤干燥；干旱胁迫实际上促进更多开花。需要全日照—至少6小时直射阳光以获得最佳色彩。排水良好至关重要；不耐积水。生长季施高磷肥料。花后修剪整形。不耐霜— 5°C以下需保护。有刺—戴手套操作。对宠物有轻度毒性。",
     "origin": "南美洲"
   },
@@ -4548,7 +4548,7 @@
   {
     "id": "japanese-wisteria",
     "typeName": "日本紫藤",
-    "description": "生命力旺盛的长寿攀缘藤本，以春季垂挂的芳香紫色、蓝色、粉色或白色花串而闻名。日本庭园的标志性植物，著名的紫藤隧道。",
+    "description": "也称：多花紫藤。生命力旺盛的长寿攀缘藤本，以春季垂挂的芳香紫色、蓝色、粉色或白色花串而闻名。日本庭园的标志性植物，著名的紫藤隧道。",
     "commonExamples": "Wisteria floribunda（日本紫藤），'Royal Purple'，'Alba'（白花）",
     "careTips": "幼期定期浇水；成熟后耐旱。全日照是开花的关键。需要坚固支撑。每年修剪两次。可能需要3-5年才能开花。种子和豆荚有毒。 对宠物有毒。",
     "origin": "日本"
@@ -4565,7 +4565,7 @@
     "id": "morning-glory",
     "typeName": "牵牛花",
     "description": "旋花科中的快速生长一年生和多年生藤本植物，具有在早晨开放的喇叭形花朵。",
-    "commonExamples": "Ipomoea purpurea (普通牵牛花), I. tricolor (天蓝牵牛花), I. alba (月光花), I. quamoclit (茑萝)",
+    "commonExamples": "Ipomoea purpurea (圆叶牵牛, 普通牵牛花), I. tricolor (天蓝牵牛花), I. alba (月光花), I. quamoclit (茑萝)",
     "careTips": "定期浇水（每周2-3次）。在开花期间保持持续湿润。偏好排水良好的土壤。全日照至关重要。每2-3周用平衡肥料施肥。提供支撑以供攀爬。去除残花以防止自播（如果需要）。快速生长的藤本植物。喇叭形花朵在早晨开放。可能具有入侵性 - 检查当地法规。 一年生；单季种植；冬季无需浇水。 对宠物有毒。",
     "origin": "热带美洲"
   },
@@ -4580,7 +4580,7 @@
   {
     "id": "star-jasmine",
     "typeName": "络石",
-    "description": "也称：南方茉莉。常绿缠绕藤本，春夏开出浓郁芳香的白色风车状花朵，可作地被或墙面攀缘植物。",
+    "description": "也称：风车茉莉、南方茉莉。常绿缠绕藤本，春夏开出浓郁芳香的白色风车状花朵，可作地被或墙面攀缘植物。",
     "commonExamples": "Trachelospermum jasminoides (络石, 南方茉莉), T. asiaticum (亚洲络石)",
     "careTips": "建立期定期浇水；成熟后中度耐旱。全日照至半阴—全日照下开花最佳。排水良好的土壤。春季施平衡肥。花后修剪控制大小和形状。可在棚架、墙面上引导或作地被使用。温和气候中常绿。对宠物有轻度毒性（乳白色乳汁液）。",
     "origin": "中国及日本"
@@ -4659,18 +4659,18 @@
   },
   {
     "id": "creeping-jenny",
-    "typeName": "过路黄",
-    "description": "也称：金钱草。快速蔓延的地被植物，圆形硬币状叶片。金叶品种(Aurea)是最受欢迎的容器和吊篮垂吊植物之一。",
-    "commonExamples": "Lysimachia nummularia (过路黄, 金钱草), L. nummularia 'Aurea' (金叶过路黄)",
-    "careTips": "定期浇水——偏好持续湿润至湿的土壤；池塘边缘和雨水花园中茁壮生长。半阴至全日照。适应大多数土壤。几乎不需施肥。通过茎节生根快速蔓延——湿润条件下可能入侵。容器、吊篮和铺石缝隙中表现优异。对宠物无毒。 冬末新生长前剪除观赏草。修剪地被植物以控制蔓延。",
+    "typeName": "圆叶过路黄",
+    "description": "地被植物，圆形叶片像一枚枚硬币，茎匍匐生长，蔓延迅速。金叶品种 ‘Aurea’ 常用作盆栽或吊篮垂吊植物。",
+    "commonExamples": "Lysimachia nummularia (圆叶过路黄, 圆叶遍地金), L. nummularia 'Aurea' (金叶过路黄)",
+    "careTips": "定期浇水，偏好持续湿润至湿的土壤；池塘边缘和雨水花园中茁壮生长。半阴至全日照。适应大多数土壤。几乎不需施肥。通过茎节生根快速蔓延，湿润条件下可能入侵。容器、吊篮和铺石缝隙中表现优异。对宠物无毒。 修剪地被植物以控制蔓延。",
     "origin": "欧洲"
   },
   {
     "id": "creeping-phlox",
     "typeName": "匍匐福禄考",
-    "description": "也称：苔状福禄考, 苔状粉。 花荵科中的低生长多年生地被植物，具有大量春季花朵，非常适合岩石花园。",
-    "commonExamples": "Phlox subulata (苔状福禄考, 匍匐福禄考, 苔状粉), P. stolonifera (匍匐福禄考)",
-    "careTips": "在建立期间定期浇水，然后减少到每周。建立后耐旱。排水良好的土壤至关重要。偏好全日照。春季用平衡肥料施肥。开花后修剪以保持形状。非常适合岩石花园和斜坡。大量春季花朵。形成密集的垫状。 多年生草本枯萎；休眠时减少浇水。 冬末新生长前剪除观赏草。修剪地被植物以控制蔓延。",
+    "description": "花荵科中的低生长多年生地被植物，具有大量春季花朵，非常适合岩石花园。",
+    "commonExamples": "Phlox subulata (丛生福禄考, 芝樱, 苔状福禄考), P. stolonifera (匍匐福禄考)",
+    "careTips": "在建立期间定期浇水，然后减少到每周。建立后耐旱。排水良好的土壤至关重要。偏好全日照。春季用平衡肥料施肥。开花后修剪以保持形状。非常适合岩石花园和斜坡。大量春季花朵。形成密集的垫状。 多年生草本枯萎；休眠时减少浇水。 修剪地被植物以控制蔓延。",
     "origin": "北美洲东部"
   },
   {
@@ -4707,9 +4707,9 @@
   },
   {
     "id": "japanese-forest-grass",
-    "typeName": "日本森林草",
-    "description": "姿态优雅的垂挂观赏草，金或绿斑叶；耐阴。",
-    "commonExamples": "Hakonechloa macra",
+    "typeName": "风知草",
+    "description": "也称：箱根草、日本森林草。耐阴的观赏草，叶片弯拱下垂，常见绿色、金色和斑叶品种。",
+    "commonExamples": "Hakonechloa macra (风知草)",
     "careTips": "保持土壤持续湿润。偏好半阴至全阴；全日照易褪色。肥沃排水良好土壤。春季施肥。晚冬修剪。生长慢。金黄型需适量光照以显色。",
     "origin": "日本"
   },
@@ -4739,10 +4739,10 @@
   },
   {
     "id": "liriope",
-    "typeName": "麦冬",
-    "description": "也称：猴尾草。耐阴常绿地被植物，叶片草状，开紫色或白色穗状花，花后结深色浆果。",
-    "commonExamples": "Liriope muscari (大叶麦冬), L. spicata (匆匆麦冬), L. muscari 'Variegata'",
-    "careTips": "建立期定期浇水；成熟后耐旱。全日照至深阴—适应性极强。耐受各种土壤。春季施平衡肥。冬末新芽前剪除老叶。每几年分株一次。鹿不喜食。对宠物无毒。",
+    "typeName": "山麦冬属",
+    "description": "耐阴的常绿地被植物，叶片细长，紫色或白色小花聚成花序，花后可见深色的种子。",
+    "commonExamples": "Liriope muscari (短莛山麦冬, 阔叶山麦冬, 大叶麦冬), L. spicata (山麦冬), L. muscari 'Variegata'",
+    "careTips": "建立期定期浇水；成熟后耐旱。全日照至深阴，适应性极强。耐受各种土壤。春季施平衡肥。冬末新芽前剪除老叶。每几年分株一次。鹿不喜食。对宠物无毒。",
     "origin": "东亚"
   },
   {
@@ -4763,17 +4763,17 @@
   },
   {
     "id": "mondo-grass",
-    "typeName": "沉弟草",
+    "typeName": "沿阶草属",
     "description": "低矮常绿地被植物，叶片细密深绿似草，包括在现代花园中用作点缀的黑叶品种。",
-    "commonExamples": "Ophiopogon japonicus (沉弟草, 矮麦冬), O. planiscapus 'Nigrescens' (黑沉弟草)",
-    "careTips": "建立期保持土壤均匀湿润；成熟后中度耐旱。偏好半阴；耐全阴。湿润、排水良好且含有机质的土壤。春季施平衡肥。定植后极低维护。覆盖速度慢但随时间形成密实草垫。黑沉弟草需要一些早晨阳光以保持深色。对宠物无毒。 冬末新生长前剪除观赏草。修剪地被植物以控制蔓延。",
+    "commonExamples": "Ophiopogon japonicus (麦冬, 麦门冬, 沿阶草), O. planiscapus 'Nigrescens' (黑叶沿阶草)",
+    "careTips": "建立期保持土壤均匀湿润；成熟后中度耐旱。偏好半阴；耐全阴。湿润、排水良好且含有机质的土壤。春季施平衡肥。定植后极低维护。覆盖速度慢但随时间形成密实草垫。黑叶沿阶草需要一些早晨阳光以保持深色。对宠物无毒。 冬末新生长前剪除观赏草。修剪地被植物以控制蔓延。",
     "origin": "东亚"
   },
   {
     "id": "pachysandra",
     "typeName": "富贵草",
-    "description": "也称：顶花富贵草, 日本富贵草。 黄杨科中的常绿地被植物，具有光泽叶片，非常适合阴凉区域和侵蚀控制。",
-    "commonExamples": "Pachysandra terminalis (顶花富贵草, 日本富贵草), P. procumbens (阿勒格尼富贵草, 山富贵草)",
+    "description": "黄杨科中的常绿地被植物，具有光泽叶片，非常适合阴凉区域和侵蚀控制。",
+    "commonExamples": "Pachysandra terminalis (顶花板凳果, 顶花富贵草, 日本富贵草), P. procumbens (阿勒格尼富贵草, 山富贵草)",
     "careTips": "在建立期间定期浇水（第一年），然后减少到每周。偏好持续湿润但排水良好的土壤。部分至全遮荫偏好。春季用平衡肥料施肥。如果需要，修剪以控制蔓延。非常适合阴凉区域。光泽常绿叶片。通过根茎蔓延。非常适合侵蚀控制。 常绿；冬季生长放缓时减少浇水。 对宠物轻微有毒，可能引起肠胃不适。",
     "origin": "东亚及北美洲"
   },
@@ -4789,8 +4789,8 @@
     "id": "pennisetum",
     "typeName": "喷泉草",
     "description": "观赏草，帚状花穗；拱形叶绿、酒红或斑叶。",
-    "commonExamples": "Pennisetum alopecuroides",
-    "careTips": "表层土壤干燥时浇水。偏好全日照。排水良好土壤。春季施肥。晚冬修剪。耐旱。温暖气候多年生；寒冷地区作一年生。避免入侵种 P. setaceum。",
+    "commonExamples": "Cenchrus alopecuroides (syn. Pennisetum alopecuroides; 狼尾草)",
+    "careTips": "表层土壤干燥时浇水。偏好全日照。排水良好土壤。春季施肥。晚冬修剪。耐旱。温暖气候多年生；寒冷地区作一年生。避免入侵种 Pennisetum setaceum。",
     "origin": "东亚及澳大利亚"
   },
   {
@@ -4884,7 +4884,7 @@
   {
     "id": "cabbage",
     "typeName": "卷心菜",
-    "description": "十字花科中的叶菜类蔬菜，形成紧密的头部，偏好凉爽天气。",
+    "description": "也称：结球甘蓝、包菜、高丽菜。十字花科中的叶菜类蔬菜，形成紧密的头部，偏好凉爽天气。",
     "commonExamples": "Brassica oleracea var. capitata (卷心菜), 绿色, 红色, 皱叶品种, 'Golden Acre', 'Red Express'",
     "careTips": "保持土壤均匀湿润（每周2-3次）。持续湿润对头部形成很重要。偏好排水良好、肥沃的土壤。全日照至部分遮荫。每3-4周用富氮肥料施肥。当头部坚硬且达到所需大小时收获。偏好凉爽天气 - 在春季或秋季种植。可以储存数月。注意菜青虫。 季节性作物；浇水因种植区和收获时间而异。 先采收外层叶片，让中心继续生长。去除黄叶。",
     "origin": "欧洲"
@@ -4915,9 +4915,9 @@
   },
   {
     "id": "endive",
-    "typeName": "菊苣",
-    "description": "也称：苦菊。 菊科皱叶菊苣；略带苦味、叶脆，适合沙拉。与宽叶菊苣不同。",
-    "commonExamples": "Cichorium endivia (皱叶菊苣, 苦菊)",
+    "typeName": "栽培菊苣",
+    "description": "也称：苦菊。菊科叶菜，常见的皱叶品种叶缘细碎卷曲，口感爽脆，略带苦味，适合做沙拉。",
+    "commonExamples": "Cichorium endivia (栽培菊苣, 皱叶菊苣)",
     "careTips": "当表层土壤干燥时浇水。多数喜全日照。生长季定期施肥。按需采收。覆盖护根保湿。 先采收外层叶片，让中心继续生长。去除黄叶。",
     "origin": "地中海地区"
   },
@@ -4932,8 +4932,8 @@
   {
     "id": "gai-lan",
     "typeName": "芥蓝",
-    "description": "也称：中国西兰花, 中国羽衣甘蓝。 十字花科中的中国西兰花，具有粗茎和小花头，在中国烹饪中必不可少。",
-    "commonExamples": "Brassica oleracea var. alboglabra (芥蓝, 中国西兰花, 芥蓝, 中国羽衣甘蓝)",
+    "description": "也称：芥兰菜。十字花科蔬菜，茎粗叶厚，常采收幼嫩的花薹和叶片食用。常见品种有白花和黄花两类。",
+    "commonExamples": "Brassica oleracea var. alboglabra (白花芥蓝、黄花芥蓝)",
     "careTips": "保持土壤均匀湿润（每周2-3次）。持续湿润很重要。偏好排水良好、肥沃的土壤。全日照至部分遮荫。每3-4周用富氮肥料施肥。当花蕾刚刚形成时收获。茎和叶都可以食用。偏好凉爽天气。在中国烹饪中必不可少。注意菜青虫。 季节性作物；浇水因种植区和收获时间而异。 先采收外层叶片，让中心继续生长。去除黄叶。",
     "origin": "中国"
   },
@@ -4964,7 +4964,7 @@
   {
     "id": "lettuce",
     "typeName": "生菜",
-    "description": "菊科中快速生长的叶菜，偏好较凉爽温度，高温时可能抽薹（开花）。",
+    "description": "也称：叶用莴苣。菊科中快速生长的叶菜，偏好较凉爽温度，高温时可能抽薹（开花）。",
     "commonExamples": "Lactuca sativa (生菜), 黄油头, 长叶, 叶生菜, 和脆头品种",
     "careTips": "保持土壤均匀湿润（炎热天气可能需要每天浇水）。持续湿润防止苦味和抽薹（过早开花）。从基部浇水避免弄湿叶片，这可能导致疾病。炎热气候下部分遮阴有助于防止抽薹。每2-3周用富氮肥料施肥。定期收获外层叶片或切下整头。快速生长 - 45-60天即可收获。偏好较凉爽温度 - 在春季和秋季种植。 季节性作物；浇水因种植区和收获时间而异。 先采收外层叶片，让中心继续生长。去除黄叶。",
     "origin": "地中海地区及西南亚"
@@ -4972,7 +4972,7 @@
   {
     "id": "malabar-spinach",
     "typeName": "落葵",
-    "description": "落葵科喜热藤本；肉质叶茎。盛夏菠菜抽薹时仍可旺盛生长。",
+    "description": "也称：木耳菜。落葵科喜热藤本；肉质叶茎。盛夏菠菜抽薹时仍可旺盛生长。",
     "commonExamples": "Basella alba (落葵)",
     "careTips": "当表层土壤干燥时浇水。多数喜全日照。生长季定期施肥。按需采收。覆盖护根保湿。 先采收外层叶片，让中心继续生长。去除黄叶。",
     "origin": "热带亚洲"
@@ -4980,8 +4980,8 @@
   {
     "id": "mizuna",
     "typeName": "水菜",
-    "description": "十字花科日本水菜；羽状锯齿叶，微辣。常用于沙拉和炒菜。",
-    "commonExamples": "Brassica juncea var. japonica (水菜)",
+    "description": "日本常见的十字花科叶菜，叶片细裂呈羽状，味道略带辛辣，常用于沙拉和炒菜。",
+    "commonExamples": "Brassica rapa var. nipposinica (水菜)",
     "careTips": "当表层土壤干燥时浇水。多数喜全日照。生长季定期施肥。按需采收。覆盖护根保湿。 先采收外层叶片，让中心继续生长。去除黄叶。",
     "origin": "日本"
   },
@@ -4996,8 +4996,8 @@
   {
     "id": "napa-cabbage",
     "typeName": "大白菜",
-    "description": "也称：中国卷心菜。 十字花科中的中国卷心菜，具有细长、桶形头部，在中国烹饪中必不可少。",
-    "commonExamples": "Brassica rapa subsp. pekinensis (大白菜, 中国卷心菜, 白菜), 'Michihili', 'Blues', 'Rubicon'",
+    "description": "也称：黄芽菜、绍菜。十字花科叶菜，叶片层层包裹成近圆筒形的叶球，常用于炒菜、煮汤和腌制。",
+    "commonExamples": "Brassica rapa subsp. pekinensis (大白菜), 'Michihili', 'Blues', 'Rubicon'",
     "careTips": "保持土壤均匀湿润（每周2-3次）。持续湿润对头部形成很重要。偏好排水良好、肥沃的土壤。全日照至部分遮荫。每3-4周用富氮肥料施肥。偏好凉爽天气 - 在春季或秋季种植。当头部坚硬时收获。在中国烹饪中必不可少。在高温下可能抽薹。注意菜青虫。 季节性作物；浇水因种植区和收获时间而异。 先采收外层叶片，让中心继续生长。去除黄叶。",
     "origin": "中国"
   },
@@ -5035,9 +5035,9 @@
   },
   {
     "id": "tatsoi",
-    "typeName": "塌棵菜",
-    "description": "十字花科塌棵菜；深绿匙形叶平铺成莲座。微芥辣味；耐寒。",
-    "commonExamples": "Brassica rapa var. rosularis (塌棵菜)",
+    "typeName": "乌塌菜",
+    "description": "也称：塌棵菜。十字花科叶菜，深绿色的匙形叶片平铺成莲座状，略带芥辣味，耐寒。",
+    "commonExamples": "Brassica rapa var. rosularis (乌塌菜)",
     "careTips": "当表层土壤干燥时浇水。多数喜全日照。生长季定期施肥。按需采收。覆盖护根保湿。 先采收外层叶片，让中心继续生长。去除黄叶。",
     "origin": "中国"
   },
@@ -5052,8 +5052,8 @@
   {
     "id": "water-spinach",
     "typeName": "空心菜",
-    "description": "旋花科半水生藤本；茎中空、叶嫩。东南亚及中餐常用蔬菜。",
-    "commonExamples": "Ipomoea aquatica (空心菜, Ong choy)",
+    "description": "也称：蕹菜、通心菜。旋花科半水生藤本；茎中空、叶嫩。东南亚及中餐常用蔬菜。",
+    "commonExamples": "Ipomoea aquatica (空心菜、蕹菜)",
     "careTips": "当表层土壤干燥时浇水。多数喜全日照。生长季定期施肥。按需采收。覆盖护根保湿。 先采收外层叶片，让中心继续生长。去除黄叶。",
     "origin": "热带亚洲"
   },
@@ -5092,7 +5092,7 @@
   {
     "id": "asparagus",
     "typeName": "芦笋",
-    "description": "多年生蔬菜，嫩茎可食，需2-3年定植。",
+    "description": "也称：石刁柏。多年生蔬菜，嫩茎可食，需2-3年定植。",
     "commonExamples": "Asparagus officinalis (芦笋), 'Mary Washington', 'Jersey Giant'",
     "careTips": "生长季定期浇水。全日照。肥沃、排水良好土壤。第一年不采收；第二年轻度采收。冬季覆盖。长寿多年生。 多年生草本枯萎；休眠时减少浇水。 修剪侧芽和下部叶片以改善通风。及时去除病叶。",
     "origin": "欧洲及西亚"
@@ -5124,7 +5124,7 @@
   {
     "id": "bottle-gourd",
     "typeName": "葫芦",
-    "description": "也称：瓠瓜, 瓠子, 夜开花。 葫芦科生长旺盛的一年生藤本，白色花朵夜间开放；嫩果是亚洲和非洲的清淡蔬菜，老熟果晒干后成为硬壳容器和鸟巢。",
+    "description": "也称：蒲瓜、瓠瓜、瓠子、夜开花。葫芦科生长旺盛的一年生藤本，白色花朵夜间开放；嫩果是亚洲和非洲的清淡蔬菜，老熟果晒干后成为硬壳容器和鸟巢。",
     "commonExamples": "Lagenaria siceraria (葫芦, 瓠瓜), 'Opo' (长形, 食用), 'Birdhouse', 'Bushel' (巨型), 'Dipper', 'Hulu' (双球形)",
     "careTips": "每周深浇两到三次；植株缺水会降低果实品质。全日照。需要20-35°C的温暖天气和较长的生长季；霜期过后播种或室内育苗。中等湿度。藤蔓开始伸展后每2-3周施一次平衡肥。富含堆肥、排水良好的肥沃土壤。搭建牢固的棚架或拱架，让果实垂直生长。若不坐果，可对夜间开放的花朵人工授粉。食用果趁嫩采收（30-40厘米、皮嫩）；工艺用葫芦留至果柄变褐，再晾干数月。对宠物无毒；味苦的果实应丢弃。主蔓长到2-3米时摘心，促发结果侧蔓。",
     "origin": "非洲"
@@ -5132,7 +5132,7 @@
   {
     "id": "broccoli",
     "typeName": "西兰花",
-    "description": "十字花科中的蔬菜，收获中央头部和侧芽，偏好凉爽天气。",
+    "description": "也称：青花菜、绿菜花。十字花科中的蔬菜，收获中央头部和侧芽，偏好凉爽天气。",
     "commonExamples": "Brassica oleracea var. italica (西兰花), 'Calabrese', 'Green Goliath', 'Waltham 29', 'Purple Sprouting'",
     "careTips": "保持土壤均匀湿润（每周2-3次）。持续湿润对头部发育很重要。偏好排水良好、肥沃的土壤。偏好全日照。每3-4周用富氮肥料施肥。当中央头部紧密且开花前收获。侧芽将继续产生。偏好凉爽天气 - 在春季或秋季种植。注意菜青虫和蚜虫。 季节性作物；浇水因种植区和收获时间而异。 及时去除下部黄叶和病叶。",
     "origin": "地中海地区"
@@ -5140,7 +5140,7 @@
   {
     "id": "brussels-sprouts",
     "typeName": "抱子甘蓝",
-    "description": "十字花科中的蔬菜，沿茎产生小卷心菜状芽，霜后风味改善。",
+    "description": "也称：芽甘蓝、子持甘蓝。十字花科中的蔬菜，沿茎产生小卷心菜状芽，霜后风味改善。",
     "commonExamples": "Brassica oleracea var. gemmifera (抱子甘蓝), 'Long Island Improved', 'Jade Cross', 'Red Rubine'",
     "careTips": "保持土壤均匀湿润（每周2-3次）。持续湿润很重要。偏好排水良好、肥沃的土壤。偏好全日照。每3-4周用富氮肥料施肥。随着植物生长去除下部叶片。当芽直径2.5-5厘米时从下往上收获。霜后风味改善。长生长季节（90-100天）。注意菜青虫。 季节性作物；浇水因种植区和收获时间而异。 及时去除下部黄叶和病叶。",
     "origin": "地中海地区"
@@ -5172,7 +5172,7 @@
   {
     "id": "cauliflower",
     "typeName": "花椰菜",
-    "description": "十字花科中的蔬菜，形成白色、紫色或橙色头部，偏好凉爽天气。",
+    "description": "也称：菜花、花菜。十字花科中的蔬菜，形成白色、紫色或橙色头部，偏好凉爽天气。",
     "commonExamples": "Brassica oleracea var. botrytis (花椰菜), 白色, 紫色, 橙色和绿色（罗马花椰菜）品种",
     "careTips": "保持土壤均匀湿润（每周2-3次）。持续湿润对头部发育很重要。偏好排水良好、肥沃的土壤。偏好全日照。每3-4周用富氮肥料施肥。通过将叶子系在头部上方来漂白白色品种。当头部紧密且分离前收获。偏好凉爽天气 - 对高温非常敏感。注意菜青虫。 季节性作物；浇水因种植区和收获时间而异。 及时去除下部黄叶和病叶。",
     "origin": "地中海地区"
@@ -5196,7 +5196,7 @@
   {
     "id": "cherry-tomato",
     "typeName": "樱桃番茄",
-    "description": "茄科小番茄，味甜、结果多、易种，适合沙拉和零食。",
+    "description": "也称：圣女果。茄科小番茄，味甜、结果多、易种，适合沙拉和零食。",
     "commonExamples": "Solanum lycopersicum var. cerasiforme",
     "careTips": "根部定期深灌（每周2–3次）。避免叶面打湿防病。稳定水分防脐腐。全日照（每日8小时以上）。无限型需支架或笼架。每2–3周施番茄肥。完全着色时采收；产量高。季节性作物；浇水因种植区与采收期而异。 修剪侧芽和下部叶片以改善通风。及时去除病叶。对宠物轻微有毒，可能引起肠胃不适。",
     "origin": "南美洲（安第斯山脉）"
@@ -5205,14 +5205,14 @@
     "id": "corn",
     "typeName": "玉米",
     "description": "禾本科中的高大谷物作物，需要风媒或人工授粉，成块种植以获得更好的授粉。",
-    "commonExamples": "Zea mays (玉米, 玉米), 甜玉米, 爆米花, 和观赏品种",
+    "commonExamples": "Zea mays (玉米), 甜玉米, 爆米花, 和观赏品种",
     "careTips": "定期深度浇水（每周2-3次）。特别是在抽穗和果穗发育期间保持持续湿润 - 对籽粒发育至关重要。全日照必不可少（每天8+小时）。成块种植（至少4行）以获得更好的风媒授粉。当30厘米高时施肥，当抽穗出现时再次施肥。高大植物 - 提供空间。根据品种，60-100天即可收获。注意玉米螟。 季节性作物；浇水因种植区和收获时间而异。 修剪侧芽和下部叶片以改善通风。及时去除病叶。",
     "origin": "墨西哥"
   },
   {
     "id": "cucumbers",
     "typeName": "黄瓜",
-    "description": "葫芦科中的藤本果菜，需要持续湿润，攀爬类型需要支撑。",
+    "description": "也称：青瓜。葫芦科中的藤本果菜，需要持续湿润，攀爬类型需要支撑。",
     "commonExamples": "Cucumis sativus (黄瓜), 切片和腌制品种, 灌木和攀爬类型",
     "careTips": "保持土壤均匀湿润（炎热天气每天浇水）。从基部浇水避免叶部疾病如白粉病。持续湿润防止果实苦味。全日照必不可少（每天6-8小时）。为攀爬类型提供棚架或支撑。每2-3周用平衡肥料施肥。当果实幼嫩时定期收获。50-70天即可收获。注意黄瓜甲虫和白粉病。 季节性作物；浇水因种植区和收获时间而异。 修剪侧芽和下部叶片以改善通风。及时去除病叶。",
     "origin": "印度"
@@ -5229,14 +5229,14 @@
     "id": "edamame",
     "typeName": "毛豆",
     "description": "未成熟时采收的大豆，仍为绿色嫩豆。东亚料理中流行的零食和食材。蛋白质含量高于大多数蔬菜。",
-    "commonExamples": "Glycine max（毛豆，青大豆）",
+    "commonExamples": "Glycine max (毛豆, 枝豆, 青大豆，部分地区称青豆)",
     "careTips": "定期浇水——开花和结荚期保持土壤湿润。全日照。暖季作物。豆荚饱满但仍绿色时采收。无毒。 修剪侧芽和下部叶片以改善通风。及时去除病叶。",
     "origin": "中国"
   },
   {
     "id": "eggplant",
     "typeName": "茄子",
-    "description": "茄科中的暖季果菜类蔬菜，也称为茄子，需要长生长季节。",
+    "description": "也称：矮瓜。茄科暖季果菜，喜欢温暖的气候，生长期较长。",
     "commonExamples": "Solanum melongena (茄子), 'Black Beauty', 'Japanese Long', 'Italian', 'Rosa Bianca'",
     "careTips": "每周深浇2-3次。在结果期间持续湿润很重要。在植物周围覆盖。全日照至关重要（每天6-8小时）。每3-4周用平衡肥料施肥。如果需要，支撑植物。当果皮有光泽且坚硬时收获。暖季作物 - 在凉爽气候中室内开始。需要长生长季节。注意跳甲和蚜虫。 季节性作物；浇水因种植区和收获时间而异。 修剪侧芽和下部叶片以改善通风。及时去除病叶。对宠物轻微有毒，可能引起肠胃不适。",
     "origin": "印度及东南亚"
@@ -5251,9 +5251,9 @@
   },
   {
     "id": "green-beans",
-    "typeName": "青豆",
-    "description": "也称：嫩豆, 菜豆。 豆科中的快速生长豆类，包括灌木和藤本品种，非常受欢迎的蔬菜。",
-    "commonExamples": "Phaseolus vulgaris (青豆, 嫩豆, 菜豆), 灌木和藤本品种, 'Blue Lake', 'Kentucky Wonder', 'Provider'",
+    "typeName": "四季豆",
+    "description": "也称：菜豆、嫩豆。豆科蔬菜，生长迅速，有矮生和蔓生品种，主要采收幼嫩的豆荚。",
+    "commonExamples": "Phaseolus vulgaris (四季豆, 菜豆), 'Blue Lake', 'Kentucky Wonder', 'Provider'",
     "careTips": "保持土壤均匀湿润（每周2-3次）。在开花和豆荚发育期间持续湿润很重要。偏好排水良好、肥沃的土壤。全日照至关重要。用低氮肥料施肥（豆类固氮）。用棚架支撑藤本品种。当豆荚幼嫩时收获（在种子凸起前）。快速生长（50-60天）。持续收获促进更多产量。 季节性作物；浇水因种植区和收获时间而异。 修剪侧芽和下部叶片以改善通风。及时去除病叶。",
     "origin": "美洲"
   },
@@ -5307,9 +5307,9 @@
   },
   {
     "id": "luffa",
-    "typeName": "丝瓜(棱角)",
-    "description": "葫芦科丝瓜藤；嫩果可作蔬菜；老果干燥成天然海绵。",
-    "commonExamples": "Luffa aegyptiaca (丝瓜, Ridge gourd)",
+    "typeName": "丝瓜",
+    "description": "也称：水瓜。葫芦科攀缘藤本，果实表面平滑。嫩果可作蔬菜，老熟果实干燥后可制成丝瓜络。",
+    "commonExamples": "Luffa aegyptiaca (丝瓜)",
     "careTips": "全日照。需牢固棚架供攀爬。定期浇水。嫩果（15厘米以下）作蔬菜采收。老果留藤上干燥成海绵。生长期长。亚洲菜常用。季节性作物；浇水因种植区与采收期而异。 修剪侧芽和下部叶片以改善通风。及时去除病叶。",
     "origin": "热带亚洲"
   },
@@ -5317,7 +5317,7 @@
     "id": "mung-bean",
     "typeName": "绿豆",
     "description": "豆科中的快速生长豆类，在中国烹饪中非常受欢迎，可以发芽。",
-    "commonExamples": "Vigna radiata (绿豆, 绿豆), 可以种植用于豆或豆芽",
+    "commonExamples": "Vigna radiata (绿豆), 可以种植用于豆或豆芽",
     "careTips": "保持土壤均匀湿润（每周2-3次）。偏好排水良好、肥沃的土壤。全日照至关重要。用低氮肥料施肥（豆类固氮）。快速生长（60-90天）。可以作为绿豆荚或干豆收获。在中国烹饪中非常受欢迎。可以发芽制成豆芽。暖季作物。 季节性作物；浇水因种植区和收获时间而异。 修剪侧芽和下部叶片以改善通风。及时去除病叶。",
     "origin": "印度"
   },
@@ -5348,8 +5348,8 @@
   {
     "id": "peppers",
     "typeName": "辣椒",
-    "description": "茄科中的暖季果菜，需要持续湿润和温暖温度。",
-    "commonExamples": "Capsicum annuum (甜椒, 辣椒, 甜椒), 从甜到非常辣的各种辣度",
+    "description": "也称：番椒、海椒。茄科中的暖季果菜，需要持续湿润和温暖温度。",
+    "commonExamples": "Capsicum annuum (辣椒、甜椒), 从甜味到辛辣的多种栽培品种",
     "careTips": "从基部深度定期浇水（每周2-3次）。保持持续湿润但排水良好。避免水分胁迫导致落花。全日照必不可少（每天6-8小时）。需要温暖温度（21-29°C）。每2-3周用平衡肥料施肥。支撑植物以支撑重果实。当果实达到所需大小和颜色时收获。60-90天即可收获。注意蚜虫和辣椒蛆。 季节性作物；浇水因种植区和收获时间而异。 修剪侧芽和下部叶片以改善通风。及时去除病叶。",
     "origin": "墨西哥"
   },
@@ -5444,7 +5444,7 @@
   {
     "id": "tomatoes",
     "typeName": "番茄",
-    "description": "茄科中的暖季果菜，需要持续湿润，攀爬类型需要支撑。",
+    "description": "也称：西红柿。茄科中的暖季果菜，需要持续湿润，攀爬类型需要支撑。",
     "commonExamples": "Solanum lycopersicum (番茄), 有限和无限品种",
     "careTips": "从基部深度定期浇水（每周2-3次，炎热天气每天）。避免弄湿叶片以防止疾病（早疫病、晚疫病）。持续湿润防止脐腐病（缺钙）。全日照必不可少（每天8+小时）。支撑或笼养无限品种。每2-3周用番茄肥料施肥。覆盖物以保持水分。当完全着色时收获。60-90天即可收获。注意番茄天蛾和疾病。 季节性作物；浇水因种植区和收获时间而异。 修剪侧芽和下部叶片以改善通风。及时去除病叶。对宠物轻微有毒，可能引起肠胃不适。",
     "origin": "南美洲（安第斯山脉）"
@@ -5460,7 +5460,7 @@
   {
     "id": "watermelon-yellow",
     "typeName": "黄瓤西瓜",
-    "description": "葫芦科黄瓤西瓜品种，甜黄或橙肉替代红瓤。",
+    "description": "也称：黄心西瓜。葫芦科黄瓤西瓜品种，甜黄或橙肉替代红瓤。",
     "commonExamples": "Citrullus lanatus 'Yellow Doll' (黄瓤西瓜), 'Yellow Crimson', 'Orangeglo' (橙瓤), 'Desert King'",
     "careTips": "深浇且持续供水，每周2.5-5厘米——果实发育期充足水分至关重要，可防止裂果和空心。全日照必需（每天8小时以上）；需要长且炎热的生长季。定植时施平衡肥，藤蔓开花后改用低氮高钾肥。给藤蔓充足的蔓延空间（每个方向2-3米）或用坚固棚架引导并用吊兜托住果实。当最近果实的卷须变褐干枯、果实接地面变为奶黄色时即成熟。用稻草厚覆盖以抑制杂草并防止果实接触潮湿地面。对宠物无毒。及时去除枯死或受损的叶片。",
     "origin": "非洲"
@@ -5492,7 +5492,7 @@
   {
     "id": "beets",
     "typeName": "甜菜",
-    "description": "也称：花园甜菜, 红甜菜。 苋科中的根菜类蔬菜，根和叶都可食用，偏好凉爽天气。",
+    "description": "也称：甜菜根、甜菜头、花园甜菜、红甜菜。苋科中的根菜类蔬菜，根和叶都可食用，偏好凉爽天气。",
     "commonExamples": "Beta vulgaris subsp. vulgaris (甜菜, 花园甜菜, 红甜菜), 'Detroit Dark Red', 'Golden', 'Chioggia', 'Cylindra'",
     "careTips": "保持土壤均匀湿润（每周2-3次）。持续湿润防止木质根。在基部浇水。偏好排水良好、松散的土壤。全日照至部分遮荫。用平衡肥料施肥。将幼苗间苗至8-10厘米间距。当根直径5-8厘米时收获。根和叶都可食用。偏好凉爽天气 - 在春季或秋季种植。 季节性作物；浇水因种植区和收获时间而异。 如出现花茎应剪除，以将能量重新导向根部发育。",
     "origin": "地中海地区"
@@ -5516,16 +5516,16 @@
   {
     "id": "daikon",
     "typeName": "白萝卜",
-    "description": "也称：中国萝卜。 十字花科中的大白萝卜，在亚洲烹饪中受欢迎，快速生长。",
-    "commonExamples": "Raphanus sativus var. longipinnatus (白萝卜, 白萝卜, 萝卜, 中国萝卜), 'April Cross', 'Minowase'",
+    "description": "十字花科中的大白萝卜，在亚洲烹饪中受欢迎，快速生长。",
+    "commonExamples": "Raphanus sativus var. longipinnatus (白萝卜, 萝卜, 中国萝卜), 'April Cross', 'Minowase'",
     "careTips": "保持土壤均匀湿润（每周2-3次）。持续湿润防止海绵状根。偏好排水良好、松散的土壤。全日照至部分遮荫。用平衡肥料施肥。将幼苗间苗至10-15厘米间距。当根长15-30厘米时收获。快速生长（50-70天）。在亚洲烹饪中受欢迎。可以储存数周。偏好凉爽天气。 季节性作物；浇水因种植区和收获时间而异。 如出现花茎应剪除，以将能量重新导向根部发育。",
     "origin": "东亚"
   },
   {
     "id": "fennel",
-    "typeName": "茴香",
-    "description": "也称：佛罗伦萨茴香。 伞形科中的球茎蔬菜，具有甘草味，球茎和叶都可以食用。",
-    "commonExamples": "Foeniculum vulgare var. azoricum (佛罗伦萨茴香, 茴香), 'Zefa Fino', 'Orion'",
+    "typeName": "球茎茴香",
+    "description": "也称：意大利茴香、佛罗伦萨茴香。伞形科蔬菜，叶柄基部膨大成球状，带有甘草香味。膨大的部分和叶片均可食用。",
+    "commonExamples": "Foeniculum vulgare var. azoricum (球茎茴香, 佛罗伦萨茴香), 'Zefa Fino', 'Orion'",
     "careTips": "保持土壤均匀湿润（每周2-3次）。持续湿润对球茎发育很重要。偏好排水良好、肥沃的土壤。全日照至关重要。每3-4周用平衡肥料施肥。当球茎直径8-10厘米时收获。球茎和叶都可以食用。甘草味。在高温下可能抽薹 - 在春季或秋季种植。 季节性作物；浇水因种植区和收获时间而异。 如出现花茎应剪除，以将能量重新导向根部发育。",
     "origin": "地中海地区"
   },
@@ -5548,7 +5548,7 @@
   {
     "id": "jerusalem-artichoke",
     "typeName": "菊芋",
-    "description": "菊科向日葵近缘多年生，以块茎（菊芋）为食，味坚果香，易扩散。",
+    "description": "也称：洋姜、鬼子姜。菊科向日葵近缘多年生，以块茎（菊芋）为食，味坚果香，易扩散。",
     "commonExamples": "Helianthus tuberosus (菊芋)",
     "careTips": "保持土壤均匀湿润（每周2–3次）。排水良好。全日照（每日6–8小时）。春季施肥。多年生–霜后植株枯死后采收块茎。可自然扩散；必要时用屏障限制。随用随挖；可留土中贮藏。味坚果微甜。季节性作物；浇水因种植区与采收期而异。 霜后将茎秆齐地剪除；块茎可留在土中随用随挖。",
     "origin": "北美洲"
@@ -5556,7 +5556,7 @@
   {
     "id": "kohlrabi",
     "typeName": "球茎甘蓝",
-    "description": "十字花科中的独特蔬菜，具有肿胀的茎基，球茎和叶都可以食用，快速生长。",
+    "description": "也称：苤蓝、擘蓝、芥兰头。十字花科中的独特蔬菜，具有肿胀的茎基，球茎和叶都可以食用，快速生长。",
     "commonExamples": "Brassica oleracea var. gongylodes (球茎甘蓝), 绿色和紫色品种, 'Early White Vienna', 'Purple Vienna'",
     "careTips": "保持土壤均匀湿润（每周2-3次）。持续湿润对柔嫩球茎很重要。偏好排水良好、肥沃的土壤。全日照至部分遮荫。每3-4周用平衡肥料施肥。当球茎直径5-8厘米时收获以获得最佳风味。球茎和叶都可以食用。快速生长（45-60天）。偏好凉爽天气。注意菜青虫。 季节性作物；浇水因种植区和收获时间而异。 如出现花茎应剪除，以将能量重新导向根部发育。",
     "origin": "欧洲"
@@ -5573,7 +5573,7 @@
     "id": "onions-garlic",
     "typeName": "洋葱和大蒜",
     "description": "石蒜科球茎蔬菜，球茎成熟时减少浇水以防腐烂。",
-    "commonExamples": "Allium cepa (洋葱, 青葱), A. sativum (大蒜), A. fistulosum (大葱, 大葱)",
+    "commonExamples": "Allium cepa (洋葱, 青葱), A. sativum (大蒜), A. fistulosum (大葱)",
     "careTips": "生长期间保持土壤均匀湿润（每周2-3次）。当顶部开始变黄和球茎成熟时显著减少浇水 - 这使球茎成熟并防止腐烂。全日照必不可少（每天6-8小时）。每月用平衡肥料施肥直到球茎形成。秋季种植大蒜以获得夏季收获；春季种植洋葱。当顶部倒下时收获。在干燥、通风处成熟球茎。对宠物有毒。 季节性作物；浇水因种植区和收获时间而异。 如出现花茎应剪除，以将能量重新导向根部发育。",
     "origin": "中亚、西亚"
   },
@@ -5588,7 +5588,7 @@
   {
     "id": "potatoes",
     "typeName": "土豆",
-    "description": "茄科中的地下块茎蔬菜，生长时需要培土（在茎周围堆土）。",
+    "description": "也称：马铃薯、洋芋。茄科中的地下块茎蔬菜，生长时需要培土（在茎周围堆土）。",
     "commonExamples": "Solanum tuberosum (土豆), 早、中、晚品种",
     "careTips": "保持土壤均匀湿润（每周2-3次）。持续湿润防止空心病并确保块茎均匀发育。全日照必不可少（每天6-8小时）。随着生长在茎周围培土（堆土）以保护发育中的块茎免受阳光（导致变绿）。种植时和培土时施肥。当植物枯萎时收获。储存在凉爽、黑暗处。根据品种，70-120天即可收获。注意土豆甲虫。 季节性作物；浇水因种植区和收获时间而异。 如出现花茎应剪除，以将能量重新导向根部发育。对宠物轻微有毒，可能引起肠胃不适。",
     "origin": "安第斯山脉"
@@ -5644,7 +5644,7 @@
   {
     "id": "sweet-potatoes",
     "typeName": "红薯",
-    "description": "旋花科中的暖季根菜类蔬菜，也通常称为甘薯，需要长生长季节。",
+    "description": "也称：番薯、地瓜、山芋。旋花科的蔓生作物，块根可食用。喜温暖，需要较长的生长期。",
     "commonExamples": "Ipomoea batatas (红薯), 'Beauregard', 'Georgia Jet', 'Centennial', 'Purple', 'Japanese'",
     "careTips": "在生长季节每周深浇2-3次。在根发育期间持续湿润很重要。在植物周围覆盖。全日照至关重要（每天6-8小时）。用低氮肥料施肥。在土壤变暖后种植插条（生根插条）。攀爬植物需要空间。在第一次霜冻前当叶片开始变黄时收获。在温暖、潮湿的地方固化2周。暖季作物 - 需要长生长季节。 季节性作物；浇水因种植区和收获时间而异。 如出现花茎应剪除，以将能量重新导向根部发育。",
     "origin": "热带美洲"
@@ -5692,7 +5692,7 @@
   {
     "id": "avocado",
     "typeName": "鳄梨",
-    "description": "樟科中的常绿果树，需要温暖气候，因鳄梨酱和沙拉而受欢迎。",
+    "description": "也称：牛油果、酪梨、油梨。樟科常绿果树，喜温暖的气候。成熟的果肉细腻柔滑，常用来做蘸酱或沙拉。",
     "commonExamples": "Persea americana (鳄梨), 'Hass', 'Fuerte', 'Reed', 'Bacon', 耐寒品种",
     "careTips": "在生长季节每周深浇。排水良好的土壤至关重要 - 避免积水条件。在基部覆盖。全日照至关重要（每天6-8小时）。在早春和夏季用鳄梨肥料施肥。修剪以保持大小。大多数品种需要异花授粉。当成熟时收获（因品种而异）。需要温暖气候 - 保护免受霜冻。在较冷气候中可以在容器中种植。 常绿；冬季生长放缓时减少浇水。 对宠物有毒。",
     "origin": "墨西哥及中美洲"
@@ -5700,7 +5700,7 @@
   {
     "id": "banana",
     "typeName": "香蕉",
-    "description": "芭蕉科热带草本，产成串甜果，每茎结一次果后由吸芽替代。",
+    "description": "也称：甘蕉。芭蕉科热带草本，产成串甜果，每茎结一次果后由吸芽替代。",
     "commonExamples": "Musa spp. (香蕉)",
     "careTips": "深浇且频繁浇水——香蕉需要持续湿润的土壤，尤其在温暖天气需水量极大。全日照必需（每天6-8小时）。生长季每2周施一次富含钾的肥料，因为香蕉是极度重肥植物。每个假茎只结果一次；采收后将其从基部砍掉，让吸芽替代生长。厚覆盖护根以保湿并保护浅层根系。对宠物无毒。 休眠期修剪。去除枯死和病变木材。疏果以改善果实大小和通风。",
     "origin": "东南亚"
@@ -5724,16 +5724,16 @@
   {
     "id": "calamondin",
     "typeName": "四季橘",
-    "description": "也称：金桔, 卡拉曼西, 四季桔。 小型观赏柑橘，金柑与橘的天然杂交种，几乎全年开芳香白花并结皮薄味酸的橙色小果；深受喜爱的室内柑橘，也是菲律宾菜的酸味来源。",
+    "description": "也称：卡拉曼西、四季桔。小型观赏柑橘，几乎全年都能开出芳香的白花。橙色小果皮薄味酸，常用于菲律宾料理。",
     "commonExamples": "Citrus × microcarpa (异名 × Citrofortunella microcarpa; 四季橘, 卡拉曼西), 'Variegata' (叶片和果实带奶白条纹)",
     "careTips": "表层3-5厘米土壤干燥时浇透至排出；切勿让花盆积水。户外全日照，室内放在最明亮的窗边（6小时以上），冬季补植物灯。保持15-30°C；可短暂耐受约-2°C。中等湿度（40-50%），暖气房中喷雾或使用加湿托盘。春至秋每4-6周施一次含微量元素的柑橘肥；叶黄而叶脉绿表示缺铁或缺镁。微酸性、排水迅速的柑橘专用土。室内开花时用软毛刷人工授粉可提高产量。果实需数月成熟，可留树保存。对宠物轻微有毒，果皮精油和补骨脂素会引起肠胃不适。采收后轻剪整形，去除内向枝和交叉枝；摘心促分枝。",
     "origin": "菲律宾及东南亚"
   },
   {
     "id": "cherimoya",
-    "typeName": "番荔枝",
-    "description": "也称：冷子番荔枝, 毛叶番荔枝, 秘鲁番荔枝。 番荔枝科亚热带果树，心形绿色果实，果肉乳白细腻，兼有香蕉、菠萝和香草奶油的风味；与阿蒂莫耶果、释迦和刺果番荔枝同属近亲。",
-    "commonExamples": "Annona cherimola (冷子番荔枝, 毛叶番荔枝), 'Fino de Jete', 'Bays', 'Booth', 'Pierce'; A. × atemoya (凤梨释迦, 番荔枝与释迦的杂交种)",
+    "typeName": "毛叶番荔枝",
+    "description": "也称：冷子番荔枝、秘鲁番荔枝。亚热带果树，果实呈绿色心形，乳白色果肉细腻，风味兼有香蕉、菠萝和香草的香气。",
+    "commonExamples": "Annona cherimola (毛叶番荔枝, 冷子番荔枝), 'Fino de Jete', 'Bays', 'Booth', 'Pierce'; A. × atemoya (凤梨释迦, 毛叶番荔枝与番荔枝的杂交种)",
     "careTips": "生长季每一到两周深浇一次，冬季落叶期减少浇水；切勿让土壤长期积水。全日照，炎热内陆地区的幼树需轻微遮阴。最适10-30°C且夜间凉爽；成树可短暂耐受约-3°C，但花果在0°C以下受损。中等湿度；极度干热时不坐果。幼树每2-3个月施肥一次，结果树春夏各施一次平衡肥。深厚、排水良好的壤土。本地昆虫很少能充分授粉，傍晚用采自雄性阶段花朵的花粉人工授粉可获丰产。果实略微泛黄时采收，室温下后熟。对宠物轻微有毒，种子和叶片嚼食有毒，果肉安全。冬末修剪成开心形，短截长枝使果实易于采摘。",
     "origin": "厄瓜多尔及秘鲁的安第斯山区"
   },
@@ -5741,7 +5741,7 @@
     "id": "cherries",
     "typeName": "樱桃",
     "description": "蔷薇科中的落叶果树，甜和酸品种，需要冬季寒冷，通常需要异花授粉。",
-    "commonExamples": "Prunus avium (甜樱桃), P. cerasus (酸樱桃, 酸樱桃), 'Bing', 'Rainier', 'Montmorency', 'Stella'",
+    "commonExamples": "Prunus avium (甜樱桃, 车厘子), P. cerasus (酸樱桃), 'Bing', 'Rainier', 'Montmorency', 'Stella'",
     "careTips": "在生长季节每周深浇。在果实发育期间持续湿润很重要。在基部覆盖。全日照至关重要（每天6-8小时）。早春用果树肥料施肥。在晚冬/早春修剪。许多品种需要异花授粉 - 在附近种植兼容品种。用网保护免受鸟类。当完全着色时收获。甜樱桃比酸樱桃更具挑战性。研究特定品种以获得确切要求。 冬季休眠时减少浇水。对宠物轻微有毒，可能引起肠胃不适。",
     "origin": "欧洲及西亚"
   },
@@ -5764,8 +5764,8 @@
   {
     "id": "currant",
     "typeName": "醋栗",
-    "description": "也称：红醋栗、黑醋栗。 茶藨子科落叶灌木，红/黑/白浆果，制酱或鲜食。",
-    "commonExamples": "Ribes rubrum, R. nigrum (红醋栗, 黑醋栗)",
+    "description": "茶藨子科落叶灌木，浆果有红、黑、白等颜色，可鲜食或制成果酱。",
+    "commonExamples": "Ribes rubrum (红醋栗, 红加仑), R. nigrum (黑醋栗, 黑加仑)",
     "careTips": "定期浇水保持土壤持续湿润，尤其在果期——每周约2.5厘米水量。半阴至全日照；与多数水果不同，醋栗在炎热气候下实际上偏好午后有遮阴。早春施平衡肥并侧施堆肥。晚冬剪除超过3年的老枝以促进新枝生长结果。厚覆盖以保持根部凉爽，醋栗喜凉。非常适合寒冷气候的花园。对宠物无毒。",
     "origin": "欧洲及亚洲"
   },
@@ -5780,7 +5780,7 @@
   {
     "id": "dragon-fruit",
     "typeName": "火龙果",
-    "description": "也称：白肉火龙果。 仙人掌科中的仙人掌果实，也称为火龙果，受欢迎的热带果实，外观引人注目。",
+    "description": "也称：红龙果。攀缘生长的仙人掌科植物，果皮上有叶状鳞片，常见品种有白色或红色果肉。",
     "commonExamples": "Selenicereus undatus (syn. Hylocereus undatus) (白肉火龙果), S. costaricensis (syn. H. costaricensis) (红肉), Selenicereus (黄火龙果)",
     "careTips": "深浇但少浇（每1-2周一次）。非常耐旱。排水良好的土壤至关重要。全日照至部分遮荫。在生长季节每月用仙人掌肥料施肥。为攀爬习性提供支撑。自花授粉但异花授粉提高产量。当完全着色且略微柔软时收获。需要温暖气候。受欢迎的热带果实。 常绿；冬季生长放缓时减少浇水。 休眠期修剪。去除枯死和病变木材。疏果以改善果实大小和通风。",
     "origin": "墨西哥及中美洲"
@@ -5821,7 +5821,7 @@
     "id": "goji-berry",
     "typeName": "枸杞",
     "description": "茄科中的落叶灌木，也称为枸杞，受欢迎的超级食物，耐旱。",
-    "commonExamples": "Lycium barbarum (枸杞, 枸杞), L. chinense (中国枸杞)",
+    "commonExamples": "Lycium barbarum (枸杞), L. chinense (中国枸杞)",
     "careTips": "建立后深浇但少浇（每1-2周一次）。非常耐旱。偏好排水良好的土壤。全日照至关重要。春季用平衡肥料施肥。在晚冬修剪以保持形状。自花授粉。当浆果完全红色时收获。受欢迎的超级食物。可以在容器中种植。在中国非常受欢迎。 落叶品种：冬季休眠时减少浇水。",
     "origin": "中国"
   },
@@ -5836,7 +5836,7 @@
   {
     "id": "grapefruit",
     "typeName": "葡萄柚",
-    "description": "大型常绿柑橘树，产成簇的大型酸甜果实，果肉有粉、红或白色。需持续高温才能产出最甜的果实。",
+    "description": "也称：西柚。大型常绿柑橘树，产成簇的大型酸甜果实，果肉有粉、红或白色。需持续高温才能产出最甜的果实。",
     "commonExamples": "Citrus × paradisi (葡萄柚), C. × paradisi 'Ruby Red' (红宝石葡萄柚), C. × paradisi 'Marsh' (马什白葡萄柚)",
     "careTips": "每7-10天深浇一次；果实发育期保持水分。需全日照——比其他柑橘需更多热量。排水良好的酸性土壤。每年施柑橘肥3-4次。果实成熟后可在树上保留数月。与多种药物有相互作用。对宠物有轻度毒性。",
     "origin": "巴巴多斯（杂交种）"
@@ -5844,15 +5844,15 @@
   {
     "id": "grapes",
     "typeName": "葡萄",
-    "description": "也称：酿酒葡萄。 葡萄科中的多年生攀爬藤本植物，产生浆果簇，需要修剪和支撑结构。",
-    "commonExamples": "Vitis vinifera (酿酒葡萄), V. labrusca (美洲葡萄), V. rotundifolia (圆叶葡萄), 鲜食和酿酒品种",
+    "description": "葡萄科中的多年生攀爬藤本植物，产生浆果簇，需要修剪和支撑结构。部分鲜食葡萄在市场上称为提子。",
+    "commonExamples": "Vitis vinifera (欧洲葡萄，含鲜食和酿酒品种), V. labrusca (美洲葡萄), V. rotundifolia (圆叶葡萄)",
     "careTips": "在生长季节每周深浇。在果实发育期间持续湿润很重要。在基部覆盖。全日照至关重要（每天6-8小时）。早春用平衡肥料施肥。在晚冬大量修剪 - 葡萄在从去年木材长出的新枝上结果。提供强支撑（棚架、凉亭）。当完全成熟且甜时收获。许多品种需要冬季寒冷。研究特定品种以获得确切的修剪要求。 落叶品种：冬季休眠时减少浇水。对宠物有毒。",
     "origin": "西亚及地中海地区"
   },
   {
     "id": "guava",
     "typeName": "番石榴",
-    "description": "桃金娘科热带果树，粉白肉香果，生长快适应性强。",
+    "description": "也称：芭乐。桃金娘科热带果树，粉白肉香果，生长快适应性强。",
     "commonExamples": "Psidium guajava (番石榴)",
     "careTips": "生长季定期浇水保持土壤湿润但不积水；冬季减少浇水。全日照对丰产必需（每天6-8小时）。生长季每1-2个月施一次平衡肥——番石榴需肥量适中。轻度修剪以整形和改善通风，减少病害。番石榴适应性极强，播种后2-3年即可结果。注意防霜冻；成树可耐短暂-2°C低温，幼树更为敏感。对宠物无毒。",
     "origin": "热带美洲"
@@ -5860,9 +5860,9 @@
   {
     "id": "jackfruit",
     "typeName": "菠萝蜜",
-    "description": "世界上最大的树生水果，单果重达35公斤。热带常绿树木，果肉金黄香甜，可鲜食、贮干，未成熟时还是流行的肉类替代品。",
-    "commonExamples": "Artocarpus heterophyllus (菠萝蜜, 大树菠萧)",
-    "careTips": "生长季定期浇水；保持土壤均匀湿润但勿积水。结果需要全日照。偏好高湿度（60%+）。深层、排水良好、肥沃的土壤。每季度施平衡肥，结果期增加钾肥。幼树不耐霜—低于10°C需保护。果实直接生长在树干上（茁生果）。可长到15-20米高；盆栽建议选矮化品种。乳胶汁液很粘—处理果实前双手涂油。对宠物无毒。 休眠期修剪。去除枯死和病变木材。疏果以改善果实大小和通风。",
+    "description": "热带常绿乔木，果实硕大，单果可重达35公斤。金黄香甜的果肉可鲜食或制成果干，未成熟的果肉也常用来替代肉类。",
+    "commonExamples": "Artocarpus heterophyllus (菠萝蜜, 大树菠萝, 波罗蜜)",
+    "careTips": "生长季定期浇水；保持土壤均匀湿润但勿积水。结果需要全日照。偏好高湿度（60%+）。深层、排水良好、肥沃的土壤。每季度施平衡肥，结果期增加钾肥。幼树不耐霜，低于10°C需保护。果实直接生长在树干上。可长到15-20米高；盆栽建议选矮化品种。乳胶汁液很粘，处理果实前双手涂油。对宠物无毒。 休眠期修剪。去除枯死和病变木材。疏果以改善果实大小和通风。",
     "origin": "印度（西高止山脉）"
   },
   {
@@ -5876,7 +5876,7 @@
   {
     "id": "kiwi",
     "typeName": "猕猴桃",
-    "description": "猕猴桃科藤本，褐毛果绿肉，需雌雄株配对。",
+    "description": "也称：奇异果。猕猴桃科藤本，褐毛果绿肉，需雌雄株配对。",
     "commonExamples": "Actinidia deliciosa (猕猴桃)",
     "careTips": "定期浇水保持土壤持续湿润但排水良好；猕猴桃根系浅，对干旱敏感。全日照至半阴，需避强风。春季施平衡肥——避免过量施肥导致长叶不结果。猕猴桃为雌雄异株，需雌雄搭配种植才能结果（一棵雄株可为最多8棵雌株授粉）。提供坚固的棚架或花架，因成熟藤蔓极重。冬季强剪、夏季轻剪以控制旺盛生长。对宠物无毒。",
     "origin": "中国"
@@ -5884,7 +5884,7 @@
   {
     "id": "kumquat",
     "typeName": "金橘",
-    "description": "也称：长实金橘。 芸香科中的小柑橘树，整个果实包括果皮都可以食用，比大多数柑橘更耐寒。",
+    "description": "也称：金桔、金柑。芸香科中的小柑橘树，整个果实包括果皮都可以食用，比大多数柑橘更耐寒。",
     "commonExamples": "Citrus japonica (金橘, 长实金橘), 'Meiwa', 'Marumi', 'Fukushu'",
     "careTips": "在生长季节保持土壤均匀湿润。排水良好的土壤至关重要。全日照至关重要。春至秋每月用柑橘肥料施肥。修剪以保持大小。自花授粉。当完全橙色时收获。整个果实包括果皮都可以食用。比大多数柑橘更耐寒 - 可以耐受轻微霜冻。可以在容器中种植。 常绿；冬季生长放缓时减少浇水。",
     "origin": "中国南部"
@@ -5908,16 +5908,16 @@
   {
     "id": "longan",
     "typeName": "龙眼",
-    "description": "无患子科中的常绿果树，与荔枝相关，需要热带或亚热带气候。",
-    "commonExamples": "Dimocarpus longan (龙眼, 龙眼), 'Kohala', 'Biew Kiew'",
+    "description": "也称：桂圆。无患子科中的常绿果树，与荔枝相关，需要热带或亚热带气候。",
+    "commonExamples": "Dimocarpus longan (龙眼), 'Kohala', 'Biew Kiew'",
     "careTips": "在生长季节保持土壤均匀湿润。偏好排水良好、微酸性土壤。全日照至关重要。在春季和夏季用平衡肥料施肥。修剪以保持大小。自花授粉。当果皮褐色且果实甜时收获。需要热带或亚热带气候。与荔枝相关。在中国烹饪中受欢迎。 常绿；冬季生长放缓时减少浇水。",
     "origin": "中国南部和东南亚"
   },
   {
     "id": "loquat",
     "typeName": "枇杷",
-    "description": "也称：日本李, 中国李。 蔷薇科中的常绿果树，具有甜、酸果实，在中国和日本受欢迎。",
-    "commonExamples": "Eriobotrya japonica (枇杷, 日本李, 中国李), 'Champagne', 'Gold Nugget'",
+    "description": "也称：芦枝、卢桔。蔷薇科中的常绿果树，具有甜、酸果实，在中国和日本受欢迎。",
+    "commonExamples": "Eriobotrya japonica (枇杷), 'Champagne', 'Gold Nugget'",
     "careTips": "在生长季节每周深浇。偏好排水良好的土壤。全日照至部分遮荫。在春季和夏季用平衡肥料施肥。修剪以保持大小和形状。自花授粉。当完全黄橙色且略微柔软时收获。可以耐受一些寒冷但保护免受严重冰冻。在中国和日本受欢迎。 常绿；冬季生长放缓时减少浇水。",
     "origin": "中国东南部"
   },
@@ -5925,7 +5925,7 @@
     "id": "lychee",
     "typeName": "荔枝",
     "description": "无患子科中的常绿果树，具有甜、芳香果实，需要热带或亚热带气候。",
-    "commonExamples": "Litchi chinensis (荔枝, 荔枝), 'Brewster', 'Mauritius', 'Sweetheart'",
+    "commonExamples": "Litchi chinensis (荔枝), 'Brewster', 'Mauritius', 'Sweetheart'",
     "careTips": "在生长季节保持土壤均匀湿润。偏好排水良好、酸性土壤。全日照至关重要。在春季和夏季用柑橘肥料施肥。修剪以保持大小。自花授粉但异花授粉提高产量。当果皮粉红色且果实芳香时收获。需要热带或亚热带气候 - 保护免受霜冻。在中国非常受欢迎。 常绿；冬季生长放缓时减少浇水。",
     "origin": "中国南部"
   },
@@ -5948,7 +5948,7 @@
   {
     "id": "mango",
     "typeName": "芒果",
-    "description": "漆树科热带果树，甜橙肉核果，广泛栽培。",
+    "description": "也称：杧果。漆树科热带果树，甜橙肉核果，广泛栽培。",
     "commonExamples": "Mangifera indica (芒果)",
     "careTips": "生长季每周深浇1-2次，冬季休眠期大幅减少浇水——芒果需要明显的干旱期以刺激开花。全日照必需（每天8小时以上）。每年施3-4次柑橘或果树专用肥。注意：芒果树液和果皮含有漆酚（与毒常春藤相同的成分），可引起接触性皮炎——修剪时请戴手套。采收后修剪以控制树形。须防霜冻，热带树种需持续温暖环境。对宠物轻度有毒；树液和果皮可引起刺激。",
     "origin": "南亚"
@@ -5956,8 +5956,8 @@
   {
     "id": "mulberry",
     "typeName": "桑树",
-    "description": "也称：桑葚。 桑科落叶乔木，甜黑/红/白浆果，生长快。",
-    "commonExamples": "Morus alba, M. nigra (桑葚)",
+    "description": "桑科落叶乔木，生长迅速。果实叫桑葚或桑果，成熟时有黑、红、白等颜色，味甜。",
+    "commonExamples": "Morus alba (桑), M. nigra (黑桑)",
     "careTips": "前两年定期浇水以建立根系；成树相当耐旱。全日照至半阴（每天6小时以上）。晚冬施一次平衡肥——桑树需肥量不大，过量施肥反而降低果实品质。冬季修剪整形并清除交叉枝。桑树结果极为丰产，果汁会严重染色——避免种植在步道、车道或露台附近。速生树种可达10-15米，小空间可选矮化品种。对宠物无毒；未熟果实和生叶可能引起轻微胃部不适。",
     "origin": "中国"
   },
@@ -5971,16 +5971,16 @@
   },
   {
     "id": "olive",
-    "typeName": "橄榄",
-    "description": "木犀科常绿乔木，产油橄榄与鲜食果，地中海起源。",
-    "commonExamples": "Olea europaea",
-    "careTips": "成树后深浇但不频繁——橄榄极度耐旱，浇水过多是最常见的错误。全日照必需（每天8小时以上）。春季轻施平衡肥或氮肥。适合贫瘠、多石、排水良好的土壤；重黏土会导致根腐。每年晚冬修剪以保持树心开放并促进通风。需要冬季低温积累（因品种而异200-700小时）和温暖干燥的夏季以坐果。极度长寿——可结果数百年。对宠物无毒。",
+    "typeName": "油橄榄",
+    "description": "也称：木犀榄、木樨榄。木犀科常绿乔木，原产于地中海地区，果实可供榨油或腌制。",
+    "commonExamples": "Olea europaea (油橄榄)",
+    "careTips": "成树耐旱，每次浇透后应间隔一段时间，浇水过多是最常见的错误。全日照必需（每天8小时以上）。春季轻施平衡肥或氮肥。适合贫瘠、多石、排水良好的土壤；重黏土会导致根腐。每年晚冬修剪以保持树心开放并促进通风。需要冬季低温积累（因品种而异200-700小时）和温暖干燥的夏季以坐果。寿命很长，可结果数百年。对宠物无毒。",
     "origin": "地中海地区"
   },
   {
     "id": "orange",
     "typeName": "甜橙树",
-    "description": "常绿柑橘树，产甜美多汁的果实——世界产量最大的柑橘。芳香的白花和深绿光亮叶片。",
+    "description": "常绿柑橘类果树，叶片深绿有光泽，白花芳香。果实称为甜橙或柳橙，甜美多汁。",
     "commonExamples": "Citrus × sinensis (甜橙), C. × sinensis 'Navel' (脐橙), C. × sinensis 'Valencia' (瓦伦西亚橙, 榨汁品种)",
     "careTips": "表层5厘米土壤干燥时深浇水；果实发育期需持续湿润。需全日照(6-8小时)。偏好酸性排水良好的土壤。每年施柑橘肥3-4次。少修剪——主要去除枯木和萌蘖。防严霜。脐橙适合鲜食；瓦伦西亚适合榨汁。对宠物有轻度毒性。",
     "origin": "中国南部"
@@ -5996,17 +5996,17 @@
   {
     "id": "passion-fruit",
     "typeName": "百香果",
-    "description": "西番莲科热带藤本，紫/黄酸甜果，异域风味。",
+    "description": "也称：鸡蛋果、紫果西番莲。西番莲科热带藤本，紫/黄酸甜果，异域风味。",
     "commonExamples": "Passiflora edulis (百香果)",
     "careTips": "生长季定期浇水保持土壤均匀湿润；冬季减少。全日照对开花和坐果必需（每天6-8小时）。生长季每4-6周施一次低氮高钾磷的肥料，以促进结果而非疯长藤蔓。提供坚固的棚架或篱笆供攀爬，藤蔓每季可生长6米以上。大多数品种需不同品种的异花授粉才能可靠坐果。果实成熟时会自行脱落或表皮起皱。对宠物无毒；未熟果实含微量氰苷类化合物。 休眠期修剪。去除枯死和病变木材。疏果以改善果实大小和通风。",
     "origin": "巴西"
   },
   {
     "id": "pawpaw",
-    "typeName": "番木瓜果",
-    "description": "番荔枝科北美原生乔木，果肉奶油状带热带风味。",
-    "commonExamples": "Asimina triloba (美国番木瓜)",
-    "careTips": "定期浇水保持土壤持续湿润——泡泡树是天然生长在溪流旁的林下树种，不耐干旱。幼树需半阴环境，成熟后需全日照以结果。春季施平衡有机肥；避免高氮合成肥料。需要不同遗传个体（非同一棵树的不同枝条）进行异花授粉；至少种植两棵无亲缘关系的实生苗。花由苍蝇和甲虫授粉而非蜜蜂——有些种植者在花朵附近悬挂腐肉以吸引传粉昆虫。果实极易碰伤，采后仅可保存2-5天。对宠物无毒。 休眠期修剪。去除枯死和病变木材。疏果以改善果实大小和通风。",
+    "typeName": "巴婆果",
+    "description": "也称：泡泡果、巴婆树。原产于北美的番荔枝科落叶乔木，果肉细腻，带有热带水果的香气。",
+    "commonExamples": "Asimina triloba (巴婆果)",
+    "careTips": "定期浇水保持土壤持续湿润，泡泡树是天然生长在溪流旁的林下树种，不耐干旱。幼树需半阴环境，成熟后需全日照以结果。春季施平衡有机肥；避免高氮合成肥料。需要不同遗传个体（非同一棵树的不同枝条）进行异花授粉；至少种植两棵无亲缘关系的实生苗。花由苍蝇和甲虫授粉而非蜜蜂，有些种植者在花朵附近悬挂腐肉以吸引传粉昆虫。果实极易碰伤，采后仅可保存2-5天。对宠物无毒。 休眠期修剪。去除枯死和病变木材。疏果以改善果实大小和通风。",
     "origin": "北美洲东部"
   },
   {
@@ -6068,8 +6068,8 @@
   {
     "id": "pomelo",
     "typeName": "柚子",
-    "description": "也称：沙田柚。 芸香科中的大型柑橘果实，最大的柑橘果实，在中国和东南亚受欢迎。",
-    "commonExamples": "Citrus maxima (柚子, 柚子, 沙田柚), 'Chandler', 'Reinking'",
+    "description": "芸香科中的大型柑橘果实，最大的柑橘果实，在中国和东南亚受欢迎。",
+    "commonExamples": "Citrus maxima (柚子, 沙田柚), 'Chandler', 'Reinking'",
     "careTips": "在生长季节定期深浇。排水良好的土壤至关重要。全日照至关重要。春至秋每月用柑橘肥料施肥。修剪以保持大小。自花授粉。当完全黄色且芳香时收获。最大的柑橘果实。需要温暖气候 - 保护免受霜冻。在中国和东南亚受欢迎。 常绿；冬季生长放缓时减少浇水。",
     "origin": "东南亚"
   },
@@ -6132,7 +6132,7 @@
   {
     "id": "almond",
     "typeName": "扁桃树",
-    "description": "蔷薇科落叶树，在毛茸茸的核果内产可食用坚果，与桃树近缘。春季开美丽的粉白色花。",
+    "description": "也称：巴旦木。蔷薇科落叶树，在毛茸茸的核果内产可食用坚果，与桃树近缘。春季开美丽的粉白色花。",
     "commonExamples": "Prunus amygdalus (syn. P. dulcis) (甜扁桃), P. amygdalus var. amara (苦扁桃)",
     "careTips": "生长季每1-2周深浇一次；冬季减少浇水但勿完全干燥。需全日照。偏好排水良好的沙壤土。早春施氮肥。采收后修剪。需300-600小时低温。多数品种需异花授粉。花期早，晚霜可毁花。对宠物有轻度毒性。",
     "origin": "中亚及西南亚"
@@ -6164,7 +6164,7 @@
   {
     "id": "macadamia",
     "typeName": "澳洲坚果",
-    "description": "山龙眼科亚热带常绿树，原产澳大利亚，产极硬壳内的优质黄油风味坚果。",
+    "description": "也称：夏威夷果。山龙眼科亚热带常绿树，原产澳大利亚，产极硬壳内的优质黄油风味坚果。",
     "commonExamples": "Macadamia integrifolia (光壳澳洲坚果), M. tetraphylla (粗壳澳洲坚果)",
     "careTips": "定期浇水——需持续湿润，尤其在坚果发育期。需全日照。酸性排水良好的土壤必需。每年施肥3-4次。防强风(浅根系)。7-10年达到盛产期。对狗高度毒性——即使一两颗也可能导致虚弱、震颤和体温过高。对宠物有毒。 休眠期修剪。去除枯死、病变或交叉枝条。保持开放树冠以利通风。",
     "origin": "澳大利亚"
@@ -6204,8 +6204,8 @@
   {
     "id": "basil",
     "typeName": "罗勒",
-    "description": "也称：甜罗勒, 热那亚罗勒。 唇形科中的一年生烹饪香草，具有芳香叶片，在地中海和亚洲烹饪中必不可少。",
-    "commonExamples": "Ocimum basilicum (甜罗勒, 热那亚罗勒), O. basilicum 'Purple', O. tenuiflorum (圣罗勒, 图尔西), 泰国罗勒",
+    "description": "唇形科中的一年生烹饪香草，具有芳香叶片，在地中海和亚洲烹饪中必不可少。",
+    "commonExamples": "Ocimum basilicum (甜罗勒, 热那亚罗勒, 九层塔), O. basilicum 'Purple', O. tenuiflorum (圣罗勒, 图尔西), 泰国罗勒",
     "careTips": "保持土壤均匀湿润（每周2-3次）。在基部浇水以避免弄湿叶片。排水良好的土壤至关重要。偏好全日照（每天6-8小时）。每3-4周用平衡肥料施肥。立即掐花以延长叶片生产。定期收获，通过掐尖促进灌木状生长。对寒冷非常敏感 - 在最后一次霜冻后种植。一年生 - 每个季节重新种植。",
     "origin": "热带亚洲"
   },
@@ -6236,8 +6236,8 @@
   {
     "id": "catnip",
     "typeName": "猫薄荷",
-    "description": "唇形科多年生草本，灰绿色叶片。吸引猫咪；叶片可泡茶或作人类镇静香草。",
-    "commonExamples": "Nepeta cataria (猫薄荷)",
+    "description": "唇形科多年生草本，灰绿色叶片有香气，能吸引许多猫。植物志中称为荆芥，与常作药材的裂叶荆芥是不同的植物。",
+    "commonExamples": "Nepeta cataria (猫薄荷, 荆芥)",
     "careTips": "适度浇水，两次浇水间让土壤干透——猫薄荷耐旱，不喜积水。全日照至半阴（每天4-6小时）。少量施肥或不施肥；肥沃土壤和重肥会降低精油浓度，减弱其效力。第一轮花后剪去三分之一以促进二次开花。注意猫会在植株上打滚、啃咬和压坏——若为采收种植可考虑加防护罩。通过匍匐茎和自播双重方式扩散；可盆栽控制或频繁采收。对宠物轻微有毒，猫大量食用可能呕吐；荆芥内酯带来的兴奋本身无害。",
     "origin": "欧洲及亚洲"
   },
@@ -6292,8 +6292,8 @@
   {
     "id": "cumin",
     "typeName": "孜然",
-    "description": "伞形科一年生草本，栽培其小而芳香的种子——世界上仅次于黑胡椒的第二大流行香料。印度、墨西哥和中东菜肴必需品。",
-    "commonExamples": "Cuminum cyminum (孜然, 小茴香)",
+    "description": "伞形科一年生草本，芳香的果实常作香料，广泛用于印度、墨西哥和中东菜肴。",
+    "commonExamples": "Cuminum cyminum (孜然芹, 孜然)",
     "careTips": "适度浇水——萌芽和早期生长保持土壤均匀湿润，之后减少。需全日照；需3-4个月无霜的长热生长季。排水良好的沙壤土。末次霜后直播——不耐移栽。植株变褐时整株收获倒挂干燥。种子使用前干焙风味更浓。对宠物无毒。 定期采收以促进丰密生长。摘除花蕾以延长叶片产出。",
     "origin": "中东"
   },
@@ -6324,15 +6324,15 @@
   {
     "id": "fennel-herb",
     "typeName": "香草茴香",
-    "description": "高大羽状草本，具有茴香般的风味，广泛用于地中海烹饪，可食用部分包括叶片、种子、花粉，佛罗伦萨品种还有脆嫩的鳞茎。",
-    "commonExamples": "Foeniculum vulgare (甜茴香, 普通茴香), F. vulgare var. azoricum (佛罗伦萨茴香), F. vulgare 'Purpureum' (古铜茴香)",
-    "careTips": "保持土壤均匀湿润；炒热天气定期浇水。需要全日照—每天至少6小时。中等湿度即可。深层、排水良好、肥沃的土壤。种植时施堆肥；中季追施平衡肥。不要与莳萝种在一起—两者会交叉授粉产生风味不佳的种子。在佛罗伦萨茴香的鳞茎周围培土以软化。能吸引凤蝶幼虫。大量摄入对宠物有轻度毒性。 定期采收以促进丰密生长。摘除花蕾以延长叶片产出。",
+    "description": "也称：小茴香。伞形科草本植物，植株高大，叶片细如羽毛。嫩叶、种子和花粉带有独特的香气，常用于地中海料理。",
+    "commonExamples": "Foeniculum vulgare (甜茴香、普通茴香), F. vulgare 'Purpureum' (古铜茴香)",
+    "careTips": "保持土壤均匀湿润；炎热天气定期浇水。需要全日照，每天至少6小时。中等湿度即可。深层、排水良好、肥沃的土壤。种植时施堆肥；中季追施平衡肥。能吸引凤蝶幼虫。大量摄入对宠物有轻度毒性。定期采收以促进丰密生长。摘除花蕾以延长叶片产出。",
     "origin": "地中海地区"
   },
   {
     "id": "ginger",
     "typeName": "姜",
-    "description": "姜科中的根茎香草，在中国烹饪中必不可少的香料，可以从商店购买的根茎种植。",
+    "description": "也称：生姜。姜科中的根茎香草，在中国烹饪中必不可少的香料，可以从商店购买的根茎种植。",
     "commonExamples": "Zingiber officinale (姜), 普通姜, 嫩姜",
     "careTips": "保持土壤均匀湿润但不积水。偏好排水良好、肥沃的土壤。偏好部分遮荫 - 避免直射热阳光。每月用平衡肥料施肥。种植根茎片，芽眼向上。当叶片枯萎时收获（8-10个月）。可以在容器中种植。在中国烹饪中必不可少的香料。根茎可以部分收获。 冬季生长放缓时减少浇水。 定期采收以促进丰密生长。摘除花蕾以延长叶片产出。",
     "origin": "东南亚"
@@ -6372,7 +6372,7 @@
   {
     "id": "lemon-balm",
     "typeName": "柠檬香蜂草",
-    "description": "唇形科多年生草本，柠檬香叶。用于茶、沙拉和甜点。易蔓延；可能入侵。招蜂。",
+    "description": "也称：香蜂花。唇形科多年生草本，柠檬香叶。用于茶、沙拉和甜点。易蔓延；可能入侵。招蜂。",
     "commonExamples": "Melissa officinalis (柠檬香蜂草)",
     "careTips": "定期浇水保持土壤均匀湿润，但成株后的柠檬香蜂草对偶尔干旱相当宽容。全日照至半阴（每天4-6小时）；炎热气候下午后适当遮阴可防止叶片灼伤。少量施肥——每季施1-2次堆肥或稀释平衡肥即可。警告：柠檬香蜂草通过匍匐茎和自播双重方式极度扩张蔓延；请盆栽种植或使用根系隔离带以防其侵占花园。频繁采收，将茎秆剪至叶节处以保持丛生形态并延迟开花。仲夏将整株剪去一半以促进更新生长。对宠物无毒。 定期采收以促进丰密生长。摘除花蕾以延长叶片产出。",
     "origin": "南欧及中亚"
@@ -6388,8 +6388,8 @@
   {
     "id": "lemongrass",
     "typeName": "柠檬草",
-    "description": "也称：西印度柠檬草。 禾本科中的多年生草，具有柠檬味，在亚洲烹饪中受欢迎，可以在容器中种植。",
-    "commonExamples": "Cymbopogon citratus (柠檬草, 西印度柠檬草), C. flexuosus (东印度柠檬草)",
+    "description": "禾本科中的多年生草，具有柠檬味，在亚洲烹饪中受欢迎，可以在容器中种植。",
+    "commonExamples": "Cymbopogon citratus (香茅, 柠檬草, 西印度柠檬草), C. flexuosus (东印度柠檬草)",
     "careTips": "保持土壤均匀湿润（每周2-3次）。偏好排水良好、肥沃的土壤。偏好全日照。每月用富氮肥料施肥。在基部收获外部茎。每2-3年分株。在温暖气候中多年生 - 在寒冷中作为一年生处理。可以在容器中种植。柠檬味。在亚洲烹饪中受欢迎。 定期采收以促进丰密生长。摘除花蕾以延长叶片产出。对宠物轻微有毒，可能引起肠胃不适。",
     "origin": "热带亚洲"
   },
@@ -6436,7 +6436,7 @@
   {
     "id": "parsley",
     "typeName": "欧芹",
-    "description": "也称：卷叶欧芹。 伞形科中的二年生香草，最常用作一年生，卷叶和扁叶品种。",
+    "description": "也称：荷兰芹、洋芫荽。伞形科中的二年生香草，最常用作一年生，卷叶和扁叶品种。",
     "commonExamples": "Petroselinum crispum (卷叶欧芹), P. crispum var. neapolitanum (扁叶欧芹, 意大利欧芹)",
     "careTips": "保持土壤均匀湿润（每周2-3次）。偏好排水良好的土壤。全日照至部分遮荫。每3-4周用平衡肥料施肥。定期收获外部叶片以促进新生长。二年生但通常作为一年生种植。扁叶具有更强的风味。可以在室内种植。非常常见的烹饪香草。大量食用对宠物有轻微毒性。 定期采收以促进丰密生长。摘除花蕾以延长叶片产出。",
     "origin": "地中海沿岸地区"
@@ -6459,9 +6459,9 @@
   },
   {
     "id": "sage",
-    "typeName": "鼠尾草属",
-    "description": "也称：普通鼠尾草, 花园鼠尾草。 唇形科中的多年生香草，具有灰绿色叶片，建立后耐旱。",
-    "commonExamples": "Salvia officinalis (普通鼠尾草, 花园鼠尾草), 'Berggarten', 'Purple', 'Tricolor'",
+    "typeName": "欧鼠尾草",
+    "description": "也称：药用鼠尾草、普通鼠尾草。唇形科多年生香草，灰绿色叶片带有浓郁香气，常用作调味料。植株扎根后耐旱。",
+    "commonExamples": "Salvia officinalis (欧鼠尾草, 药用鼠尾草), 'Berggarten', 'Purple', 'Tricolor'",
     "careTips": "当土壤干燥时浇水（建立后每1-2周一次）。排水良好的土壤至关重要。建立后耐旱。偏好全日照。春季少量施肥。定期收获叶片。修剪以保持形状。多年生 - 在非常寒冷的气候中可能需要保护。强烈的风味 - 在烹饪中少量使用。 冬季生长放缓时减少浇水。",
     "origin": "地中海地区"
   },
@@ -6500,7 +6500,7 @@
   {
     "id": "stevia",
     "typeName": "甜菊",
-    "description": "菊科嫩多年生草本。叶片极甜—作天然糖替代。原产巴拉圭；需温暖无霜气候。",
+    "description": "也称：甜叶菊。原产巴拉圭的菊科多年生草本植物，叶片味甜，可用作天然甜味剂，适合温暖无霜的环境。",
     "commonExamples": "Stevia rebaudiana (甜菊)",
     "careTips": "定期浇水保持土壤持续湿润但排水良好——甜叶菊不耐旱，也不喜积水。全日照至半阴（每天6小时以上）。生长季每2-3周施一次半浓度平衡肥；避免高氮配方，会稀释甜味。定期摘心以促进丛生和增加叶片产量。在开花前采收叶片甜度最高；一旦开花，叶片甜度降低甚至可能变苦。半耐寒多年生，仅耐至约4°C；寒冷气候作一年生栽培或冬季移入室内越冬。叶片可干燥研磨成粉用作天然甜味剂。对宠物无毒。",
     "origin": "南美洲（巴拉圭）"
@@ -6644,7 +6644,7 @@
   {
     "id": "clover-red",
     "typeName": "红车轴草",
-    "description": "豆科多年生植物。牧草和覆盖作物。具固氮能力，粉色花朵。短寿多年生（2-3年）。",
+    "description": "也称：红三叶草。豆科多年生植物。牧草和覆盖作物。具固氮能力，粉色花朵。短寿多年生（2-3年）。",
     "commonExamples": "Trifolium pratense",
     "careTips": "全日照至半阴。排水良好的土壤。播前拌根瘤菌。初花期收割干草品质最佳。改良土壤肥力的优良覆盖作物。与禾本科牧草混播效果好。 仅需少量修剪。去除受损或病变的植物材料。",
     "origin": "欧洲"
@@ -6652,7 +6652,7 @@
   {
     "id": "clover-white",
     "typeName": "白三叶草",
-    "description": "低矮生长的多年生豆科植物，常用作地被植物和饲料作物。能固定土壤中的氮。白色花球吸引传粉者。",
+    "description": "也称：白车轴草。低矮生长的多年生豆科植物，常用作地被植物和饲料作物。能固定土壤中的氮。白色花球吸引传粉者。",
     "commonExamples": "Trifolium repens（白三叶草，荷兰三叶草），'Ladino'（巨型白三叶草）",
     "careTips": "偶尔浇水——成活后相当耐旱。全日照到半荫。适应大多数土壤。耐修剪和踩踏。常用作草坪替代或伴生植物。无毒。 仅需少量修剪。去除受损或病变的植物材料。",
     "origin": "欧洲"
@@ -6684,8 +6684,8 @@
   {
     "id": "cowpea",
     "typeName": "豇豆",
-    "description": "也称：豇豆、眉豆。豆科一年生植物。耐旱耐热。有黑眼豆等多种类型。用于干豆和饲料。",
-    "commonExamples": "Vigna unguiculata (豇豆)",
+    "description": "豆科一年生植物。耐旱耐热。有黑眼豆等多种类型。用于干豆和饲料。",
+    "commonExamples": "Vigna unguiculata (豇豆, 黑眼豆)",
     "careTips": "全日照。排水良好的土壤。暖季作物。荚果变褐、种子摇响时收获干豆。有蔓生和丛生品种。极耐热。 仅需少量修剪。去除受损或病变的植物材料。",
     "origin": "非洲"
   },
@@ -6732,17 +6732,17 @@
   {
     "id": "lentil",
     "typeName": "小扁豆",
-    "description": "豆科一年生植物。扁豆形小粒种子，有红、绿、棕色品种。高蛋白豆类。喜凉；耐旱。",
-    "commonExamples": "Lens culinaris (扁豆)",
+    "description": "也称：兵豆。豆科一年生作物，种子小而扁圆，有红、绿、棕等颜色，富含蛋白质。喜凉爽，耐干旱。",
+    "commonExamples": "Lens culinaris (小扁豆)",
     "careTips": "全日照。排水良好的土壤。冷季作物。荚果干燥、种子摇响时收获。低矮生长，可能需要支撑防倒伏。与禾谷类轮作。 仅需少量修剪。去除受损或病变的植物材料。",
     "origin": "中东（新月沃地）"
   },
   {
     "id": "millet",
-    "typeName": "小米",
-    "description": "禾本科一年生草本。黍（粟）等多种谷子。无麸质粮食，耐旱。生长期短（60-90天）。",
-    "commonExamples": "Panicum miliaceum (小米)",
-    "careTips": "全日照。排水良好的土壤。暖季作物。穗头干燥时收获。鸟类喜食——需及时收获。生长期短适合补种或二作。 仅需少量修剪。去除受损或病变的植物材料。",
+    "typeName": "稷",
+    "description": "也称：黍、糜子。禾本科一年生暖季粮食作物，耐旱，生长期较短，通常为60至90天。",
+    "commonExamples": "Panicum miliaceum (稷, 黍)",
+    "careTips": "全日照。排水良好的土壤。暖季作物。穗头干燥时收获。鸟类喜食，需及时收获。生长期短适合补种或二作。 仅需少量修剪。去除受损或病变的植物材料。",
     "origin": "东亚"
   },
   {
@@ -6788,7 +6788,7 @@
   {
     "id": "peanut",
     "typeName": "花生",
-    "description": "也称：花生、落花生。豆科一年生植物。果实在地下发育（地下结果性）。有弗吉尼亚、西班牙等类型。暖季作物，需砂质土壤。",
+    "description": "也称：落花生。豆科一年生植物。果实在地下发育（地下结果性）。有弗吉尼亚、西班牙等类型。暖季作物，需砂质土壤。",
     "commonExamples": "Arachis hypogaea (花生)",
     "careTips": "全日照。轻质砂壤、排水良好的土壤。暖季作物。植株变黄时起挖，霜前收获。翻出后田间晾干数天。注意黄曲霉防控。 仅需少量修剪。去除受损或病变的植物材料。",
     "origin": "南美洲"
@@ -6868,7 +6868,7 @@
   {
     "id": "soybean-field",
     "typeName": "大豆(大田)",
-    "description": "豆科一年生植物。重要的蛋白质和油料作物。可做毛豆（鲜食）、豆腐、豆油和饲料。具固氮能力。",
+    "description": "也称：黄豆。豆科一年生植物。重要的蛋白质和油料作物。可做毛豆（鲜食）、豆腐、豆油和饲料。具固氮能力。",
     "commonExamples": "Glycine max (大豆)",
     "careTips": "全日照。排水良好的土壤。暖季作物。荚果干燥、豆粒摇响时收获。播前接种根瘤菌以增强固氮。轮作有助防病。 仅需少量修剪。去除受损或病变的植物材料。",
     "origin": "东亚"
@@ -6900,7 +6900,7 @@
   {
     "id": "sweet-potato-field",
     "typeName": "甘薯",
-    "description": "旋花科多年生蔓藤，作一年生栽培。含淀粉的块根，非马铃薯。有橙、白、紫色肉质品种。暖季作物。",
+    "description": "旋花科多年生藤本作物，通常作一年生栽培。喜温暖，块根富含淀粉，薯肉有橙、白、紫等颜色。",
     "commonExamples": "Ipomoea batatas (甘薯)",
     "careTips": "全日照。轻质砂壤土。暖季作物。用薯苗扦插。霜前根茎达到大小时收获。固化处理（高温高湿储存数天）提高甜度和储存性。 仅需少量修剪。去除受损或病变的植物材料。",
     "origin": "热带美洲"
@@ -7035,9 +7035,9 @@
   },
   {
     "id": "cress-garden",
-    "typeName": "庭院水芹",
-    "description": "辛辣、生长快速的芽菜。5-7天采收。可在湿纸巾上种植。",
-    "commonExamples": "Lepidium sativum",
+    "typeName": "家独行菜",
+    "description": "生长迅速的十字花科芽菜，带有辛辣味。可在湿纸巾上培育。",
+    "commonExamples": "Lepidium sativum (家独行菜)",
     "careTips": "每天喷水或冲洗1-2次。明亮散射光。真叶初现时采收（约7-14天）。无需施肥。 当子叶或第一片真叶出现时从土壤表面剪切采收。",
     "origin": "西南亚"
   },
@@ -7212,7 +7212,7 @@
   {
     "id": "amaryllis",
     "typeName": "朱顶红",
-    "description": "也称：Hippeastrum。 石蒜科中的大花球根，流行的室内冬季强制开花，通过适当护理可以再次开花。",
+    "description": "石蒜科中的大花球根，流行的室内冬季强制开花，通过适当护理可以再次开花。",
     "commonExamples": "Hippeastrum (朱顶红), 各种颜色和栽培品种, 单瓣和重瓣品种",
     "careTips": "在活跃生长和开花期间保持土壤湿润。在开花后随着叶片枯萎减少浇水。对于强制开花：在秋季种植，放在凉爽黑暗的地方直到芽出现，然后移到明亮光线。对于室外：在温暖气候中在春季种植。明亮间接光至直射光。在活跃生长期间每月施肥。通过适当的休眠护理可以再次开花。大而艳丽的花朵。非常适合节日展示。 对宠物有毒。 花后摘除残花，但保留叶片直到自然变黄以为球根提供养分。",
     "origin": "南美洲（杂交种）"
@@ -7244,16 +7244,16 @@
   {
     "id": "calla-lily",
     "typeName": "马蹄莲",
-    "description": "也称：Calla。 块茎型红掌；白色、粉色或深色园艺品种的优雅佛焰苞。可作室内盆栽或庭园球根；花后休眠。",
-    "commonExamples": "Zantedeschia spp. (Calla, Arum lily)",
+    "description": "天南星科马蹄莲属植物，佛焰苞有白色、粉色和深色等多种颜色。可作室内盆栽，也可种在庭园中。部分种类花后休眠。",
+    "commonExamples": "Zantedeschia spp. (马蹄莲)",
     "careTips": "生长和开花期保持土壤均匀湿润。叶黄后减少浇水；允许休眠。室内明亮散射光；室外全日照至半阴。排水良好土壤。生长期每月施肥。摄入对人和宠物有毒；刺激口腔和咽喉。 对宠物有毒。 花后摘除残花，但保留叶片直到自然变黄以为球根提供养分。 从基部去除残花茎。休眠期开始后修剪黄叶。",
     "origin": "非洲南部"
   },
   {
     "id": "camassia",
     "typeName": "卡马斯百合",
-    "description": "也称：卡马斯、野风信子。北美原生球根植物，晚春开出高耸的星形蓝色、紫色或白色花穗—历史上是原住民的重要食物来源。",
-    "commonExamples": "Camassia quamash (普通卡马斯, 小卡马斯), C. leichtlinii (大卡马斯), C. leichtlinii 'Alba' (白色卡马斯)",
+    "description": "北美原生球根植物，晚春开出高耸的星形蓝色、紫色或白色花穗。历史上是原住民的重要食物来源。",
+    "commonExamples": "Camassia quamash (北美野风信子, 普通卡马斯, 小卡马斯), C. leichtlinii (大卡马斯), C. leichtlinii 'Alba' (白色卡马斯)",
     "careTips": "春季生长和花期定期浇水；夏季叶片枯萎后停止浇水（夏季休眠）。全日照至半阴。中等湿度即可。偏好湿润、保水的粘土或壤土，夏季变干—非常适合季节性湿草地。几乎不需施肥；秋季覆盖堆肥。秋季种植球根，深度10-15厘米。在草地和草甸中自然归化效果美丽。让叶片自然枯萎。对宠物无毒。 花后摘除残花，但保留叶片直到自然变黄以为球根提供养分。",
     "origin": "北美洲西部"
   },
@@ -7300,8 +7300,8 @@
   {
     "id": "daffodils",
     "typeName": "水仙",
-    "description": "也称：Narcissus。 石蒜科中春季开花的球根多年生植物，秋季种植，易于自然化且抗鹿。",
-    "commonExamples": "Narcissus (水仙, 长寿花), N. pseudonarcissus (野生水仙), 喇叭, 大杯, 小杯, 重瓣, 和迷你品种",
+    "description": "石蒜科中春季开花的球根多年生植物，秋季种植，易于自然化且抗鹿。",
+    "commonExamples": "Narcissus jonquilla (长寿花), N. pseudonarcissus (黄水仙), 喇叭型、大杯型、小杯型、重瓣和迷你品种",
     "careTips": "生长和开花期保持土壤湿润（春季）。叶片枯萎后允许干燥。秋季种植球根（地面冻结前6-8周），尖端向上，深10-15厘米。全日照至部分遮阴。当新芽出现和开花后用球根肥料施肥。允许叶片自然枯萎 - 直到变黄才剪。易于自然化并随时间繁殖。抗鹿和啮齿动物。非常适合在草坪和花园中自然化。 球根开花后休眠；叶片枯萎时减少浇水。 对宠物有毒。 花后摘除残花，但保留叶片直到自然变黄以为球根提供养分。",
     "origin": "欧洲和北非"
   },
@@ -7315,9 +7315,9 @@
   },
   {
     "id": "freesia",
-    "typeName": "小苍兰",
-    "description": "芳香春季球茎。秋季（温和区）或春季种。管状花多色。不耐寒—严寒区需挖起。",
-    "commonExamples": "Freesia × hybrida",
+    "typeName": "香雪兰",
+    "description": "也称：小苍兰。花朵呈漏斗状，颜色丰富，带有香气。温和地区可在秋季栽种，寒冷地区宜春种，严寒时需挖起球茎保存。",
+    "commonExamples": "Freesia × hybrida (香雪兰)",
     "careTips": "全日照。排水良好土壤。种球深约5厘米。生长期保持湿润。叶黄后减少浇水。严寒区挖起储存。 花后摘除残花，但保留叶片直到自然变黄以为球根提供养分。",
     "origin": "南非"
   },
@@ -7332,7 +7332,7 @@
   {
     "id": "gladiolus",
     "typeName": "剑兰",
-    "description": "也称：花园剑兰。 鸢尾科中的夏季开花球根，具有高大的彩色花穗，非常适合切花。",
+    "description": "也称：唐菖蒲、菖兰、花园剑兰。鸢尾科中的夏季开花球根，具有高大的彩色花穗，非常适合切花。",
     "commonExamples": "Gladiolus × hortulanus (花园剑兰), 各种颜色和尺寸, 矮生和标准品种",
     "careTips": "在生长和开花期间保持土壤均匀湿润（夏季）。在最后一次霜冻后的春季种植球茎。全日照至关重要（每天6-8小时）。当芽出现时和开花期间施肥。支撑高品种。在寒冷气候中在秋季挖起球茎并在冬季储存。在挖起前让叶片枯萎。非常适合切花。连续种植以获得持续开花。 球根开花后休眠；叶片枯萎时减少浇水。 对宠物轻微有毒，可能引起肠胃不适。 花后摘除残花，但保留叶片直到自然变黄以为球根提供养分。",
     "origin": "南非（杂交种）"
@@ -7356,7 +7356,7 @@
   {
     "id": "lilies",
     "typeName": "百合",
-    "description": "也称：Lilium。 百合科中球根多年生开花植物，具有艳丽的喇叭形或反卷花朵，许多具有香味。",
+    "description": "百合科中球根多年生开花植物，具有艳丽的喇叭形或反卷花朵，许多具有香味。",
     "commonExamples": "Lilium (百合, 复活节百合, 东方百合, 亚洲百合), L. longiflorum (复活节百合), L. orientalis (东方百合), L. asiaticum (亚洲百合), L. candidum (白百合)",
     "careTips": "生长和开花期保持土壤均匀湿润（春夏）。开花后允许略微干燥。排水良好的土壤必不可少 - 避免积水条件。根据种类全日照至部分遮阴。当新芽出现和开花后用球根肥料施肥。秋季或早春种植球根。覆盖以保持根部凉爽。去除残花但保留叶片直到变黄。每3-4年分株球根。许多具有香味。研究特定类型以获取确切要求。 球根开花后休眠；叶片枯萎时减少浇水。 对宠物有毒。 花后摘除残花，但保留叶片直到自然变黄以为球根提供养分。",
     "origin": "北半球（亚洲、欧洲、北美洲）"
@@ -7372,8 +7372,8 @@
   {
     "id": "lily-calla-mini",
     "typeName": "迷你马蹄莲",
-    "description": "也称：小马蹄莲。 紧凑型白掌，小佛焰苞。粉、黄、橙等色。对宠物有毒。",
-    "commonExamples": "Zantedeschia minor (小马蹄莲)",
+    "description": "也称：小马蹄莲。株型紧凑的马蹄莲，佛焰苞较小，有粉、黄、橙等多种花色。对宠物有毒。",
+    "commonExamples": "Zantedeschia rehmannii (粉红马蹄莲)",
     "careTips": "当表层土壤干燥时浇水。光照因品种而异。生长季施肥。人类和宠物摄入后有毒；引起口腔和咽喉刺激。 对宠物有毒。 花后摘除残花，但保留叶片直到自然变黄以为球根提供养分。",
     "origin": "南非"
   },
@@ -7403,16 +7403,16 @@
   },
   {
     "id": "ranunculus",
-    "typeName": "毛茛",
-    "description": "春季块茎，层叠玫瑰形花。种前浸块茎。秋（温和）或春种。花后休眠。",
-    "commonExamples": "Ranunculus asiaticus (波斯毛茛)",
+    "typeName": "毛茛属（球根类）",
+    "description": "这里指春季开花的球根毛茛，花瓣层叠，形似玫瑰。温暖地区可秋植，寒冷地区宜春植，花后逐渐休眠。",
+    "commonExamples": "Ranunculus asiaticus (花毛茛)",
     "careTips": "全日照。排水良好土壤。种前浸块茎4小时。生长期保持湿润。叶黄后减少。严寒区挖起。对宠物有毒。 花后摘除残花，但保留叶片直到自然变黄以为球根提供养分。",
     "origin": "地中海东部"
   },
   {
     "id": "ranunculus-garden",
     "typeName": "花毛茛",
-    "description": "球根多年生植物，花朵精致，层层叠叠的薄如纸的花瓣呈温暖的黄、橙、红、粉和白色；春季花束的热门选择。",
+    "description": "也称：芹叶牡丹。球根多年生植物，花朵精致，层层叠叠的薄如纸的花瓣呈温暖的黄、橙、红、粉和白色；春季花束的热门选择。",
     "commonExamples": "Ranunculus asiaticus (花毛茛), R. asiaticus 'Tecolote'系列, R. asiaticus 'Amandine'系列, R. asiaticus 'Butterfly'系列",
     "careTips": "干燥块茎种植前浸泡3-4小时(爪朝下)。生长期定期浇水保持土壤均匀湿润但不积水。充足阳光；炎热地区适当遮阴；偏好凉爽春季温度(10-20°C)以获得最佳花朵。排水良好的土壤至关重要——积水会导致块茎腐烂。生长期每两周施用平衡液肥。花后叶片黄化时停止浇水；寒冷地区(8区以下)起挖块茎干燥储存。对宠物有毒——所有部分含原白头翁素。 花后摘除残花，但保留叶片直到自然变黄以为球根提供养分。",
     "origin": "亚洲、欧洲"
@@ -7444,7 +7444,7 @@
   {
     "id": "tulips",
     "typeName": "郁金香",
-    "description": "也称：Tulipa。 百合科中春季开花的球根多年生植物，秋季种植春季开花，有许多品种。",
+    "description": "百合科中春季开花的球根多年生植物，秋季种植春季开花，有许多品种。",
     "commonExamples": "Tulipa (郁金香), T. gesneriana (花园郁金香), 单瓣早花, 重瓣早花, 胜利, 达尔文杂交, 鹦鹉, 和流苏品种",
     "careTips": "生长和开花期保持土壤湿润（春季）。叶片枯萎后允许干燥。秋季种植球根（地面冻结前6-8周），尖端向上，深15-20厘米。偏好全日照。当新芽出现和开花后用球根肥料施肥。允许叶片自然枯萎以滋养球根 - 直到变黄才剪。在温暖气候中许多品种被视为一年生。研究品种类型以获取确切要求和开花时间。 对宠物有毒。 花后摘除残花，但保留叶片直到自然变黄以为球根提供养分。",
     "origin": "中亚"
@@ -7516,8 +7516,8 @@
   {
     "id": "hornwort",
     "typeName": "金鱼藻",
-    "description": "别名：角苔、浣熊尾。快速生长的无根水生植物，可自由漂浮或固定，在吸收营养和控制藻类方面表现出色。",
-    "commonExamples": "Ceratophyllum demersum (金鱼藻), C. submersum (软角苔)",
+    "description": "快速生长的无根水生植物，可自由漂浮或固定，在吸收营养和控制藻类方面表现出色。",
+    "commonExamples": "Ceratophyllum demersum (金鱼藻, 浣熊尾), C. submersum (细金鱼藻)",
     "careTips": "中等光照为佳—过强或过弱光照会导致针叶脱落。可自由漂浮或用重物固定；没有真正的根系。pH 6.0-7.5。生长极快—理想条件下每周可达10厘米。定期修剪并清除脱落的针叶以保持水族缸整洁。出色的生物过滤器，吸收氨、硝酸盐和磷酸盐。对所有水族鱼类和无脊椎动物无毒且安全。",
     "origin": "全球各地"
   },
@@ -7539,9 +7539,9 @@
   },
   {
     "id": "java-fern",
-    "typeName": "水蕨",
-    "description": "最受欢迎的入门级水族箱植物之一，附着在石头和沉木上而非种在底砂中。",
-    "commonExamples": "Microsorum pteropus (水蕨), M. pteropus 'Windelov' (蕾丝叶), M. pteropus 'Narrow Leaf' (细叶), M. pteropus 'Trident' (三叉)",
+    "typeName": "有翅星蕨",
+    "description": "也称：铁皇冠、三叉叶星蕨。最受欢迎的入门级水族箱植物之一，附着在石头和沉木上而非种在底砂中。",
+    "commonExamples": "Microsorum pteropus (有翅星蕨, 铁皇冠), M. pteropus 'Windelov' (鹿角铁皇冠), M. pteropus 'Narrow Leaf' (细叶铁皇冠), M. pteropus 'Trident' (三叉铁皇冠)",
     "careTips": "低至中等光照—避免高强度光照导致褐斑。不要将根茎埋入底砂—用线或胶水固定在沉木或石头上。pH 5.5-7.5。无需CO2注入。通过叶尖小苗繁殖。生长非常缓慢。对所有鱼类、虾和蜗牛无毒且安全。 去除枯死或变黄的叶片。疏除过密植株以维持水质。",
     "origin": "东南亚"
   },
@@ -7556,8 +7556,8 @@
   {
     "id": "lotus",
     "typeName": "莲花",
-    "description": "也称：神圣莲花, 印度莲花。 莲科中的神圣水生植物，具有美丽的花朵和可食用根，在中国文化中重要。",
-    "commonExamples": "Nelumbo nucifera (莲花, 神圣莲花, 印度莲花), 各种颜色和尺寸",
+    "description": "也称：荷花、芙蕖、神圣莲花、印度莲花。莲科水生植物，花朵挺出水面，花苞古称菡萏。地下茎称为莲藕，与莲子一样可以食用。",
+    "commonExamples": "Nelumbo nucifera (莲花、荷花), 不同花色和株型的栽培品种",
     "careTips": "在浅水至深水（15-60厘米）中生长。永远不要让它干燥。全日照至关重要。用水生植物肥料片施肥。在春季种植块茎。美丽的花朵在水上开放。可食用根（莲藕）、种子和叶。可能具有入侵性 - 用屏障控制。在中国文化和佛教中重要。需要水花园或池塘。 水生；冬季养护因耐寒区而异。 去除枯死或变黄的叶片。疏除过密植株以维持水质。",
     "origin": "亚洲"
   },
@@ -7581,7 +7581,7 @@
     "id": "pickerelweed",
     "typeName": "梭鱼草",
     "description": "雨久花科中的挺水水生植物，具有蓝色花穗，非常适合池塘边缘。",
-    "commonExamples": "Pontederia cordata (梭鱼草, 梭鱼草)",
+    "commonExamples": "Pontederia cordata (梭鱼草)",
     "careTips": "在浅水（最多30厘米）或持续湿土中生长。永远不要让它干燥。全日照至部分遮荫。在生长季节每月用水生植物肥料施肥。通过根茎蔓延 - 可能需要控制。去除残花以防止自播。非常适合池塘边缘和水花园。吸引传粉者。提供野生动物栖息地。 水生；冬季养护因耐寒区而异。 去除枯死或变黄的叶片。疏除过密植株以维持水质。",
     "origin": "北美洲"
   },
@@ -7604,7 +7604,7 @@
   {
     "id": "water-hyacinth",
     "typeName": "凤眼莲",
-    "description": "浮水植物，紫花。强入侵性—部分地区禁种。遮阴和过滤。查当地法规。",
+    "description": "也称：水葫芦、凤眼蓝。漂浮水面的水生植物，花呈淡紫色，能遮阴并吸收水中的养分。入侵性强，部分地区禁止栽种，种植前请查阅当地法规。",
     "commonExamples": "Pontederia crassipes (syn. Eichhornia crassipes) (凤眼莲)",
     "careTips": "浮于静水。全日照。无需种植—撒于水面。清除多余以控制蔓延。美国多州禁种—种前查证。 去除枯死或变黄的叶片。疏除过密植株以维持水质。",
     "origin": "南美洲"
@@ -7619,9 +7619,9 @@
   },
   {
     "id": "water-lettuce",
-    "typeName": "水浮莲",
-    "description": "浮水莲座，形似生菜。蔓延快。温暖区可入侵。遮阴。查当地法规。",
-    "commonExamples": "Pistia stratiotes",
+    "typeName": "大薸",
+    "description": "也称：水白菜、水浮莲。漂浮水面的莲座状叶丛形似生菜，能为水面遮阴。繁殖迅速，在温暖地区可能蔓延成灾，种植前请查阅当地规定。",
+    "commonExamples": "Pistia stratiotes (大薸, 水白菜)",
     "careTips": "浮于静水。全日照。无需种植—撒于水面。控制蔓延；清除多余。部分地区禁种。热带—霜冻致死。对宠物有毒—请远离宠物。 去除枯死或变黄的叶片。疏除过密植株以维持水质。",
     "origin": "热带美洲"
   },
@@ -7636,7 +7636,7 @@
   {
     "id": "butterwort",
     "typeName": "捕虫堇",
-    "description": "也称：Pinguicula。 狸藻科中的食虫植物，具有粘性叶片，可以捕捉昆虫，包括温带和热带物种。",
+    "description": "狸藻科中的食虫植物，具有粘性叶片，可以捕捉昆虫，包括温带和热带物种。",
     "commonExamples": "Pinguicula (捕虫堇), P. vulgaris (普通捕虫堇), P. moranensis (墨西哥捕虫堇), 温带和热带物种",
     "careTips": "仅用蒸馏水或雨水保持持续湿润 - 永远不要用自来水。保持在水盘中（2.5-5厘米深）。偏好明亮间接光。偏好高湿度（60-70%+）。仅使用泥炭藓或专门的食虫植物土壤。不要施肥 - 它们从昆虫中获取营养。温带物种需要休眠；热带物种不需要。粘性叶片捕捉小昆虫。研究特定物种以获得确切要求。 去除枯死捕虫器和花茎（留种除外）。不要修剪活跃的捕虫器。",
     "origin": "墨西哥、欧洲及北美洲"
@@ -7651,9 +7651,9 @@
   },
   {
     "id": "cobra-lily",
-    "typeName": "眼镜蛇百合",
-    "description": "也称：加利福尼亚猪笼草, 达林顿草。 原产于加利福尼亚和俄勒冈州的独特食虫植物，属于猪笼草科，需要凉爽条件。",
-    "commonExamples": "Darlingtonia californica (眼镜蛇百合, 加利福尼亚猪笼草, 达林顿草)",
+    "typeName": "眼镜蛇瓶子草",
+    "description": "也称：眼镜蛇百合、达林顿草。瓶子草科食虫植物，捕虫叶顶部形似昂起的眼镜蛇。原产于美国加利福尼亚州和俄勒冈州，喜凉爽环境。",
+    "commonExamples": "Darlingtonia californica (眼镜蛇瓶子草, 眼镜蛇百合)",
     "careTips": "仅用蒸馏水或雨水保持持续湿润 - 永远不要用自来水。保持在水盘中（2.5-5厘米深）。偏好凉爽条件 - 避免高温。明亮间接光至直射光。偏好高湿度（60%+）。仅使用泥炭藓或专门的食虫植物土壤。不要施肥 - 它们从昆虫中获取营养。在冬季需要休眠期。独特的眼镜蛇状外观。在原生范围外非常难以种植。 去除枯死捕虫器和花茎（留种除外）。不要修剪活跃的捕虫器。",
     "origin": "加利福尼亚及俄勒冈"
   },
@@ -7675,24 +7675,24 @@
   },
   {
     "id": "pitcher-plant",
-    "typeName": "猪笼草属",
-    "description": "也称：北美猪笼草。 具有形成瓶状陷阱的改良叶片的食虫植物，包括温带和热带物种。",
-    "commonExamples": "Sarracenia (北美猪笼草), Nepenthes (热带猪笼草, 猴杯), Darlingtonia (眼镜蛇百合)",
+    "typeName": "瓶状捕虫植物",
+    "description": "这类食虫植物的叶片特化为瓶状捕虫器，包括温带和热带的多个属。不同种类对水分、光照和休眠的要求各不相同。",
+    "commonExamples": "Sarracenia (北美瓶子草), Nepenthes (猪笼草属), Darlingtonia (眼镜蛇瓶子草)",
     "careTips": "仅用蒸馏水或雨水保持持续湿润 - 永远不要用自来水。保持在水盘中（2.5-5厘米深）。明亮间接光至直射光取决于物种。偏好高湿度（60-70%+）。仅使用泥炭藓或专门的食虫植物土壤。不要施肥 - 它们从昆虫中获取营养。温带物种需要休眠；热带物种不需要。如果瓶子干燥，用水填充。研究特定物种以获得确切要求。 去除枯死捕虫器和花茎（留种除外）。不要修剪活跃的捕虫器。",
     "origin": "全球各地"
   },
   {
     "id": "sarracenia",
     "typeName": "瓶子草",
-    "description": "也称：喇叭瓶子草。 原产北美沼泽地区的瓶子草。直立或带盖的瓶状捕虫叶捕捉昆虫。需要冬季休眠。可在6-9区户外栽培。",
-    "commonExamples": "Sarracenia spp. (北美猬笼草)",
+    "description": "原产北美沼泽地区的瓶子草。直立或带盖的瓶状捕虫叶捕捉昆虫。需要冬季休眠。可在6-9区户外栽培。",
+    "commonExamples": "Sarracenia spp. (北美瓶子草, 喇叭瓶子草)",
     "careTips": "仅用蒸馏水或雨水保持持续湿润 - 永远不要用自来水。保持在水盘中（2.5-5厘米深）。明亮间接至全日照（4-6小时）。偏好高湿度（60%+）。仅使用泥炭藓或专门食虫植物土壤。不要施肥 - 从昆虫中获取营养。冬季需休眠（较低温度，减少浇水）。笼空时用水灌满。 去除枯死捕虫器和花茎（留种除外）。不要修剪活跃的捕虫器。",
     "origin": "北美洲东部"
   },
   {
     "id": "sundew",
     "typeName": "茅膏菜",
-    "description": "也称：Drosera。 茅膏菜科中的食虫植物，具有粘性、露珠状叶片，可以捕捉昆虫。",
+    "description": "茅膏菜科中的食虫植物，具有粘性、露珠状叶片，可以捕捉昆虫。",
     "commonExamples": "Drosera (茅膏菜), D. capensis (好望角茅膏菜), D. rotundifolia (圆叶茅膏菜), 温带和热带物种",
     "careTips": "仅用蒸馏水或雨水保持持续湿润 - 永远不要用自来水。保持在水盘中（2.5-5厘米深）。明亮间接光至直射光取决于物种。偏好高湿度（60%+）。仅使用泥炭藓或专门的食虫植物土壤。不要施肥 - 它们从昆虫中获取营养。温带物种需要休眠；热带物种不需要。露珠状外观表示健康植物。研究特定物种以获得确切要求。 去除枯死捕虫器和花茎（留种除外）。不要修剪活跃的捕虫器。",
     "origin": "全球各地"
@@ -7708,7 +7708,7 @@
   {
     "id": "air-plants",
     "typeName": "空气凤梨",
-    "description": "也称：Tillandsia。 凤梨科中无需土壤生长的附生植物，通过叶片吸收水分和养分。",
+    "description": "凤梨科中无需土壤生长的附生植物，通过叶片吸收水分和养分。",
     "commonExamples": "Tillandsia (空气凤梨), T. ionantha (天空植物), T. xerographica (空气凤梨之王), T. usneoides (西班牙苔藓)",
     "careTips": "每周在室温水中浸泡20-30分钟。浸泡之间每周喷雾2-3次。浸泡后抖掉多余水分 - 中心残留的水会导致腐烂。确保良好空气流通 - 绝不放在封闭容器中。偏好明亮间接光。偏好高湿度（50%+）。每月通过向浸泡水中添加肥料以四分之一浓度施肥。无需土壤生长 - 固定在木材、岩石上或展示在空气中。研究具体品种以获取确切要求。 去除枯叶或花后花茎。空气植物仅需少量修剪。",
     "origin": "美洲"
@@ -7748,8 +7748,8 @@
   {
     "id": "oncidium-orchid",
     "typeName": "文心兰",
-    "description": "附生蜜莱，花柒状。常黄色。包括湿澡交种品。",
-    "commonExamples": "Oncidium spp. (文心兰)",
+    "description": "也称：跳舞兰、舞女兰。多为附生兰，花梗常分枝，开出许多小花。常见的黄色花朵有宽大的唇瓣，形似舞动的裙摆。园艺栽培中也常见属间杂交品种。",
+    "commonExamples": "Oncidium spp. (文心兰、跳舞兰)",
     "careTips": "基质接近干燥时浇水（每周至每两周一次）。切勿让盆底积水。明亮的间接光，比蝴蝶兰需要更多光照。偏好高湿度（50-70%）。每月用四分之一浓度的兰花肥施肥。使用以树皮为主的兰花基质。保持良好通风。假鳞茎储水，两次浇水之间轻微起皱属正常现象。及时去除枯死或受损的叶片。开花后从基部剪除花梗。",
     "origin": "热带美洲"
   },
@@ -7771,42 +7771,42 @@
   },
   {
     "id": "spanish-moss",
-    "typeName": "西班牙苔藓",
-    "description": "空气植物（米米莱莱），垂坐丝带。无土基叶吸水。美东南树上生长。",
-    "commonExamples": "Tillandsia usneoides",
-    "careTips": "异置浸水或喷雾每周2-3次。浸水10-20分钟。洒干余水 - 不要水滥。明亮间接光。偏好高湿度（50%+）。无土挂于枝条、浮木上。通风。忍轻冻。禁用铜，对米米莱莱毒。 去除枯叶或花后花茎。空气植物仅需少量修剪。",
+    "typeName": "松萝凤梨",
+    "description": "也称：老人须、西班牙苔藓。凤梨科附生植物，细长的茎叶从树枝上成串垂下，通过叶片吸收水分，无需土壤。常见于美国东南部。",
+    "commonExamples": "Tillandsia usneoides (松萝凤梨, 老人须)",
+    "careTips": "每周喷雾或浸水2至3次，浸水时每次约10至20分钟。轻轻甩掉多余水分，避免积水。喜明亮散射光和较高的空气湿度（50%以上）。可直接悬挂在树枝或沉木上，保持通风。能耐轻霜。避免接触铜，铜对空气凤梨有毒。去除枯叶和花后残梗即可。",
     "origin": "美洲"
   },
   {
     "id": "tillandsia-xerographica",
     "typeName": "空气凤梨(霸王)",
-    "description": "大型雕塑空气植物，银色弯叶。干性型 - 比一般米米莱莱比较耐干。",
+    "description": "大型空气凤梨，银灰色的厚叶向外卷曲。原生环境较为干燥，比多数空气凤梨更耐旱。",
     "commonExamples": "Tillandsia xerographica",
-    "careTips": "异置喷雾每周2-3次；每月浸水1-2次所30-60分钟。洒干余水 - 中心水滥史赋。厚叶需水少。明亮间接光。偏好高湿度。无土展示。耐忽视。 去除枯叶或花后花茎。空气植物仅需少量修剪。",
+    "careTips": "每周喷雾2至3次，每月可浸水1至2次，每次30至60分钟。取出后轻轻甩去多余的水，保持通风，避免叶心积水腐烂。喜欢明亮的散射光和较高的空气湿度。无需土壤，可悬挂或固定在木头上栽培。及时去除枯叶和开败的花梗。",
     "origin": "墨西哥及中美洲"
   },
   {
     "id": "vanda-orchid",
     "typeName": "万代兰",
-    "description": "单轴蜜莱，带形叶。大色花。常穿根笼基。需高光高湿。",
+    "description": "单轴生长的兰花，叶片呈带状，花朵大而鲜艳。常以裸根方式栽培在吊篮中，气生根可从篮缝伸出。喜欢充足的光照和较高的空气湿度。",
     "commonExamples": "Vanda spp. (万代兰)",
     "careTips": "裸根栽培时每天至每隔几天浇水一次；盆栽时在基质接近干燥时浇水。经常向根部喷雾。需要明亮光照，比蝴蝶兰更强。高湿度（60%以上）必不可少。每周用四分之一浓度的肥料施肥。使用粗树皮或在无基质的板条篮中栽培。保持良好通风。一年可多次开花。去除枯叶或开败的花梗。花梗变褐后从基部剪除。",
     "origin": "热带亚洲"
   },
   {
     "id": "vanilla",
-    "typeName": "香草莱",
-    "description": "也称：香草豆。 东南亚热带藻藕莱莱，产香草豆。藻藕型生长。需支架。高湿度温暖。",
-    "commonExamples": "Vanilla planifolia (香草莱, 香草豆)",
+    "typeName": "香荚兰",
+    "description": "也称：香草兰、香子兰。原产于墨西哥和中美洲的攀缘兰科植物，喜欢温暖湿润的环境，需要支架供其攀爬。果荚经加工后制成香草豆。",
+    "commonExamples": "Vanilla planifolia (香荚兰), V. tahitensis, V. pompona",
     "careTips": "基质接近干燥时浇水（生长期每周2-3次）。高湿度（80%以上）必不可少，温室或玻璃生态缸最为理想。明亮的间接光至过滤光。每月施兰花肥。使用兰花树皮基质。为攀缘生长提供牢固支撑。需数年成熟后才开花，且需人工授粉。授粉后结出豆荚。及时去除枯死或受损的叶片。",
     "origin": "墨西哥及中美洲"
   },
   {
     "id": "alpine-aster",
     "typeName": "高山紫菀",
-    "description": "小型高山紫苏置，晚春至夏花菇状。耐寒，适合石苔园和高山盂。",
+    "description": "低矮耐寒的高山多年生植物，晚春至夏季开出形似雏菊的花朵，适合岩石园和高山植物盆栽。",
     "commonExamples": "Aster alpinus",
-    "careTips": "轻浇（每1-2周）。浇水间减干。排水良好必要 - 石苔混合。全日照。成亭耐干。春施薄肥。高山型；休眠期减浇，避免冬湿。 花后摘除残花。早春去除枯死叶片。避免重度修剪。",
+    "careTips": "每1至2周少量浇水，两次浇水之间让土壤干燥。使用排水良好的砂砾基质。喜全日照，定植后耐旱。春季少量施肥。休眠期减少浇水，避免冬季积水。花后摘除残花，早春清理枯叶，避免重剪。",
     "origin": "欧洲及亚洲山区"
   },
   {
@@ -7828,9 +7828,9 @@
   {
     "id": "campanula-alpine",
     "typeName": "高山风铃草",
-    "description": "低型高山钟缆花，蓝紫钟形花。耐寒，适石苔园。",
+    "description": "低矮耐寒的高山植物，开蓝色或紫色的钟形花，适合种在岩石园或石缝中。",
     "commonExamples": "Campanula alpina",
-    "careTips": "轻浇（每1-2周）。排水良好。全日照至轻阔。薄肥。高山型；休眠期减浇，避免冬湿。—请远离宠物。 花后摘除残花。早春去除枯死叶片。避免重度修剪。",
+    "careTips": "每1至2周少量浇水，两次浇水之间让土壤干燥。基质应排水良好。适合全日照至半阴，春季少量施肥。休眠期减少浇水，避免冬季积水。花后摘除残花，早春清理枯叶，避免重剪。请远离宠物。",
     "origin": "欧洲山区"
   },
   {
@@ -7852,17 +7852,17 @@
   {
     "id": "gentian",
     "typeName": "龙胆",
-    "description": "也称：Gentiana。 龙胆科中的高山和林地植物，具有强烈的蓝色花朵，偏好凉爽、湿润的条件。",
+    "description": "龙胆科中的高山和林地植物，具有强烈的蓝色花朵，偏好凉爽、湿润的条件。",
     "commonExamples": "Gentiana (龙胆), G. acaulis (无茎龙胆), G. septemfida (七裂龙胆), G. sino-ornata (中国龙胆)",
     "careTips": "保持土壤均匀湿润但排水良好。偏好凉爽、湿润的条件。排水良好至关重要。全日照至部分遮荫取决于物种。春季少量施肥。非常适合岩石花园和高山花园。许多物种难以种植。适应高海拔条件。研究特定物种以获得确切要求。 高山植物；休眠时减少浇水；避免冬季积水。 花后摘除残花。早春去除枯死叶片。避免重度修剪。",
     "origin": "欧洲及亚洲"
   },
   {
     "id": "lewisia",
-    "typeName": "琉维草",
-    "description": "也称：苦根。 高山多浆植物，获垣玫红白花。排水要良，核心不湿。",
-    "commonExamples": "Lewisia cotyledon (苦根)",
-    "careTips": "基质干时浇，勿湿核心 - 腐烂常见。排水良好必要。全日照至轻阔。核心高于土面。湿汾气候难养。高山型；休眠期减浇，避免冬湿。 花后摘除残花。早春去除枯死叶片。避免重度修剪。",
+    "typeName": "露薇花",
+    "description": "也称：琉维草。高山多肉植物，肉质叶片排列成莲座状，花色有粉红、玫红和白色。适合种在排水良好的岩石园中。",
+    "commonExamples": "Lewisia cotyledon (露薇花)",
+    "careTips": "选用排水良好的砂砾基质，栽植时让叶丛基部略高于土面。土壤干后再浇水，避免叶心积水腐烂。适合全日照至半阴，少量施肥。休眠期减少浇水，冬季尤其要避免积水。花后摘除残花，早春清理枯叶，避免重剪。",
     "origin": "北美洲西部"
   },
   {

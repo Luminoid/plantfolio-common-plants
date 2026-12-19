@@ -1,7 +1,7 @@
 # Dataset Reference
 
 **980 plants** across **30 categories** (EN, ES, ZH-Hans, ZH-Hant).
-**Version:** 1.10.0 · See [CHANGELOG.md](../CHANGELOG.md) for history.
+**Version:** 1.11.0 · See [CHANGELOG.md](../CHANGELOG.md) for history.
 
 ---
 
@@ -62,6 +62,7 @@ Format `commonExamples` per botanical conventions: genus species; cultivar in si
 | 872 plants (v1.8.1) | 32 added, 28 removed, 4 merged; category rename Ficus & Rubber Trees → Ficus & Fig; watering & taxonomy fixes |
 | 952 plants (v1.9.0) | 80 added; new category Nuts & Nut Trees; ZH-Hant locale added (4 locales total); new `origin` language field; 2 new metadata fields (`growthRate`, `propagationMethods`); `hardinessZones` expanded from 43% to 100% (USDA 1–13); careTips enriched with temperature (100%) and pruning (98%) |
 | 980 plants (v1.10.0) | Full accuracy audit: 37 added, 9 removed or merged; POWO/WCVP taxonomy and ASPCA toxicity re-verified; `origin` corrected across categories; realistic `hardinessZones` for houseplants (no more [13, 13] placeholder); garbled EN/ZH care tips rewritten; zh-Hant now converts the Chinese names inside `commonExamples` |
+| 980 plants (v1.11.0) | Revised Chinese display names and regional aliases, clarified species and cultivar examples, and corrected translations across all four locales. Plant IDs and care metadata are unchanged. |
 
 ---
 

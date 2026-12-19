@@ -6,6 +6,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+## [1.11.0] - 2026-12-19
+
+### Added
+
+- Common and regional Chinese search terms include 虎皮兰, 马铃薯, 荷花, 牛油果, 非洲堇 and 西红柿. Traditional Chinese entries include regional names such as 九重葛 and 波羅蜜.
+
+### Changed
+
+- Cape primrose is listed as 堇兰 / 堇蘭 and Lewisia as 露薇花. Searches for 海角樱草 / 海角櫻草 and 琉维草 / 琉維草 still find those plants.
+- Chinese names distinguish individual plants from broader groups, including 棕榈 and 棕榈类, and separate annual 飞燕草 from perennial 翠雀类. Species and cultivar names appear with their examples.
+- Display names changed for 80 Simplified Chinese entries, 82 Traditional Chinese entries and two Spanish entries. All 980 plant IDs, 30 categories and care metadata remain unchanged.
+
+### Fixed
+
+- Corrected names including 兜兰, 铁筷子 and 香荚兰, removed conflicting aliases and repeated examples, and repaired damaged Chinese descriptions and care instructions.
+- Aligned examples for mizuna, miniature callas and false indigo across languages. Corrected the origin of *Begonia ferox* and distinguished the Song of India cultivar from Song of Jamaica.
+
 ## [1.10.0] - 2026-10-25
 
 ### Added
